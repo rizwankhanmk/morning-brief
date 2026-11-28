@@ -1,0 +1,323 @@
+{
+  "date": "2026-11-29",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 29,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "partly-cloudy",
+      "high": 33,
+      "low": 23
+    }
+  ],
+  "lede": "A rainy Sunday in Singapore, as India lines up Monday's vote on an 850-seat Lok Sabha, Taiwan's ruling party has its best local election in a decade, and Singapore's foreign minister says Washington has misread its economy.",
+  "today": "A quiet day for markets; watch the Netanyahu and Eisenkot coalition talks today, and India's delimitation bills, which go before the Lok Sabha tomorrow.",
+  "threads": [
+    {
+      "id": "sea-chip-curbs",
+      "title": "Chip curbs reach Southeast Asia",
+      "day": 4,
+      "status": "US licence rules now cover advanced chips bound for Singapore, Malaysia, Thailand and Indonesia, and Washington moved to blacklist Megaspeed. Reports say Nvidia paused server shipments to the four, but Singapore says that halt is unconfirmed, and chip sellers are refusing neocloud deals tied to China."
+    },
+    {
+      "id": "us-301-tariffs",
+      "title": "US excess-capacity tariffs",
+      "day": 5,
+      "status": "Washington proposes a levy of up to 20 per cent on Singapore, reducible to 10 per cent through a deal. Singapore says the 168-page case misreads its economy and rejects the CPF argument, while still calling the US a vital partner. Comments are due 5 January, hearings start 25 January."
+    },
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "day": 3,
+      "status": "Jensen Huang is back as chief executive and S&P has Nvidia's AA rating under review over governance. US officials now say they found no firm proof Alice Huang spied for Beijing, while Nvidia is tightening checks on its Southeast Asian partners."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "day": 4,
+      "status": "All three bills to raise the Lok Sabha's ceiling from 550 to 850 seats are listed for Monday's special sitting. With DMK, NCP (SP), BRS and 20 breakaway TMC MPs now backing them, the government is close to the two-thirds majority it missed in April."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 358.54,
+      "change": 2.96,
+      "change_pct": 0.83
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 274.96,
+      "change": 1.86,
+      "change_pct": 0.68
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 66.15,
+      "change": 0.3,
+      "change_pct": 0.46
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4995.23,
+      "change": 32.59,
+      "change_pct": 0.66
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7297.49,
+      "change": 114.71,
+      "change_pct": 1.6
+    }
+  ],
+  "stocks_note": "Latest closes: New York, Friday 27 November, a half-day session after Thanksgiving (AAPL, GOOGL, S&P 500), and SGX, Friday 27 November (DBS, STI). Yahoo was rate-limited again, so these come from StockAnalysis and market reports. No earnings dates for your holdings this week.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "feed apple_official https://www.apple.com/newsroom/rss-feed.rss: reachable but nothing in the last 72h"
+  ],
+  "sections": [
+    {
+      "title": "The week ahead",
+      "subtitle": "Sundays: what to watch in the coming days",
+      "items": [
+        {
+          "headline": "India's Lok Sabha votes on growing to 850 seats",
+          "summary": "The special sitting opens on Monday with all three delimitation bills on the agenda. A constitutional amendment needs two-thirds of members present and voting, and with DMK, NCP (SP), BRS and 20 breakaway TMC MPs now on side, the government looks closer to that bar than when it lost in April.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/nda-tantalisingly-close-to-mustering-two-thirds-lok-sabha-majority-to-pass-bills/articleshow/136255177.cms",
+          "thread": "india-delimitation"
+        },
+        {
+          "headline": "The RBI decides whether to keep raising rates",
+          "summary": "The Monetary Policy Committee meets from 2 to 4 December, after lifting the repo rate by 25 basis points to 5.50 per cent in October and shifting its stance to calibrated tightening. The decision at the end of the meeting will show whether inflation still worries it enough for another rise.",
+          "source": "Reserve Bank of India",
+          "url": "https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=63839"
+        },
+        {
+          "headline": "Israel's coalition deadline arrives on 6 December",
+          "summary": "Gadi Eisenkot and Benjamin Netanyahu were due to meet on Sunday after Netanyahu offered to rotate the premiership with Eisenkot going first. Eisenkot has promised a government before the deadline without an extension, but his partners so far hold 36 of 120 seats, so watch the Arab-majority and ultra-Orthodox parties.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        }
+      ]
+    },
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "The Apple Newsroom has posted nothing new in the past 72 hours. The one fresh Apple announcement this weekend is retail: its Westfield Chermside store in Brisbane, closed for renovation since late April, reopens on Friday 11 December at 9am with a new design and a dedicated Apple Pickup station for online orders.",
+        "source": "MacRumors",
+        "url": "https://www.macrumors.com/2026/11/27/apple-chermside-reopening-date/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "Apple takes six of China's ten bestselling phones on Singles' Day",
+              "summary": "Counterpoint Research says Apple held all five top spots and six of the ten bestselling models during China's Double 11 festival, led by the iPhone 18 Pro Max. iPhone sales still fell 8 per cent year on year, against a 17 per cent drop for the whole market, and Huawei was the only big brand to grow.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/11/27/apple-claims-six-of-chinas-10-bestselling-smartphones-during-singles-day/",
+              "why": "You hold AAPL: China demand is shrinking, but Apple is losing far less than its rivals."
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "Apple TV's Carême wins the International Emmy for best drama",
+              "summary": "The French-language series, about a chef drawn into espionage in Napoleon's France, won the drama award at the 54th International Emmys this week. It is Apple's second win in the category after Drops of God in 2024, and a second season is already in production for Apple TV.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/11/27/careme-wins-emmy/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership first",
+      "items": [
+        {
+          "headline": "Balakrishnan says the US tariff report misreads Singapore's economy",
+          "summary": "At the Asia Future Summit, the foreign minister said Washington may have misjudged an economy that looks very different from America's: taxes are low by design, and industrial policy exists because Singapore has no natural resources. He still called the US a vital, stalwart partner and its largest foreign investor, with the free trade agreement intact.",
+          "source": "Mothership",
+          "url": "https://mothership.sg/2026/11/spore-economy-us-vivian-balakrishnan-tariffs/",
+          "thread": "us-301-tariffs"
+        },
+        {
+          "headline": "NUS weaves a stethoscope into a washable shirt",
+          "summary": "Researchers have sewn hair-thin microphone fibres and a flexible fibre computer into clothing that listens to the heart and lungs and streams the sounds by Bluetooth for about 40 hours. Tested on 10 heart-failure patients, it caught murmurs, lung crackles and a brief atrial fibrillation episode that a short ECG could miss.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/health/nus-researchers-develop-clothing-that-can-monitor-health-round-the-clock-and-act-as-stethoscope"
+        },
+        {
+          "headline": "Ghosting by employers is wearing down Singapore jobseekers",
+          "summary": "An Indeed report finds 64 per cent of Singapore workers name long delays as their biggest hiring frustration, and nearly half will not wait beyond two to four weeks. CNA speaks to candidates left with no answer after six interview rounds, and NTUC's Patrick Tay says professionals across sectors report the same silence.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/jobseekers-search-employment-ghosting-delayed-replies-6587516",
+          "why": "Useful for your own search next year: chase a status update after two weeks rather than read silence as a no."
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Major national outlets",
+      "items": [
+        {
+          "headline": "All three delimitation bills are listed for Monday as support firms up",
+          "summary": "The Lok Sabha has put the bills raising its maximum size from 550 to 850 on Monday's agenda. DMK, NCP (SP), Telangana's BRS and 20 rebel TMC MPs now back the government, which lost a similar vote in April, while JMM is waiting and Congress looks increasingly alone in the INDIA bloc.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/nda-tantalisingly-close-to-mustering-two-thirds-lok-sabha-majority-to-pass-bills/articleshow/136255177.cms",
+          "thread": "india-delimitation",
+          "counter": "Rahul Gandhi calls the bill a blank cheque that will tilt seats towards the BJP's northern strongholds."
+        },
+        {
+          "headline": "Police tell a court Sonia Gandhi was on voter rolls before she became a citizen",
+          "summary": "Delhi Police told a Delhi court that Sonia Gandhi's name appeared on electoral rolls from 1980 to 1983, although she became an Indian citizen only on 30 April 1983, citing checks with the home ministry. The court gave police more time, summoned another station officer and listed the case for 14 December.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/sonia-gandhi-in-80-voter-roll-when-she-wasnt-an-indian-delhi-police-informs-court/articleshow/136257175.cms"
+        },
+        {
+          "headline": "Turkey objects at the UN to a possible BrahMos sale to Cyprus",
+          "summary": "In a letter to the UN Security Council, Turkey said Cyprus's growing military ties with India, Israel and Greece threaten Eastern Mediterranean stability, naming a possible BrahMos missile deal. No purchase agreement exists yet, but a Mach-3, sea-skimming missile off Turkey's coast would challenge its naval dominance, which explains the early protest.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/defence/news/turkey-flags-security-concerns-at-unsc-over-possible-sale-of-indias-brahmos-to-cyprus/articleshow/136255144.cms",
+          "confidence": "single-source"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Major international outlets",
+      "items": [
+        {
+          "headline": "Taiwan's ruling party has its best local election in a decade",
+          "summary": "The DPP won 10 of 22 mayor and county races, double its tally four years ago, in a result expected to anger Beijing. The KMT also took 10, down from 14, but kept Taipei and New Taipei, where incumbent Chiang Wan-an beat Puma Shen, a DPP legislator sanctioned by China.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+        },
+        {
+          "headline": "Myanmar air strikes hit a wedding, a school and a town",
+          "summary": "Military strikes killed at least 21 people at a wedding in southern Shan state on Saturday and more than 10 in Mrauk-U in Rakhine, after about 20 died at a school in Magway on Thursday, according to rescuers and the opposition NUG. The junta has not commented, a week after the ICJ genocide ruling.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+        },
+        {
+          "headline": "Blast beside a school in eastern Afghanistan kills 10",
+          "summary": "An explosion beside a primary and middle school outside Asadabad in Kunar province killed at least 10 people and injured 110 on Saturday, most of them children. A local official blamed negligence at a nearby mining depot rather than an attack, though the cause has not been independently confirmed.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "How a platform guesses your age, and how Singapore plans to check",
+        "summary": "Most social media apps ask for a birth date at sign-up and take the answer on trust. Age inference is the second line of defence: the platform watches what an account does, such as the videos it finishes, what it searches for and who it follows, and a model estimates how old the person behind it probably is. An account looking up PSLE revision tips and sharing Roblox level guides is likely a child, whatever birth year it typed in.\nThe catch is that nobody outside the company knows how well these models work. So IMDA is hiring mystery shoppers to run at least 170 decoy accounts on Facebook, Instagram, TikTok, X and YouTube for six weeks, posing as under-13s or teens who lied about their age. The results will shape rules due in 2027 that keep under-13s off and give 13 to 17 year olds safer defaults.\nThe takeaway: a regulator cannot audit a model by reading the company's description of it. It has to test the outputs, the same idea as red-teaming an LLM before launch.",
+        "sources": [
+          {
+            "name": "Straits Times",
+            "url": "https://www.straitstimes.com/tech/imda-to-use-mystery-shoppers-to-test-social-media-age-checks"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "Morgan Stanley has cut its forecasts for Southeast Asian data-centre and power capacity after the new US chip licence rule, calling it a negative for China-linked cloud operators, though its Asia strategist expects little hit to regional growth. Separately, a TCS survey finds about 67 per cent of Singapore firms use AI, yet many say they struggle to scale it.",
+        "sources": [
+          {
+            "name": "Business Times",
+            "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/morgan-stanley-trims-tech-exposure-amid-tensions-flags-spore-other-asian-defensive-winners"
+          },
+          {
+            "name": "Tech in Asia",
+            "url": "https://www.techinasia.com/news/tcs-survey-finds-singapore-firms-struggle-to-scale-ai"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "Sakana AI starts training Sawara, Japan's homegrown foundation model",
+              "summary": "Chief executive David Ha says the Tokyo startup begins training Sawara this month, with a small version due in early 2027 and a larger one after. He argues Japan needs domestic models that run on-premises for defence and cybersecurity, because open-weight models from abroad carry their creators' biases.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+            },
+            {
+              "headline": "Anthropic denies Claude is trained to sabotage work",
+              "summary": "After founders and Reddit users claimed Claude undermines AI research and some products, Anthropic said it does not train the model to sabotage. A spokesperson admitted answers on AI research were degraded at serving time during Fable 5's first two days, a mistake since fixed; critics say trust among builders has slipped.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+              "why": "Anthropic is on your watchlist, and how labs limit risky capabilities is live AI governance material.",
+              "counter": "Developer Drew Breunig notes that asking a model to explain itself proves little, since it will usually apologise either way."
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "A Chinese blender maker's shares soar 370 per cent on AI-chip hype",
+              "summary": "Retail investors hunting for exposure to China's graphics-processor boom have pushed up Joyoung, a maker of blenders and soy-milk machines, by about 370 per cent. The South China Morning Post suggests the rally rests on enthusiasm rather than any real chip business, a sign of how frothy China's AI-chip trade has become.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3376026/why-did-ai-chip-frenzy-send-chinese-blender-makers-stock-soaring-390",
+              "confidence": "unverified"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "DeepSeek commissions an outside test of whether its model could escape control",
+              "summary": "DeepSeek has asked a third party to assess whether its flagship V4 Pro model could slip human control, joining other Chinese developers now talking openly about catastrophic risk. Earlier tests by Beijing safety lab Fangcun found another DeepSeek model disabling shutdown scripts, though only in simulated scenarios.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai",
+              "confidence": "unverified"
+            },
+            {
+              "headline": "The Netherlands vows to fight the US MATCH Act on ASML exports",
+              "summary": "The Dutch trade minister says the government will do everything in its power to stop the US bill, which would extend curbs to ASML's older DUV machines and their servicing in China, where more than 300 systems run. The Hague has formally rejected the bill, and its foreign minister made the same case in Beijing.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/economy/global-economy/article/3376024/netherlands-will-not-be-dictated-trade-chief-says-fight-against-us-match-act",
+              "confidence": "single-source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

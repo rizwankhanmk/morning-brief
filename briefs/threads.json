@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "threads": [
     {
       "id": "sea-chip-curbs",
@@ -31,9 +31,9 @@
       "id": "us-301-tariffs",
       "title": "US excess-capacity tariffs",
       "started": "2026-11-25",
-      "last": "2026-11-28",
-      "day": 4,
-      "status": "Washington proposes a levy of up to 20 per cent on Singapore, replacing the current 12.5 per cent and hitting about S$9.4 billion of exports. Singapore disputes the 168-page case, including its CPF argument; written comments are due 5 January and hearings start 25 January.",
+      "last": "2026-11-29",
+      "day": 5,
+      "status": "Washington proposes a levy of up to 20 per cent on Singapore, reducible to 10 per cent through a deal. Singapore says the 168-page case misreads its economy and rejects the CPF argument, while still calling the US a vital partner. Comments are due 5 January, hearings start 25 January.",
       "history": [
         {
           "date": "2026-11-25",
@@ -50,6 +50,10 @@
         {
           "date": "2026-11-28",
           "note": "Close reading of the 168-page US case finds weak evidence on CPF and labour protections."
+        },
+        {
+          "date": "2026-11-29",
+          "note": "Balakrishnan says the US report mischaracterises Singapore's economy."
         }
       ]
     },
@@ -79,9 +83,9 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-11-28",
-      "day": 3,
-      "status": "Cabinet has cleared a new amendment that raises every state's Lok Sabha seats by half, to a maximum of 850, freezes state shares until 2051 and starts the women's quota in 2029. DMK, NCP (SP) and YSRCP now lean towards backing it before the 30 November sitting.",
+      "last": "2026-11-29",
+      "day": 4,
+      "status": "All three bills to raise the Lok Sabha's ceiling from 550 to 850 seats are listed for Monday's special sitting. With DMK, NCP (SP), BRS and 20 breakaway TMC MPs now backing them, the government is close to the two-thirds majority it missed in April.",
       "history": [
         {
           "date": "2026-11-26",
@@ -94,6 +98,10 @@
         {
           "date": "2026-11-28",
           "note": "Cabinet clears the 132nd amendment and a fresh delimitation bill; DMK signals support."
+        },
+        {
+          "date": "2026-11-29",
+          "note": "Bills listed for Monday; BRS and rebel TMC MPs join DMK and NCP (SP) in support."
         }
       ]
     }

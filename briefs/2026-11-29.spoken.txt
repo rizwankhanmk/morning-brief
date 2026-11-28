@@ -1,0 +1,35 @@
+Good morning. This is your brief for Sunday, 29 November 2026.
+
+Weather: Singapore 29 and 24 degrees with rain; Navi Mumbai 33 and 23 degrees with partly cloudy.
+
+A rainy Sunday in Singapore, as India lines up Monday's vote on an 850-seat Lok Sabha, Taiwan's ruling party has its best local election in a decade, and Singapore's foreign minister says Washington has misread its economy.
+
+Today, A quiet day for markets; watch the Netanyahu and Eisenkot coalition talks today, and India's delimitation bills, which go before the Lok Sabha tomorrow.
+
+On Chip curbs reach Southeast Asia: US licence rules now cover advanced chips bound for Singapore, Malaysia, Thailand and Indonesia, and Washington moved to blacklist Megaspeed. Reports say Nvidia paused server shipments to the four, but Singapore says that halt is unconfirmed, and chip sellers are refusing neocloud deals tied to China.
+
+On US excess-capacity tariffs: Washington proposes a levy of up to 20 per cent on Singapore, reducible to 10 per cent through a deal. Singapore says the 168-page case misreads its economy and rejects the CPF argument, while still calling the US a vital partner. Comments are due 5 January, hearings start 25 January.
+
+On Nvidia after Huang's return: Jensen Huang is back as chief executive and S&P has Nvidia's AA rating under review over governance. US officials now say they found no firm proof Alice Huang spied for Beijing, while Nvidia is tightening checks on its Southeast Asian partners.
+
+Apple closed at 358.54, up 0.8 percent.
+
+Alphabet closed at 274.96, up 0.7 percent.
+
+DBS Group closed at 66.15, up 0.5 percent.
+
+In The week ahead: India's Lok Sabha votes on growing to 850 seats. The RBI decides whether to keep raising rates. Israel's coalition deadline arrives on 6 December.
+
+In Apple: Apple takes six of China's ten bestselling phones on Singles' Day. Apple TV's Carême wins the International Emmy for best drama.
+
+In Singapore: Balakrishnan says the US tariff report misreads Singapore's economy. NUS weaves a stethoscope into a washable shirt. Ghosting by employers is wearing down Singapore jobseekers.
+
+In India: All three delimitation bills are listed for Monday as support firms up. Police tell a court Sonia Gandhi was on voter rolls before she became a citizen. Turkey objects at the UN to a possible BrahMos sale to Cyprus.
+
+In World: Taiwan's ruling party has its best local election in a decade. Myanmar air strikes hit a wedding, a school and a town. Blast beside a school in eastern Afghanistan kills 10.
+
+Today's explainer, How a platform guesses your age, and how Singapore plans to check. Most social media apps ask for a birth date at sign-up and take the answer on trust. Age inference is the second line of defence: the platform watches what an account does, such as the videos it finishes, what it searches for and who it follows, and a model estimates how old the person behind it probably is. An account looking up PSLE revision tips and sharing Roblox level guides is likely a child, whatever birth year it typed in. The catch is that nobody outside the company knows how well these models work. So IMDA is hiring mystery shoppers to run at least 170 decoy accounts on Facebook, Instagram, TikTok, X and YouTube for six weeks, posing as under-13s or teens who lied about their age. The results will shape rules due in 2027 that keep under-13s off and give 13 to 17 year olds safer defaults. The takeaway: a regulator cannot audit a model by reading the company's description of it. It has to test the outputs, the same idea as red-teaming an LLM before launch.
+
+In AI worldwide: Sakana AI starts training Sawara, Japan's homegrown foundation model. Anthropic denies Claude is trained to sabotage work. A Chinese blender maker's shares soar 370 per cent on AI-chip hype.
+
+That's the brief. Links are in the email.
