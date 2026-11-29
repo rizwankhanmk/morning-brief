@@ -1,0 +1,328 @@
+{
+  "date": "2026-11-30",
+  "weather": [
+    {"city": "Singapore", "icon": "rain", "high": 30, "low": 23},
+    {"city": "Navi Mumbai", "icon": "partly-cloudy", "high": 34, "low": 24}
+  ],
+  "lede": "India's Lok Sabha takes up the delimitation bills today after the DMK turned away a last opposition appeal, Jensen Huang heads into a week of questioning in Washington, and the right wins Spain's snap election.",
+  "today": "The Lok Sabha's special sitting opens with all three delimitation bills on the agenda; in Washington, Jensen Huang faces three House committees behind closed doors on Tuesday.",
+  "threads": [
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "day": 5,
+      "status": "The special sitting opens today with all three bills before the Lok Sabha. The DMK turned away a last INDIA bloc appeal and will vote for them, and the government expects more than 370 of a possible 536 votes, above the two-thirds a constitutional amendment needs."
+    },
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "day": 4,
+      "status": "Huang is back as chief executive and S&P has Nvidia's AA rating under review. He faces a closed-door session with three House committees on Tuesday and a public Senate Banking hearing on Thursday, where lawmakers want to know what he told Alice Huang."
+    },
+    {
+      "id": "us-301-tariffs",
+      "title": "US excess-capacity tariffs",
+      "day": 5,
+      "status": "Washington proposes a levy of up to 20 per cent on Singapore, reducible to 10 per cent through a deal. Singapore says the 168-page case misreads its economy and rejects the CPF argument, while still calling the US a vital partner. Comments are due 5 January, hearings start 25 January."
+    },
+    {
+      "id": "sea-chip-curbs",
+      "title": "Chip curbs reach Southeast Asia",
+      "day": 4,
+      "status": "US licence rules now cover advanced chips bound for Singapore, Malaysia, Thailand and Indonesia, and Washington moved to blacklist Megaspeed. Reports say Nvidia paused server shipments to the four, but Singapore says that halt is unconfirmed, and chip sellers are refusing neocloud deals tied to China."
+    }
+  ],
+  "stocks": [
+    {"ticker": "AAPL", "name": "Apple", "currency": "US$", "price": 358.54, "change": 2.96, "change_pct": 0.83},
+    {"ticker": "GOOGL", "name": "Alphabet", "currency": "US$", "price": 274.96, "change": 1.86, "change_pct": 0.68},
+    {"ticker": "DBS", "name": "DBS Group", "currency": "S$", "price": 66.15, "change": 0.3, "change_pct": 0.46}
+  ],
+  "indices": [
+    {"ticker": "STI", "name": "Straits Times Index", "price": 4995.23, "change": 32.59, "change_pct": 0.66},
+    {"ticker": "S&P 500", "name": "S&P 500", "price": 7297.49, "change": 114.71, "change_pct": 1.6}
+  ],
+  "stocks_note": "No trading since Friday, so these are still the closes from Friday 27 November: a half-day session in New York after Thanksgiving (AAPL, GOOGL, S&P 500) and a full day on SGX (DBS, STI). No earnings dates for your holdings this week.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "feed apple_official https://www.apple.com/newsroom/rss-feed.rss: reachable but nothing in the last 72h",
+    "feed ai_singapore https://www.businesstimes.com.sg/rss/technology: reachable but nothing in the last 48h",
+    "feed ai_worldwide https://www.technologyreview.com/feed/: reachable but nothing in the last 48h"
+  ],
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's Newsroom has posted nothing for more than three days over the US Thanksgiving break. The nearest thing to official news is a service change: with iPhone Duo parts now reaching Apple Stores and authorised repairers, technicians have been told to fix units with a cracked inner display rather than swap the whole phone, MacRumors reports.",
+        "source": "MacRumors",
+        "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "Florida and Rhode Island are holding out on Apple Wallet driver's licences",
+              "summary": "Most US states are adding digital IDs to Apple Wallet, but two are not. Florida launched a new physical licence with no digital version, in line with Governor DeSantis's opposition to digital ID. Rhode Island's motor vehicles chief says demand is too thin and he wants one system for every wallet, not just Apple's.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/"
+            },
+            {
+              "headline": "BMW says it is skipping CarPlay Ultra to keep driver data in-house",
+              "summary": "A BMW digital manager told Australia's Carsales the carmaker wants to keep user data inside its own system for security, so it will not adopt Apple's fuller CarPlay Ultra. It will keep ordinary CarPlay and Android Auto, unlike GM. CarPlay Ultra still runs only on Aston Martin cars, with no wider date from Apple.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/11/28/bmw-carplay-ultra-support/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "A hobby project gets iOS running on the 2012 iPod nano, slowly",
+              "summary": "An unofficial port boots versions from the original iPhone OS up to iOS 10 on the seventh-generation iPod nano, squeezing into its 64MB of memory. Testers report boot times of up to 11 minutes, crashes and devices stuck at the Apple logo, so the developer has pulled the downloads until a recovery tool is ready.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/"
+            },
+            {
+              "headline": "A red HomePod mini 2 has turned up in stores before any announcement",
+              "summary": "A (PRODUCT)RED version of the HomePod mini 2 appears to have gone on display at a few retail stores before Apple has said anything about it. Bloomberg reported last week that red editions of some products were coming, and the speaker is expected by Tuesday, 1 December, which is World AIDS Day.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/11/27/red-homepod-mini-2-seemingly-spotted/",
+              "confidence": "unverified"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "More teenagers are arriving at KKH with stress showing up as physical pain",
+          "summary": "About 17 per cent of adolescents seen at KKH's children's emergency now have stomach aches, headaches or chest pain tied to emotional distress, up from about 12 per cent in 2023. The department runs around 118 well-being checks a month, rising to 190 at exam time, so stress is spotted before costly tests.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/health/rising-share-of-youth-seen-at-kkh-childrens-emergency-for-physical-issues-linked-to-stress"
+        },
+        {
+          "headline": "CNA finds a Taiwanese channel aired over 180 misleading videos about Singapore",
+          "summary": "A CNA Verify investigation found CTi News programmes recycling unsupported claims from Chinese social media, including an invented interview in which PM Lawrence Wong supposedly promised Canada's CBC to enforce US chip controls on China. The CBC confirmed no such interview took place, and the PMO lists none.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/cti-news-taiwan-falsehoods-lawrence-wong-6587296"
+        },
+        {
+          "headline": "Cheaper, quicker Sembawang North flats are still struggling to find buyers",
+          "summary": "Across six BTO projects and 6,000 units since July 2025, first-timer application rates in Sembawang North have mostly been below one, despite waits under four years and bigger layouts. In November, five-room flats at Sembawang Anchor drew 0.4 applicants per unit. Analysts point to a 15 to 20 minute walk to the MRT.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/housing/shorter-waits-lower-prices-few-takers-why-has-demand-for-sembawang-north-btos-stayed-muted"
+        },
+        {
+          "headline": "El Nino is unlikely to spoil Singapore's cool, wet December",
+          "summary": "The Meteorological Service and NUS scientists expect the usual year-end monsoon showers, wind and cooler days despite this year's exceptionally strong El Nino. The risk comes later: February and March could be drier than normal, as in 2016, when the last super El Nino drained Johor's Linggiu Reservoir to 42 per cent.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/environment/el-nino-unlikely-to-compromise-singapores-year-end-winter-of-cooler-weather-experts"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "The DMK turns away a last opposition appeal and will back the delimitation bills",
+          "summary": "Sonia Gandhi led a large INDIA bloc delegation to M.K. Stalin's home in Chennai, but the DMK, with 22 Lok Sabha MPs, stuck with the bills. Stalin argued that if they fail, a mandatory commission in January 2027 would cut Tamil Nadu's share. The government now expects more than 370 votes.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/india-blocs-outreach-fails-stalin-says-dmk-has-no-option-but-to-support-delimitation-bill/article71757894.ece",
+          "thread": "india-delimitation",
+          "counter": "Rahul Gandhi called the plan the death of democracy and says the fight goes on in Parliament."
+        },
+        {
+          "headline": "Highway contracts will no longer go automatically to the lowest bid",
+          "summary": "NHAI will now closely examine any bid more than 30 per cent below its cost estimate, checking the contractor's capacity and reasons, and can reject it. Such undercutting has been linked to poor road quality and showed up in about 57 per cent of 134 projects bid out over the past two years.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/now-nh-project-wont-just-go-to-lowest-bid/articleshow/136275760.cms"
+        },
+        {
+          "headline": "A Baramulla man is found dead in PoK, apparently trying to reach his deported family",
+          "summary": "The body of Irfan Hussain Shah, 54, was pulled from the Neelum river on the other side of the Line of Control on 23 November. Relatives believe he tried to cross to see his Pakistani wife and children, deported after the Pahalgam attack. The body has still not been handed over.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/baramulla-man-found-dead-in-pok-after-bid-to-meet-deported-wife-children/article71758145.ece"
+        },
+        {
+          "headline": "Telangana bets on skilled blue-collar work as AI squeezes office jobs",
+          "summary": "Labour minister Vivek Venkataswamy said the state is upgrading training institutes and filling long-vacant faculty posts so young people can take skilled manual jobs, including abroad. He pointed to ageing countries such as Germany, which he said could need about 500,000 workers a year, as a big opening.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/telangana/creating-more-blue-collared-jobs-a-focus-amid-ai-rise-labour-minister-vivek-venkataswamy/article71758459.ece"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Spain's right wins a majority and Sánchez concedes",
+          "summary": "With 96 per cent counted, the People's Party had 133 seats and far-right Vox 52, together well past the 176 needed in the 350-seat congress. Sánchez called the snap vote after his housing measures were blocked and now faces the end of eight years in power, with Vox set to enter government.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
+        },
+        {
+          "headline": "Houthis say they struck Jeddah port and Saudi gas plants",
+          "summary": "Yemen's Houthis claimed attacks on the port of Jeddah and gas sites in Saudi Arabia's eastern province. The Saudi-led coalition said it hit 24 Houthi targets, including the port of Ras Isa, and intercepted three cruise missiles. The fighting matters for oil because Saudi exports now depend on the Red Sea.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
+          "counter": "Saudi Arabia has not confirmed the strikes or any damage."
+        },
+        {
+          "headline": "Regulators shut United Fidelity Bank, the largest US bank failure since 2024",
+          "summary": "The Indiana lender, with branches in four states and the US Virgin Islands, was declared unsafe and taken over by First Citizens, which assumes its US$5.9 billion in deposits and assets. It is the seventh US bank failure this year and will cost the deposit insurance fund about US$1.83 billion. The cause is not yet clear.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+        },
+        {
+          "headline": "Swiss voters ease limits on arms exports to Western allies",
+          "summary": "In a referendum, 54.3 per cent backed letting Switzerland sell weapons to 36 Western countries even if they are at war, and dropping the case-by-case consent rule for re-exports. Transfers to Ukraine stay restricted. Allies had criticised Bern for blocking Swiss-made ammunition and vehicles bound for Kyiv.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "Why annual recurring revenue can make or break an AI startup",
+        "summary": "Annual recurring revenue, or ARR, is the yearly value of the subscriptions a company has right now: monthly subscription income times twelve. Investors in software and AI tools lean on it because it is meant to be predictable money, so a startup's valuation is often set as a multiple of ARR.\nThat is why the number gets checked so hard. Before a round closes, investors pay accountants to do financial due diligence, matching claimed revenue against bank records, refunds and marketing spend. Indian vibe-coding startup Rocket is shutting down on 31 December after its next round fell through. It reportedly showed investors about US$60 million of ARR while a review pointed to single-digit millions, which Rocket disputes, and it says its chief executive's illness was the reason. With only months of cash left, a cancelled round meant closing.\nWhat to take from it: when you weigh an AI startup, as an investor or a job candidate, ask how ARR is counted, whether it includes trials or one-off fees, and how many months of runway are left.",
+        "sources": [
+          {"name": "TechCrunch", "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"}
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "Singapore's competition watchdog published its first AI market study on Friday. It found businesses can switch between cloud and model providers for now, but flagged risks of dominant firms favouring their own tools, AI pricing systems learning to collude, and AI-written fake reviews. Separately, robots and sensors are being tested across the Punggol Digital District, which formally opens next month.",
+        "sources": [
+          {"name": "Competition and Consumer Commission of Singapore", "url": "https://www.ccs.gov.sg/media-and-events/newsroom/announcements-and-media-releases/ccs-releases-findings-on-singapore-s-artificial-intelligence-market-and-sets-out-guiding-principles-to-safeguard-competition-and-consumers/"},
+          {"name": "France 24", "url": "https://www.france24.com/en/live-news/20261126-robots-roam-singapore-s-urban-ai-testing-ground"}
+        ]
+      }
+    },
+    {
+      "title": "AI startups in Singapore and Southeast Asia",
+      "subtitle": "Up to three stories from the past week",
+      "groups": [
+        {
+          "label": "Funding",
+          "items": [
+            {
+              "headline": "Singapore's TBV holds a first close on a US$30 million fund",
+              "summary": "The Singapore investment firm says it has reached a first close for a US$30 million fund and has made 22 investments so far, mostly in payments, real-world assets and AI. That makes it one more small local backer for early-stage AI teams at a time when most of the region's money flows to a few big rounds.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/singapore-investment-firm-tbv-holds-close-30m-fund",
+              "confidence": "unverified"
+            }
+          ]
+        },
+        {
+          "label": "What they're building",
+          "items": [
+            {
+              "headline": "Votee AI and AI Singapore will explore language models for Southeast Asian languages",
+              "summary": "Votee AI, which built Cantonese language models and has engineers in Ho Chi Minh City, signed a memorandum with AI Singapore to explore joint research, shared benchmarks and co-authored papers on underserved regional languages. Work is at an early stage and the first languages have not been chosen yet.",
+              "source": "TNGlobal",
+              "url": "https://technode.global/2026/11/23/votee-ai-partners-ai-singapore-to-explore-ai-research-for-southeast-asian-languages/",
+              "confidence": "single-source"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "UBTech launches Walker S3, its next industrial humanoid",
+              "summary": "Chinese robot maker UBTech has unveiled the Walker S3, a humanoid for factory work with a redesigned hip joint and a modular build meant to make it easier to maintain and adapt. Shenzhen-based UBTech is one of several Chinese firms racing to move humanoids from demos onto real production lines.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/chinas-ubtech-launches-walker-s3-industrial-humanoid-robot",
+              "confidence": "unverified"
+            },
+            {
+              "headline": "Samsung plans to show its own humanoid robot in 2027",
+              "summary": "Samsung Electronics intends to unveil an in-house humanoid robot in 2027. Its hands reportedly reuse precision hinge technology from Samsung's Galaxy foldable phones, a sign that the company wants to turn its device manufacturing skills into an edge in robotics, a field where Chinese rivals are moving fast.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/samsung-electronics-unveil-inhouse-humanoid-robot-2027",
+              "confidence": "unverified"
+            },
+            {
+              "headline": "Samsung is testing an AI tool that changes a photo's angle after it is taken",
+              "summary": "Code in the One UI 9.5 beta refers to a feature called Recompose in Samsung's photo editor, which appears to let users shift the viewpoint of a picture already shot by having AI fill in what the camera did not capture. Samsung has not announced it, and it may change before release.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+              "confidence": "unverified"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "Anthropic's shares climb back above their US$83 listing price",
+              "summary": "Anthropic stock rose 11 per cent on Friday, ending its first, volatile trading week back above the US$83 IPO price. The company had briefly been worth more than US$2 trillion on its first day before sliding, so investors are still working out what a frontier AI lab is worth.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/anthropic-shares-rebound-11-volatile-ipo-week",
+              "confidence": "unverified"
+            },
+            {
+              "headline": "Chinese chip packager Xinde is betting US curbs will help it catch Taiwan",
+              "summary": "Fresh from a strong Hong Kong debut earlier this month, Xinde Semiconductor says tighter US export controls and booming demand for AI hardware should push Chinese customers towards local advanced packaging, the step that joins chips together, and narrow its gap with Taiwanese leaders. It plans to spend most of its IPO money on capacity.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
+              "confidence": "unverified"
+            },
+            {
+              "headline": "Australian AI firm Arvica lines up US$28 million for a data centre",
+              "summary": "Arvica has secured a US$28 million investment commitment for its proposed Swanbank project in Queensland, which is planned at about 2.2 megawatts of computing capacity. It is a small site by global standards, part of a wave of local data centres pitched as sovereign AI capacity outside the US and China.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/australian-ai-firm-arvica-secures-28m-investment-commitment",
+              "confidence": "unverified"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "Jensen Huang faces Congress twice this week",
+              "summary": "On Tuesday, members of three House committees, including intelligence and foreign affairs, question Huang in private about Alice Huang and chips sold to intermediaries suspected of smuggling them to China. On Thursday he faces a public Senate Banking hearing, and Nvidia's general counsel Tim Teter sits a closed session on Wednesday.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+              "thread": "nvidia-huang",
+              "why": "Nvidia is on your watchlist, and questions about Singapore's Megaspeed could decide how freely chips reach Singapore data centres."
+            },
+            {
+              "headline": "China Telecom trains an open-weight model entirely on Huawei chips",
+              "summary": "China Telecom says its latest open-weight AI model was trained only on Huawei's Ascend processors, with no Nvidia hardware. It is the strongest sign yet that a large Chinese state firm can train competitive models on home-grown chips, exactly what Washington's tightening export rules are meant to make difficult.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs",
+              "confidence": "unverified",
+              "why": "It shows China building around the same US chip rules that now cover shipments to Singapore, a core question for your policy goal."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
