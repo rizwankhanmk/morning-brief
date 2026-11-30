@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-01",
+ "weather": [
+  {"city": "Singapore", "icon": "rain", "high": 31, "low": 24},
+  {"city": "Navi Mumbai", "icon": "partly-cloudy", "high": 32, "low": 23}
+ ],
+ "lede": "Singapore says it will fight the US tariff plan hard, India's Lok Sabha votes on delimitation this afternoon, and Anthropic and OpenAI both called for limits on how fast frontier AI moves.",
+ "today": "The Lok Sabha votes on the delimitation amendment at 4pm India time (6.30pm in Singapore), and Jensen Huang's closed-door session with three House committees begins in Washington tonight, Singapore time.",
+ "threads": [
+  {"id": "us-301-tariffs", "title": "US excess-capacity tariffs", "day": 6, "status": "Washington proposes a levy of up to 20 per cent on Singapore, reducible to 10 per cent through a deal. PM Wong now says Singapore will vigorously contest it and calls the overcapacity case misguided, while preparing firms and workers for a tougher trade reality. Comments are due 5 January."},
+  {"id": "india-delimitation", "title": "India's delimitation bill", "day": 6, "status": "The Lok Sabha debated the three bills past midnight and votes on the constitutional amendment at 4pm today. With the DMK on board the government expects more than 370 votes, while the opposition argues over old census data, gerrymandering and the jump to 850 seats."},
+  {"id": "nvidia-huang", "title": "Nvidia after Huang's return", "day": 5, "status": "Huang is back as chief executive with S&P reviewing Nvidia's AA rating. The company has added compliance and security chiefs and a chip-tracking rule for foreign cloud customers just before he faces a closed House session this week and a public Senate hearing on Thursday."},
+  {"id": "sea-chip-curbs", "title": "Chip curbs reach Southeast Asia", "day": 5, "status": "US licence rules now cover advanced chips bound for Singapore, Malaysia, Thailand and Indonesia, Megaspeed faces blacklisting and Nvidia server deliveries to the four are on hold. Gigabyte has now traced Blackwell servers found in Shanghai back to a Malaysian buyer, keeping the region's role in diversion in focus."}
+ ],
+ "stocks": [
+  {"ticker": "AAPL", "name": "Apple", "currency": "US$", "price": 354.0, "change": -4.55, "change_pct": -1.27},
+  {"ticker": "GOOGL", "name": "Alphabet", "currency": "US$", "price": 295.16, "change": 20.21, "change_pct": 7.35},
+  {"ticker": "DBS", "name": "DBS Group", "currency": "S$", "price": 66.2, "change": 0.05, "change_pct": 0.08}
+ ],
+ "indices": [
+  {"ticker": "STI", "name": "Straits Times Index", "price": 4988.56, "change": -6.67, "change_pct": -0.13},
+  {"ticker": "S&P 500", "name": "S&P 500", "price": 7345.0, "change": 47.43, "change_pct": 0.65}
+ ],
+ "stocks_note": "Closes for Monday 30 November in New York (AAPL, GOOGL, S&P 500) and on SGX (DBS, STI). Yahoo was rate-limited for a second day, so these come from web search; the S&P 500 is rounded and the DBS and STI figures are late-session readings. No earnings dates for the holdings turned up.",
+ "applied": [],
+ "failures": [
+  "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+  "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+  "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+  "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>"
+ ],
+ "sections": [
+  {
+   "title": "Apple",
+   "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+   "official": {
+    "label": "From Apple",
+    "summary": "Apple has signed commercial deals with news publishers so Siri AI can draw on their past and live reporting when answering general questions. The first group includes AP, the BBC, CNN, The Guardian and The Washington Post, and answers will link back to the publisher. Apple says more global and regional outlets will join as Siri AI reaches more countries.",
+    "source": "Apple Newsroom",
+    "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+   },
+   "groups": [
+    {"label": "9to5Mac", "items": [
+     {"headline": "HomePod mini 2 finally gets Siri AI, in beta", "summary": "The third developer betas of iOS 27.3 and audioOS 27.3 switch on Siri AI for the HomePod mini 2, a month after it went on sale without its headline feature. The home's owner needs a Siri AI capable iPhone or iPad, and English support starts in eight countries including Singapore and India.", "source": "9to5Mac", "url": "https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3/"},
+     {"headline": "Cracked iPhone Duo screens will now be repaired, not swapped", "summary": "With parts reaching Apple Stores and authorised repairers, technicians have been told to fix iPhone Duo units with the known inner display fault before offering a new phone. Repairs reportedly replace the inner display, the hinge assembly and both batteries. Apple earlier said only a small number of units are affected.", "source": "9to5Mac", "url": "https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays/"}
+    ]},
+    {"label": "MacRumors", "items": [
+     {"headline": "OpenAI countersues Apple, saying it took hardware secrets and leaned on suppliers", "summary": "OpenAI claims a former Apple worker joined its device team for six months, copied designs and manufacturing data, then returned to Apple. It also says Apple pressed shared suppliers to limit OpenAI work, in one case pushing it onto a night shift. Apple's own July suit accuses two OpenAI staff of stealing its secrets.", "source": "MacRumors", "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/", "confidence": "contested", "counter": "Apple says OpenAI's hires took its confidential files, and neither side's claims have been tested in court."},
+     {"headline": "Chile's regulator wants rival app stores and a US$80 million fine", "summary": "Chile's competition prosecutor has taken Apple to the country's tribunal, arguing that App Store rules since 2019 have locked developers into Apple's 15 to 30 per cent payment system. It wants outside app stores, web downloads and alternative payments allowed. Apple says the rules keep users safe and that it competes with Android.", "source": "MacRumors", "url": "https://www.macrumors.com/2026/11/30/apple-could-allow-rival-app-stores-in-chile/"}
+    ]}
+   ]
+  },
+  {
+   "title": "Singapore",
+   "subtitle": "Straits Times and Mothership",
+   "items": [
+    {"headline": "PM Wong says Singapore will vigorously contest the US tariff hike", "summary": "In a video message, Lawrence Wong called the US claim of excess manufacturing capacity misguided and wrong, and said it showed a superficial reading of Singapore's economy. He warned that Washington could always find new reasons for tariffs, and pledged help for firms and workers plus deeper trade ties with other markets.", "source": "CNA", "url": "https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371", "thread": "us-301-tariffs", "why": "A 10 to 20 per cent levy would hit exporters and DBS's corporate clients, and shapes Singapore hiring in 2027."},
+    {"headline": "HDB reserves big jumbo flats for families of five or more", "summary": "From 1 December, anyone combining two small flats into a home of 114 square metres or more needs at least five related occupants; smaller conversions need two. The change follows a Telok Blangah jumbo flat listed at S$2.18 million. Singapore has about 2,600 converted flats, and current owners can still sell to anyone eligible.", "source": "Straits Times", "url": "https://www.straitstimes.com/singapore/housing/hdb-tightens-rules-for-jumbo-flats-conversion-scheme-to-prioritise-bigger-units-for-larger-families"},
+    {"headline": "Singapore launches its first Islamic college, taking students from 2028", "summary": "The Singapore College of Islamic Studies will run a four-year undergraduate programme, meeting a long-held wish for homegrown Islamic higher education. At the launch, PM Wong said religious leaders need depth, breadth and judgment, and that Singapore's balance between faiths is precious but fragile. Applications are expected to open in early 2028.", "source": "Straits Times", "url": "https://www.straitstimes.com/singapore/politics/spores-first-islamic-college-reflects-countrys-broad-approach-to-faith-and-religion-pm-wong"},
+    {"headline": "Support for the death penalty rises to 87 per cent in a government survey", "summary": "A 2025 Home Affairs survey found 86.9 per cent of residents back capital punishment for drug trafficking, firearm offences and murder, up from 77.4 per cent in 2023. About 85.6 per cent think removing it would bring more drugs in. Shanmugam cited the figures while announcing new youth anti-drug programmes for 2027.", "source": "CNA", "url": "https://www.channelnewsasia.com/singapore/shanmugam-drugs-death-penalty-trafficking-serious-crimes-6591921", "counter": "Abolition campaigners argue the evidence that the death penalty deters trafficking is weak."}
+   ]
+  },
+  {
+   "title": "India",
+   "subtitle": "Five stories from the day",
+   "items": [
+    {"headline": "The Lok Sabha votes on the delimitation amendment this afternoon", "summary": "After a debate that ran until 1am, the 132nd Constitution Amendment Bill comes to a vote at 4pm, alongside the delimitation and union territory bills meant to bring in women's reservation before 2029. The opposition objects to using old census data, the risk of gerrymandering and growing the house from 543 to 850 seats.", "source": "The Hindu", "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece", "thread": "india-delimitation"},
+    {"headline": "This year's El Nino is the strongest on record, says the IMD", "summary": "Sea temperatures in the key Pacific zone ran 2.46 degrees above normal in November, the highest in nearly five decades of records. The weather office says El Nino has peaked but will stay at about this level into India's pre-monsoon months, and expects a warmer than usual winter across most of the country.", "source": "Indian Express", "url": "https://indianexpress.com/article/india/2026-el-nino-strongest-ever-surpassed-peak-in-november-says-imd-10985650/"},
+    {"headline": "India says a lapse in the Ganga water treaty would not be a rupture", "summary": "The 1996 water-sharing treaty with Bangladesh expires this month. New Delhi points to an eight-year gap before it was signed, when cooperation carried on, and says a lapse now need not break ties. It wants any new deal to reflect rising demand for drinking water, power and port navigation in Indian states.", "source": "Times of India", "url": "https://timesofindia.indiatimes.com/india/india-stresses-domestic-needs-says-ganga-water-treaty-lapse-is-no-rupture/articleshow/136307392.cms"},
+    {"headline": "Haryana's sugar mills stand idle as cane growers demand a higher price", "summary": "Farmers have stopped harvesting, halting all 14 mills, after the state raised the cane price by only Rs 15 to Rs 430 a quintal. Congress held a tractor rally in Yamunanagar, and farm unions say they will surround the chief minister's home in Kurukshetra on Wednesday unless the price rises to Rs 600.", "source": "The Hindu", "url": "https://www.thehindu.com/news/national/cong-protests-over-sugarcane-sap-in-haryana-farmers-threaten-to-gherao-cms-residence/article71762043.ece"}
+   ]
+  },
+  {
+   "title": "World",
+   "subtitle": "Five stories from the day",
+   "items": [
+    {"headline": "Washington warns US companies that China has become riskier", "summary": "A joint notice from the State and Homeland Security departments and the trade representative says recent Beijing decrees put foreign firms' data and products at risk, could punish them for obeying US export law, and may restrict executives' travel. It lands as Nvidia faces Congress and weeks before Trump hosts Xi in Miami.", "source": "The Guardian", "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"},
+    {"headline": "Kim Jong Un travels to China to meet Xi", "summary": "North Korea's leader left by train on Tuesday for talks with Xi Jinping and is due home on Thursday. The trip comes two weeks before Xi meets Trump at the G20 in Florida, after an attempt to arrange a Trump and Kim meeting in Shenzhen in November came to nothing.", "source": "BBC News", "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"},
+    {"headline": "Nine countries found the first global defence bank", "summary": "Canada, Ukraine, Turkiye, Greece and five others signed the charter in Luxembourg for the Defence Security and Resilience Bank, which aims to raise about 100 billion euros to lend cheaply for defence projects. It has about 4 billion euros committed so far. Britain is staying out, and others have until January to join.", "source": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank"},
+    {"headline": "Los Angeles braces for a storm fed by the record El Nino", "summary": "Mayor Karen Bass asked residents to work from home on Tuesday as forecasters issued the top flood-risk warning for the Los Angeles basin. Homes in recent wildfire burn scars face evacuation over mudslide fears, and a single day could bring more rain than the city usually gets in all of December.", "source": "The Guardian", "url": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work"}
+   ]
+  },
+  {
+   "title": "Explainer",
+   "subtitle": "One idea from today's news, in plain words",
+   "brief": {
+    "label": "What a capability threshold is, and why AI labs want laws built on one",
+    "summary": "A capability threshold is a line drawn at what an AI model can do, not at how big it is or who built it. The idea is simple: below the line, a lab can train and ship as usual; once a model can do something risky, such as help with cyberattacks or escape its own controls, the lab must show matching safety and security measures before going further.\nOn Monday both Anthropic and OpenAI backed versions of this. Dario Amodei proposed laws that would let qualified agencies block training or release of models past certain thresholds without safeguards, and said Anthropic has pushed back pre-training of its next model by six weeks. Sam Altman and Greg Brockman called for evolving limits too, but with no government role, and suggested perplexity, a measure of how well a model predicts text, as a yardstick.\nThe hard part is measurement. A threshold only works if outsiders can test it, and today most evaluations are run by the labs themselves on their own code.\nWhat to take from it: the policy fight is shifting from whether to set limits to who measures them and who enforces them.",
+    "sources": [
+     {"name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"},
+     {"name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"}
+    ]
+   }
+  },
+  {
+   "title": "AI in Singapore",
+   "brief": {
+    "summary": "Lam Research signed a research deal with A*Star on Monday to develop new materials and processes for silicon photonics, which moves data with light to cut power use in AI data centres. A Tracxn report found Singapore firms took about 94 per cent of the region's US$13.5 billion tech funding this year. SPH Media joined Apple's Siri AI news partnership.",
+    "sources": [
+     {"name": "Business Times", "url": "https://www.businesstimes.com.sg/startups-tech/technology/lam-research-partners-singapores-star-silicon-photonics-research"},
+     {"name": "Business Times", "url": "https://www.businesstimes.com.sg/international/asean/singapore-draws-94-tech-funding-south-east-asia-rest-region-faces-deep-winter-report"},
+     {"name": "Straits Times", "url": "https://www.straitstimes.com/singapore/sph-media-and-apple-to-deliver-news-content-to-siri-ai-users-under-new-partnership"}
+    ]
+   }
+  },
+  {
+   "title": "AI worldwide",
+   "subtitle": "Models and products, money, policy and chips",
+   "groups": [
+    {"label": "Models and products", "items": [
+     {"headline": "Amazon launches AI-first documents, spreadsheets and slides", "summary": "AWS is adding Quick Docs, Quick Sheets and Quick Slides to its Quick workspace, where AI agents get their own cursor, leave comments and make tracked changes alongside staff. Docs enters preview in December and the other two in January, from US$20 per user a month. Amazon's earlier WorkDocs never caught on.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"},
+     {"headline": "A wireless Chinese-language brain implant lets an ALS patient speak", "summary": "Researchers in Shanghai say the first clinical trial of a wireless brain-computer interface for Mandarin has restored spontaneous speech to Cai Lei, a former JD.com executive paralysed by ALS. The team says the technology could reach more patients within two to three years. Detailed results have not yet been published.", "source": "South China Morning Post", "url": "https://www.scmp.com/business/article/3376249/chinese-language-brain-computer-interface-helps-als-patient-speak-real-time", "confidence": "single-source"}
+    ]},
+    {"label": "Money", "items": [
+     {"headline": "Ex-Apple chip team's Nuvacore is valued at US$2.2 billion after eight months", "summary": "The founders who sold Nuvia to Qualcomm have raised more than US$200 million in a Coatue-led Series A to build an energy-efficient CPU, with Arm also investing. Chief executive Gerard Williams argues AI agents will push demand for CPUs back up as more inference runs on general-purpose chips. Its design is at an early stage.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/"},
+     {"headline": "Baidu weighs its first cash dividend after six quarters of falling revenue", "summary": "Baidu told the Hong Kong exchange its board will meet on 10 December to consider a first-ever cash dividend, without giving an amount. Analysts read it as a bid to reassure investors as Chinese tech giants face pressure to show their heavy AI spending can pay off, while core search revenue keeps shrinking.", "source": "South China Morning Post", "url": "https://www.scmp.com/tech/article/3376262/baidu-weighs-first-cash-dividend-chinas-tech-giants-face-pressure-ai-returns"}
+    ]},
+    {"label": "Policy and chips", "items": [
+     {"headline": "Anthropic delays its next model and asks for laws to pace AI", "summary": "Dario Amodei says pre-training of Anthropic's next frontier model moves from November to January so the lab can harden security and alignment, with over 100 staff shifted to safety work. He wants laws letting agencies stop models past capability thresholds. OpenAI echoed the call hours later, without a government role.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/", "why": "Capability-threshold rules are the core of your AI governance course, and Singapore's own frameworks may follow whichever model wins.", "counter": "Critics say Anthropic's lobbying and a leaked draft bill suggest the delay is partly positioning."},
+     {"headline": "Gigabyte traces Nvidia servers found in Shanghai to a Malaysian buyer", "summary": "The Taiwanese server maker says a GB300 sample it shipped with export permits to an unnamed Malaysian customer in late 2025 later turned up at a Shanghai data centre. It calls itself a victim and will halt supplies if a breach is confirmed. Malaysia has named Speedmatrix as Megaspeed's local affiliate, but no link is confirmed.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/", "thread": "sea-chip-curbs", "why": "More diversion cases in the region strengthen the case for tight US licensing of chips bound for Singapore data centres."},
+     {"headline": "Nvidia adds compliance chiefs and a tracking rule for foreign clouds", "summary": "Nvidia is creating chief compliance and chief security officer roles and will require all non-US neocloud customers to run its Fleet Intelligence monitoring software, which can produce data on where GPUs are. The data is not sent to Nvidia but is meant to be checkable by US export regulators, days before Huang testifies.", "source": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/", "thread": "nvidia-huang"},
+     {"headline": "China puts export controls on high-end robots and parts", "summary": "Beijing's commerce ministry and customs agency have added certain heavy-duty legged and wheel-legged robots, integrated joints and dexterous robot hands to the dual-use export control list, citing national security. The move mirrors US chip curbs and protects a sector where Chinese firms lead in humanoid hardware.", "source": "South China Morning Post", "url": "https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies"}
+    ]}
+   ]
+  }
+ ]
+}

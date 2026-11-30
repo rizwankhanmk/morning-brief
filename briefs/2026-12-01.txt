@@ -1,0 +1,162 @@
+MORNING BRIEF, Tuesday, 1 December 2026
+
+🌧️ Singapore: 31° / 24°
+🌤️ Navi Mumbai: 32° / 23°
+
+Singapore says it will fight the US tariff plan hard, India's Lok Sabha votes on delimitation this afternoon, and Anthropic and OpenAI both called for limits on how fast frontier AI moves.
+Today: The Lok Sabha votes on the delimitation amendment at 4pm India time (6.30pm in Singapore), and Jensen Huang's closed-door session with three House committees begins in Washington tonight, Singapore time.
+
+STILL DEVELOPING
+US excess-capacity tariffs (day 6): Washington proposes a levy of up to 20 per cent on Singapore, reducible to 10 per cent through a deal. PM Wong now says Singapore will vigorously contest it and calls the overcapacity case misguided, while preparing firms and workers for a tougher trade reality. Comments are due 5 January.
+India's delimitation bill (day 6): The Lok Sabha debated the three bills past midnight and votes on the constitutional amendment at 4pm today. With the DMK on board the government expects more than 370 votes, while the opposition argues over old census data, gerrymandering and the jump to 850 seats.
+Nvidia after Huang's return (day 5): Huang is back as chief executive with S&P reviewing Nvidia's AA rating. The company has added compliance and security chiefs and a chip-tracking rule for foreign cloud customers just before he faces a closed House session this week and a public Senate hearing on Thursday.
+Chip curbs reach Southeast Asia (day 5): US licence rules now cover advanced chips bound for Singapore, Malaysia, Thailand and Indonesia, Megaspeed faces blacklisting and Nvidia server deliveries to the four are on hold. Gigabyte has now traced Blackwell servers found in Shanghai back to a Malaysian buyer, keeping the region's role in diversion in focus.
+
+AAPL  US$354.00  -4.55 (-1.27%)
+GOOGL  US$295.16  +20.21 (+7.35%)
+DBS  S$66.20  +0.05 (+0.08%)
+STI  4,988.56  -6.67 (-0.13%)
+S&P 500  7,345.00  +47.43 (+0.65%)
+Closes for Monday 30 November in New York (AAPL, GOOGL, S&P 500) and on SGX (DBS, STI). Yahoo was rate-limited for a second day, so these come from web search; the S&P 500 is rounded and the DBS and STI figures are late-session readings. No earnings dates for the holdings turned up.
+
+APPLE
+
+From Apple
+Apple has signed commercial deals with news publishers so Siri AI can draw on their past and live reporting when answering general questions. The first group includes AP, the BBC, CNN, The Guardian and The Washington Post, and answers will link back to the publisher. Apple says more global and regional outlets will join as Siri AI reaches more countries.
+Sources: Apple Newsroom https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/
+
+9to5Mac
+
+HomePod mini 2 finally gets Siri AI, in beta
+The third developer betas of iOS 27.3 and audioOS 27.3 switch on Siri AI for the HomePod mini 2, a month after it went on sale without its headline feature. The home's owner needs a Siri AI capable iPhone or iPad, and English support starts in eight countries including Singapore and India.
+Source: 9to5Mac — https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3/
+
+Cracked iPhone Duo screens will now be repaired, not swapped
+With parts reaching Apple Stores and authorised repairers, technicians have been told to fix iPhone Duo units with the known inner display fault before offering a new phone. Repairs reportedly replace the inner display, the hinge assembly and both batteries. Apple earlier said only a small number of units are affected.
+Source: 9to5Mac — https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays/
+
+MacRumors
+
+OpenAI countersues Apple, saying it took hardware secrets and leaned on suppliers
+OpenAI claims a former Apple worker joined its device team for six months, copied designs and manufacturing data, then returned to Apple. It also says Apple pressed shared suppliers to limit OpenAI work, in one case pushing it onto a night shift. Apple's own July suit accuses two OpenAI staff of stealing its secrets.
+Counter-view: Apple says OpenAI's hires took its confidential files, and neither side's claims have been tested in court.
+Source: MacRumors — https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/  [Contested]
+
+Chile's regulator wants rival app stores and a US$80 million fine
+Chile's competition prosecutor has taken Apple to the country's tribunal, arguing that App Store rules since 2019 have locked developers into Apple's 15 to 30 per cent payment system. It wants outside app stores, web downloads and alternative payments allowed. Apple says the rules keep users safe and that it competes with Android.
+Source: MacRumors — https://www.macrumors.com/2026/11/30/apple-could-allow-rival-app-stores-in-chile/
+
+SINGAPORE
+
+PM Wong says Singapore will vigorously contest the US tariff hike
+In a video message, Lawrence Wong called the US claim of excess manufacturing capacity misguided and wrong, and said it showed a superficial reading of Singapore's economy. He warned that Washington could always find new reasons for tariffs, and pledged help for firms and workers plus deeper trade ties with other markets.
+For you: A 10 to 20 per cent levy would hit exporters and DBS's corporate clients, and shapes Singapore hiring in 2027.
+Source: CNA — https://www.channelnewsasia.com/singapore/us-tariffs-singapore-rejects-claims-lawrence-wong-6592371  [Part of: US excess-capacity tariffs]
+
+HDB reserves big jumbo flats for families of five or more
+From 1 December, anyone combining two small flats into a home of 114 square metres or more needs at least five related occupants; smaller conversions need two. The change follows a Telok Blangah jumbo flat listed at S$2.18 million. Singapore has about 2,600 converted flats, and current owners can still sell to anyone eligible.
+Source: Straits Times — https://www.straitstimes.com/singapore/housing/hdb-tightens-rules-for-jumbo-flats-conversion-scheme-to-prioritise-bigger-units-for-larger-families
+
+Singapore launches its first Islamic college, taking students from 2028
+The Singapore College of Islamic Studies will run a four-year undergraduate programme, meeting a long-held wish for homegrown Islamic higher education. At the launch, PM Wong said religious leaders need depth, breadth and judgment, and that Singapore's balance between faiths is precious but fragile. Applications are expected to open in early 2028.
+Source: Straits Times — https://www.straitstimes.com/singapore/politics/spores-first-islamic-college-reflects-countrys-broad-approach-to-faith-and-religion-pm-wong
+
+Support for the death penalty rises to 87 per cent in a government survey
+A 2025 Home Affairs survey found 86.9 per cent of residents back capital punishment for drug trafficking, firearm offences and murder, up from 77.4 per cent in 2023. About 85.6 per cent think removing it would bring more drugs in. Shanmugam cited the figures while announcing new youth anti-drug programmes for 2027.
+Counter-view: Abolition campaigners argue the evidence that the death penalty deters trafficking is weak.
+Source: CNA — https://www.channelnewsasia.com/singapore/shanmugam-drugs-death-penalty-trafficking-serious-crimes-6591921
+
+INDIA
+
+The Lok Sabha votes on the delimitation amendment this afternoon
+After a debate that ran until 1am, the 132nd Constitution Amendment Bill comes to a vote at 4pm, alongside the delimitation and union territory bills meant to bring in women's reservation before 2029. The opposition objects to using old census data, the risk of gerrymandering and growing the house from 543 to 850 seats.
+Source: The Hindu — https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece  [Part of: India's delimitation bill]
+
+This year's El Nino is the strongest on record, says the IMD
+Sea temperatures in the key Pacific zone ran 2.46 degrees above normal in November, the highest in nearly five decades of records. The weather office says El Nino has peaked but will stay at about this level into India's pre-monsoon months, and expects a warmer than usual winter across most of the country.
+Source: Indian Express — https://indianexpress.com/article/india/2026-el-nino-strongest-ever-surpassed-peak-in-november-says-imd-10985650/
+
+India says a lapse in the Ganga water treaty would not be a rupture
+The 1996 water-sharing treaty with Bangladesh expires this month. New Delhi points to an eight-year gap before it was signed, when cooperation carried on, and says a lapse now need not break ties. It wants any new deal to reflect rising demand for drinking water, power and port navigation in Indian states.
+Source: Times of India — https://timesofindia.indiatimes.com/india/india-stresses-domestic-needs-says-ganga-water-treaty-lapse-is-no-rupture/articleshow/136307392.cms
+
+Haryana's sugar mills stand idle as cane growers demand a higher price
+Farmers have stopped harvesting, halting all 14 mills, after the state raised the cane price by only Rs 15 to Rs 430 a quintal. Congress held a tractor rally in Yamunanagar, and farm unions say they will surround the chief minister's home in Kurukshetra on Wednesday unless the price rises to Rs 600.
+Source: The Hindu — https://www.thehindu.com/news/national/cong-protests-over-sugarcane-sap-in-haryana-farmers-threaten-to-gherao-cms-residence/article71762043.ece
+
+WORLD
+
+Washington warns US companies that China has become riskier
+A joint notice from the State and Homeland Security departments and the trade representative says recent Beijing decrees put foreign firms' data and products at risk, could punish them for obeying US export law, and may restrict executives' travel. It lands as Nvidia faces Congress and weeks before Trump hosts Xi in Miami.
+Source: The Guardian — https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks
+
+Kim Jong Un travels to China to meet Xi
+North Korea's leader left by train on Tuesday for talks with Xi Jinping and is due home on Thursday. The trip comes two weeks before Xi meets Trump at the G20 in Florida, after an attempt to arrange a Trump and Kim meeting in Shenzhen in November came to nothing.
+Source: BBC News — https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo
+
+Nine countries found the first global defence bank
+Canada, Ukraine, Turkiye, Greece and five others signed the charter in Luxembourg for the Defence Security and Resilience Bank, which aims to raise about 100 billion euros to lend cheaply for defence projects. It has about 4 billion euros committed so far. Britain is staying out, and others have until January to join.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank
+
+Los Angeles braces for a storm fed by the record El Nino
+Mayor Karen Bass asked residents to work from home on Tuesday as forecasters issued the top flood-risk warning for the Los Angeles basin. Homes in recent wildfire burn scars face evacuation over mudslide fears, and a single day could bring more rain than the city usually gets in all of December.
+Source: The Guardian — https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work
+
+EXPLAINER
+
+What a capability threshold is, and why AI labs want laws built on one
+A capability threshold is a line drawn at what an AI model can do, not at how big it is or who built it. The idea is simple: below the line, a lab can train and ship as usual; once a model can do something risky, such as help with cyberattacks or escape its own controls, the lab must show matching safety and security measures before going further.
+On Monday both Anthropic and OpenAI backed versions of this. Dario Amodei proposed laws that would let qualified agencies block training or release of models past certain thresholds without safeguards, and said Anthropic has pushed back pre-training of its next model by six weeks. Sam Altman and Greg Brockman called for evolving limits too, but with no government role, and suggested perplexity, a measure of how well a model predicts text, as a yardstick.
+The hard part is measurement. A threshold only works if outsiders can test it, and today most evaluations are run by the labs themselves on their own code.
+What to take from it: the policy fight is shifting from whether to set limits to who measures them and who enforces them.
+Sources: TechCrunch https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/; TechCrunch https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/
+
+AI IN SINGAPORE
+
+Lam Research signed a research deal with A*Star on Monday to develop new materials and processes for silicon photonics, which moves data with light to cut power use in AI data centres. A Tracxn report found Singapore firms took about 94 per cent of the region's US$13.5 billion tech funding this year. SPH Media joined Apple's Siri AI news partnership.
+Sources: Business Times https://www.businesstimes.com.sg/startups-tech/technology/lam-research-partners-singapores-star-silicon-photonics-research; Business Times https://www.businesstimes.com.sg/international/asean/singapore-draws-94-tech-funding-south-east-asia-rest-region-faces-deep-winter-report; Straits Times https://www.straitstimes.com/singapore/sph-media-and-apple-to-deliver-news-content-to-siri-ai-users-under-new-partnership
+
+AI WORLDWIDE
+
+Models and products
+
+Amazon launches AI-first documents, spreadsheets and slides
+AWS is adding Quick Docs, Quick Sheets and Quick Slides to its Quick workspace, where AI agents get their own cursor, leave comments and make tracked changes alongside staff. Docs enters preview in December and the other two in January, from US$20 per user a month. Amazon's earlier WorkDocs never caught on.
+Source: TechCrunch — https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/
+
+A wireless Chinese-language brain implant lets an ALS patient speak
+Researchers in Shanghai say the first clinical trial of a wireless brain-computer interface for Mandarin has restored spontaneous speech to Cai Lei, a former JD.com executive paralysed by ALS. The team says the technology could reach more patients within two to three years. Detailed results have not yet been published.
+Source: South China Morning Post — https://www.scmp.com/business/article/3376249/chinese-language-brain-computer-interface-helps-als-patient-speak-real-time  [Single source]
+
+Money
+
+Ex-Apple chip team's Nuvacore is valued at US$2.2 billion after eight months
+The founders who sold Nuvia to Qualcomm have raised more than US$200 million in a Coatue-led Series A to build an energy-efficient CPU, with Arm also investing. Chief executive Gerard Williams argues AI agents will push demand for CPUs back up as more inference runs on general-purpose chips. Its design is at an early stage.
+Source: TechCrunch — https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/
+
+Baidu weighs its first cash dividend after six quarters of falling revenue
+Baidu told the Hong Kong exchange its board will meet on 10 December to consider a first-ever cash dividend, without giving an amount. Analysts read it as a bid to reassure investors as Chinese tech giants face pressure to show their heavy AI spending can pay off, while core search revenue keeps shrinking.
+Source: South China Morning Post — https://www.scmp.com/tech/article/3376262/baidu-weighs-first-cash-dividend-chinas-tech-giants-face-pressure-ai-returns
+
+Policy and chips
+
+Anthropic delays its next model and asks for laws to pace AI
+Dario Amodei says pre-training of Anthropic's next frontier model moves from November to January so the lab can harden security and alignment, with over 100 staff shifted to safety work. He wants laws letting agencies stop models past capability thresholds. OpenAI echoed the call hours later, without a government role.
+For you: Capability-threshold rules are the core of your AI governance course, and Singapore's own frameworks may follow whichever model wins.
+Counter-view: Critics say Anthropic's lobbying and a leaked draft bill suggest the delay is partly positioning.
+Source: TechCrunch — https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/
+
+Gigabyte traces Nvidia servers found in Shanghai to a Malaysian buyer
+The Taiwanese server maker says a GB300 sample it shipped with export permits to an unnamed Malaysian customer in late 2025 later turned up at a Shanghai data centre. It calls itself a victim and will halt supplies if a breach is confirmed. Malaysia has named Speedmatrix as Megaspeed's local affiliate, but no link is confirmed.
+For you: More diversion cases in the region strengthen the case for tight US licensing of chips bound for Singapore data centres.
+Source: TechCrunch — https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/  [Part of: Chip curbs reach Southeast Asia]
+
+Nvidia adds compliance chiefs and a tracking rule for foreign clouds
+Nvidia is creating chief compliance and chief security officer roles and will require all non-US neocloud customers to run its Fleet Intelligence monitoring software, which can produce data on where GPUs are. The data is not sent to Nvidia but is meant to be checkable by US export regulators, days before Huang testifies.
+Source: TechCrunch — https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/  [Part of: Nvidia after Huang's return]
+
+China puts export controls on high-end robots and parts
+Beijing's commerce ministry and customs agency have added certain heavy-duty legged and wheel-legged robots, integrated joints and dexterous robot hands to the dual-use export control list, citing national security. The move mirrors US chip curbs and protects a sector where Chinese firms lead in humanoid hardware.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies
+
+Built by your morning-brief agent at 7:20am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources.

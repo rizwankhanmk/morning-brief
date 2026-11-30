@@ -1,0 +1,33 @@
+Good morning. This is your brief for Tuesday, 1 December 2026.
+
+Weather: Singapore 31 and 24 degrees with rain; Navi Mumbai 32 and 23 degrees with partly cloudy.
+
+Singapore says it will fight the US tariff plan hard, India's Lok Sabha votes on delimitation this afternoon, and Anthropic and OpenAI both called for limits on how fast frontier AI moves.
+
+Today, The Lok Sabha votes on the delimitation amendment at 4pm India time (6.30pm in Singapore), and Jensen Huang's closed-door session with three House committees begins in Washington tonight, Singapore time.
+
+On US excess-capacity tariffs: Washington proposes a levy of up to 20 per cent on Singapore, reducible to 10 per cent through a deal. PM Wong now says Singapore will vigorously contest it and calls the overcapacity case misguided, while preparing firms and workers for a tougher trade reality. Comments are due 5 January.
+
+On India's delimitation bill: The Lok Sabha debated the three bills past midnight and votes on the constitutional amendment at 4pm today. With the DMK on board the government expects more than 370 votes, while the opposition argues over old census data, gerrymandering and the jump to 850 seats.
+
+On Nvidia after Huang's return: Huang is back as chief executive with S&P reviewing Nvidia's AA rating. The company has added compliance and security chiefs and a chip-tracking rule for foreign cloud customers just before he faces a closed House session this week and a public Senate hearing on Thursday.
+
+Apple closed at 354.00, down 1.3 percent.
+
+Alphabet closed at 295.16, up 7.3 percent.
+
+DBS Group closed at 66.20, up 0.1 percent.
+
+In Apple: HomePod mini 2 finally gets Siri AI, in beta. Cracked iPhone Duo screens will now be repaired, not swapped. OpenAI countersues Apple, saying it took hardware secrets and leaned on suppliers.
+
+In Singapore: PM Wong says Singapore will vigorously contest the US tariff hike. HDB reserves big jumbo flats for families of five or more. Singapore launches its first Islamic college, taking students from 2028.
+
+In India: The Lok Sabha votes on the delimitation amendment this afternoon. This year's El Nino is the strongest on record, says the IMD. India says a lapse in the Ganga water treaty would not be a rupture.
+
+In World: Washington warns US companies that China has become riskier. Kim Jong Un travels to China to meet Xi. Nine countries found the first global defence bank.
+
+Today's explainer, What a capability threshold is, and why AI labs want laws built on one. A capability threshold is a line drawn at what an AI model can do, not at how big it is or who built it. The idea is simple: below the line, a lab can train and ship as usual; once a model can do something risky, such as help with cyberattacks or escape its own controls, the lab must show matching safety and security measures before going further. On Monday both Anthropic and OpenAI backed versions of this. Dario Amodei proposed laws that would let qualified agencies block training or release of models past certain thresholds without safeguards, and said Anthropic has pushed back pre-training of its next model by six weeks. Sam Altman and Greg Brockman called for evolving limits too, but with no government role, and suggested perplexity, a measure of how well a model predicts text, as a yardstick. The hard part is measurement. A threshold only works if outsiders can test it, and today most evaluations are run by the labs themselves on their own code. What to take from it: the policy fight is shifting from whether to set limits to who measures them and who enforces them.
+
+In AI worldwide: Amazon launches AI-first documents, spreadsheets and slides. A wireless Chinese-language brain implant lets an ALS patient speak. Ex-Apple chip team's Nuvacore is valued at US$2.2 billion after eight months.
+
+That's the brief. Links are in the email.
