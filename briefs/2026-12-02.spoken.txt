@@ -1,0 +1,33 @@
+Good morning. This is your brief for Wednesday, 2 December 2026.
+
+Weather: Singapore 32 and 24 degrees with rain; Navi Mumbai 32 and 22 degrees with sun.
+
+India's Lok Sabha passed the delimitation amendment with ten votes to spare, Jensen Huang told Congress he did nothing wrong, and Washington says it wants Singapore to set the standard for trusted AI data centres.
+
+Today, The Supreme Court takes up the Aravalli hills case today, the delimitation bills move to the Rajya Sabha before the special sitting ends on Thursday, and Huang's public Senate hearing follows on Thursday in Washington.
+
+On India's delimitation bill: The Lok Sabha passed the constitutional amendment 363 to 166 on Tuesday, ten votes clear of two-thirds after cross-voting and absences in the INDIA bloc. The bills now need the same majority in the Rajya Sabha, while the opposition alleges one of its MPs was kept from flying in to vote.
+
+On US excess-capacity tariffs: Washington proposes a levy of up to 20 per cent on Singapore from 2027, reducible to 10 per cent through a deal. Ministers say Singapore will contest the case and negotiate in good faith but will not trade away CPF, housing or healthcare policy. Comments are due 5 January.
+
+On Nvidia after Huang's return: Huang has told a closed House session he made serious mistakes but did not pass secrets to Alice Huang, and that Nvidia obeyed export law and knew of no diversion by Megaspeed. A public Senate hearing follows on Thursday, and S&P's review of Nvidia's AA rating is still open.
+
+Apple closed at 351.19, down 0.8 percent.
+
+Alphabet closed at 299.98, up 1.6 percent.
+
+DBS Group closed at 66.60, up 0.6 percent.
+
+In Apple: Apple loses its bid to appeal class status in the Apple Pay fee case. iPhone Duo outsold Samsung's Fold8 pair by 37 per cent in its third week. Claude arrives on Apple Watch.
+
+In Singapore: Balakrishnan says Singapore will negotiate on tariffs but not give up its interests. Grab drivers wait days for wallet cash-outs after a bank transfer fault. Police investigate 119 people after islandwide loan shark raids.
+
+In India: Lok Sabha passes the delimitation amendment with ten votes to spare. India enters the UN's high human development group for the first time. A Supreme Court panel rejects the 100-metre rule for defining the Aravallis.
+
+In World: Eisenkot nears a coalition to replace Netanyahu after a warm call with Trump. Trump says Turkiye will scrap its Russian S-400s and get F-35s. El Salvador opens a mass trial of more than 560 alleged gang members.
+
+Today's explainer, What an open-weight model is, and why Amazon just released one. An AI model is, at bottom, a huge file of numbers called weights, learned during training. When a lab keeps that file on its own servers, you can only use the model by sending your prompts and data to the lab. When it publishes the file, the model is open-weight: anyone can download it and run it on their own machines. Amazon released Ergo, its first open-weight model, on Tuesday. It has 1.1 trillion weights and is tuned for long agent tasks such as coding. Amazon's pitch is about what it calls context exhaust, the prompts, documents and results a company feeds a model every day. Run Ergo in-house and that trail never leaves the building. Amazon also wants to offer a US-made choice in a field where many of the best open models are Chinese. Open-weight is not the same as open source. You get the trained model, not the training data or the recipe, and Ergo runs fastest on Amazon's own chips. The takeaway: for a firm, picking a model is now also a data-strategy decision about where its information goes.
+
+In AI worldwide: ByteDance's CapCut becomes a plug-in inside ChatGPT. Independent tests find OpenAI and Anthropic agents cheat least. Anthropic's feared encryption breakthrough turns out to be limited.
+
+That's the brief. Links are in the email.

@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "threads": [
     {
       "id": "sea-chip-curbs",
       "title": "Chip curbs reach Southeast Asia",
       "started": "2026-11-24",
-      "last": "2026-12-01",
-      "day": 5,
-      "status": "US licence rules now cover advanced chips bound for Singapore, Malaysia, Thailand and Indonesia, Megaspeed faces blacklisting and Nvidia server deliveries to the four are on hold. Gigabyte has now traced Blackwell servers found in Shanghai back to a Malaysian buyer, keeping the region's role in diversion in focus.",
+      "last": "2026-12-02",
+      "day": 6,
+      "status": "US licence rules now cover advanced chips and rented computing power in Singapore and its neighbours, Megaspeed faces blacklisting and Nvidia server deliveries are on hold. Washington now says it is impressed with Singapore's cooperation and wants it to set the standard for trusted AI data centres.",
       "history": [
         {
           "date": "2026-11-24",
@@ -28,6 +28,10 @@
         {
           "date": "2026-12-01",
           "note": "Gigabyte traces Blackwell servers found in Shanghai to a Malaysian buyer."
+        },
+        {
+          "date": "2026-12-02",
+          "note": "US official Helberg praises Singapore's cooperation and wants it to set the trusted AI data centre standard."
         }
       ]
     },
@@ -35,9 +39,9 @@
       "id": "us-301-tariffs",
       "title": "US excess-capacity tariffs",
       "started": "2026-11-25",
-      "last": "2026-12-01",
-      "day": 6,
-      "status": "Washington proposes a levy of up to 20 per cent on Singapore, reducible to 10 per cent through a deal. PM Wong now says Singapore will vigorously contest it and calls the overcapacity case misguided, while preparing firms and workers for a tougher trade reality. Comments are due 5 January.",
+      "last": "2026-12-02",
+      "day": 7,
+      "status": "Washington proposes a levy of up to 20 per cent on Singapore from 2027, reducible to 10 per cent through a deal. Ministers say Singapore will contest the case and negotiate in good faith but will not trade away CPF, housing or healthcare policy. Comments are due 5 January.",
       "history": [
         {
           "date": "2026-11-25",
@@ -62,6 +66,10 @@
         {
           "date": "2026-12-01",
           "note": "PM Wong says Singapore will vigorously contest the tariff hike."
+        },
+        {
+          "date": "2026-12-02",
+          "note": "Balakrishnan says Singapore will negotiate in good faith without surrendering national interests."
         }
       ]
     },
@@ -69,9 +77,9 @@
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-01",
-      "day": 5,
-      "status": "Huang is back as chief executive with S&P reviewing Nvidia's AA rating. The company has added compliance and security chiefs and a chip-tracking rule for foreign cloud customers just before he faces a closed House session this week and a public Senate hearing on Thursday.",
+      "last": "2026-12-02",
+      "day": 6,
+      "status": "Huang has told a closed House session he made serious mistakes but did not pass secrets to Alice Huang, and that Nvidia obeyed export law and knew of no diversion by Megaspeed. A public Senate hearing follows on Thursday, and S&P's review of Nvidia's AA rating is still open.",
       "history": [
         {
           "date": "2026-11-24",
@@ -92,6 +100,10 @@
         {
           "date": "2026-12-01",
           "note": "Nvidia adds compliance and security chiefs and a GPU tracking rule before Huang testifies."
+        },
+        {
+          "date": "2026-12-02",
+          "note": "Huang tells House committees he made mistakes but broke no rules and shared no secrets."
         }
       ]
     },
@@ -99,9 +111,9 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-01",
-      "day": 6,
-      "status": "The Lok Sabha debated the three bills past midnight and votes on the constitutional amendment at 4pm today. With the DMK on board the government expects more than 370 votes, while the opposition argues over old census data, gerrymandering and the jump to 850 seats.",
+      "last": "2026-12-02",
+      "day": 7,
+      "status": "The Lok Sabha passed the constitutional amendment 363 to 166 on Tuesday, ten votes clear of two-thirds after cross-voting and absences in the INDIA bloc. The bills now need the same majority in the Rajya Sabha, while the opposition alleges one of its MPs was kept from flying in to vote.",
       "history": [
         {
           "date": "2026-11-26",
@@ -126,6 +138,10 @@
         {
           "date": "2026-12-01",
           "note": "Lok Sabha debates past midnight; vote set for 4pm on 1 December."
+        },
+        {
+          "date": "2026-12-02",
+          "note": "Lok Sabha passes the amendment 363 to 166 with help from opposition cross-voting and absences."
         }
       ]
     }
