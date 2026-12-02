@@ -1,0 +1,33 @@
+Good morning. This is your brief for Thursday, 3 December 2026.
+
+Weather: Singapore 32 and 24 degrees with rain; Navi Mumbai 33 and 22 degrees with sun.
+
+Jensen Huang has admitted Nvidia chips reached China ahead of his public Senate hearing, India's Rajya Sabha votes on delimitation today, and AWS will let companies run Claude inside their own data centres.
+
+Today, India's Rajya Sabha votes on the delimitation bills, PM Wong is in Ho Chi Minh City for talks with Vietnam's leaders, and Jensen Huang testifies in public to the Senate Banking Committee late tonight Singapore time.
+
+On Chip curbs reach Southeast Asia: Washington's licence rules now cover advanced chips and rented computing in Singapore and its neighbours, and the squeeze is showing: Tencent, Alibaba and ByteDance are shifting 2027 budgets to Chinese chips while B300 servers fetch about US$3 million on China's grey market.
+
+On US excess-capacity tariffs: Washington proposes a levy of up to 20 per cent on Singapore from 2027, reducible through a deal. Singapore will contest the case and negotiate, economists call the US argument about CPF dubious, and public comments are due 5 January.
+
+On Nvidia after Huang's return: Huang has now conceded under oath that Nvidia chips reached China, while saying he knew of no diversion by Megaspeed and pointing to his general counsel on compliance. Lawmakers call him wilfully blind; his public Senate Banking hearing is next, and S&P's rating review is still open.
+
+Apple closed at 351.19, down 0.8 percent.
+
+Alphabet closed at 291.63, down 2.8 percent.
+
+DBS Group closed at 66.60, up 0.6 percent.
+
+In Apple: FileMaker Pro now lets AI coding agents build business apps. Apple removes 19 fake Meta Ads Manager apps after a researcher's report. Apple Stores run short of iPhone Duo repair parts.
+
+In Singapore: Economists call the US case against CPF dubious. Government keeps private housing land supply high for early 2027. Travellers on the RTS Link will clear both borders before boarding.
+
+In India: Rajya Sabha votes on the delimitation bills today. Indians are living 3.2 years longer than a decade ago. Asylum claims by Indians in rich countries rose fourfold in five years.
+
+In World: Russian strikes kill at least 25 across Ukraine and damage Germany's Kyiv embassy. US Supreme Court weighs whether states may ban AR-15 style rifles. France takes custody of a Syrian ex-general over the 2013 sarin attacks.
+
+Today's explainer, What on-premises AI means, and why Anthropic just agreed to it. Most people use a large language model the way they use webmail: it runs in someone else's data centre, and prompts travel there and back. On-premises means the reverse. The model and its hardware sit inside the customer's own building, on power and floor space the customer provides, while the vendor manages the machines. Until now Claude was only sold as a cloud service. AWS and Anthropic say enterprises can now run it in their own data centres through AWS AI Factories and Bedrock. The enabler is a new isolation layer, Nitro v7, which walls off prompts, outputs and uploaded files so that neither Amazon nor Anthropic can see them. That matters because the trail of data left by using a model, sometimes called context exhaust, is valuable for training and product ideas, and banks, hospitals and governments do not want to hand it over. There is a commercial reason too. Firms that distrust cloud labs have been turning to open-weight models they can host themselves, and this keeps Claude in the running for those contracts. The takeaway: where a model runs is now a product and governance choice, not only an IT one. Data residency, audit trails and who can read your prompts increasingly decide enterprise deals, in Singapore as much as anywhere.
+
+In AI worldwide: Google launches Gemini 4 Live, a voice model three times faster. OpenAI brings its Dots agent to the US$20 Plus plan. DeepSeek open-sources code to run its models on Huawei chips.
+
+That's the brief. Links are in the email.

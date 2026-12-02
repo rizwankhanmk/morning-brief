@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "threads": [
     {
       "id": "sea-chip-curbs",
       "title": "Chip curbs reach Southeast Asia",
       "started": "2026-11-24",
-      "last": "2026-12-02",
-      "day": 6,
-      "status": "US licence rules now cover advanced chips and rented computing power in Singapore and its neighbours, Megaspeed faces blacklisting and Nvidia server deliveries are on hold. Washington now says it is impressed with Singapore's cooperation and wants it to set the standard for trusted AI data centres.",
+      "last": "2026-12-03",
+      "day": 7,
+      "status": "Washington's licence rules now cover advanced chips and rented computing in Singapore and its neighbours, and the squeeze is showing: Tencent, Alibaba and ByteDance are shifting 2027 budgets to Chinese chips while B300 servers fetch about US$3 million on China's grey market.",
       "history": [
         {
           "date": "2026-11-24",
@@ -32,6 +32,10 @@
         {
           "date": "2026-12-02",
           "note": "US official Helberg praises Singapore's cooperation and wants it to set the trusted AI data centre standard."
+        },
+        {
+          "date": "2026-12-03",
+          "note": "Chinese giants shift Nvidia budgets home; B300 servers hit US$3 million on China's grey market."
         }
       ]
     },
@@ -39,9 +43,9 @@
       "id": "us-301-tariffs",
       "title": "US excess-capacity tariffs",
       "started": "2026-11-25",
-      "last": "2026-12-02",
-      "day": 7,
-      "status": "Washington proposes a levy of up to 20 per cent on Singapore from 2027, reducible to 10 per cent through a deal. Ministers say Singapore will contest the case and negotiate in good faith but will not trade away CPF, housing or healthcare policy. Comments are due 5 January.",
+      "last": "2026-12-03",
+      "day": 8,
+      "status": "Washington proposes a levy of up to 20 per cent on Singapore from 2027, reducible through a deal. Singapore will contest the case and negotiate, economists call the US argument about CPF dubious, and public comments are due 5 January.",
       "history": [
         {
           "date": "2026-11-25",
@@ -70,6 +74,10 @@
         {
           "date": "2026-12-02",
           "note": "Balakrishnan says Singapore will negotiate in good faith without surrendering national interests."
+        },
+        {
+          "date": "2026-12-03",
+          "note": "Economists tell CNA the US argument about CPF is dubious."
         }
       ]
     },
@@ -77,9 +85,9 @@
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-02",
-      "day": 6,
-      "status": "Huang has told a closed House session he made serious mistakes but did not pass secrets to Alice Huang, and that Nvidia obeyed export law and knew of no diversion by Megaspeed. A public Senate hearing follows on Thursday, and S&P's review of Nvidia's AA rating is still open.",
+      "last": "2026-12-03",
+      "day": 7,
+      "status": "Huang has now conceded under oath that Nvidia chips reached China, while saying he knew of no diversion by Megaspeed and pointing to his general counsel on compliance. Lawmakers call him wilfully blind; his public Senate Banking hearing is next, and S&P's rating review is still open.",
       "history": [
         {
           "date": "2026-11-24",
@@ -104,6 +112,10 @@
         {
           "date": "2026-12-02",
           "note": "Huang tells House committees he made mistakes but broke no rules and shared no secrets."
+        },
+        {
+          "date": "2026-12-03",
+          "note": "Huang admits some chips reached China and says Vance urged the board to reinstate him."
         }
       ]
     },
@@ -111,9 +123,9 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-02",
-      "day": 7,
-      "status": "The Lok Sabha passed the constitutional amendment 363 to 166 on Tuesday, ten votes clear of two-thirds after cross-voting and absences in the INDIA bloc. The bills now need the same majority in the Rajya Sabha, while the opposition alleges one of its MPs was kept from flying in to vote.",
+      "last": "2026-12-03",
+      "day": 8,
+      "status": "The Lok Sabha passed the amendment 363 to 166 and the Rajya Sabha votes on Thursday, where NCP, AIADMK, BRS, BJD and YSRCP have promised support. If it clears, at least 14 state legislatures must ratify it before a Delimitation Commission can be set up.",
       "history": [
         {
           "date": "2026-11-26",
@@ -142,6 +154,10 @@
         {
           "date": "2026-12-02",
           "note": "Lok Sabha passes the amendment 363 to 166 with help from opposition cross-voting and absences."
+        },
+        {
+          "date": "2026-12-03",
+          "note": "Rajya Sabha debates the bills late into the night ahead of Thursday's vote."
         }
       ]
     }

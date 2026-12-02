@@ -1,0 +1,160 @@
+MORNING BRIEF, Thursday, 3 December 2026
+
+🌧️ Singapore: 32° / 24°
+☀️ Navi Mumbai: 33° / 22°
+
+Jensen Huang has admitted Nvidia chips reached China ahead of his public Senate hearing, India's Rajya Sabha votes on delimitation today, and AWS will let companies run Claude inside their own data centres.
+Today: India's Rajya Sabha votes on the delimitation bills, PM Wong is in Ho Chi Minh City for talks with Vietnam's leaders, and Jensen Huang testifies in public to the Senate Banking Committee late tonight Singapore time.
+
+STILL DEVELOPING
+Chip curbs reach Southeast Asia (day 7): Washington's licence rules now cover advanced chips and rented computing in Singapore and its neighbours, and the squeeze is showing: Tencent, Alibaba and ByteDance are shifting 2027 budgets to Chinese chips while B300 servers fetch about US$3 million on China's grey market.
+US excess-capacity tariffs (day 8): Washington proposes a levy of up to 20 per cent on Singapore from 2027, reducible through a deal. Singapore will contest the case and negotiate, economists call the US argument about CPF dubious, and public comments are due 5 January.
+Nvidia after Huang's return (day 7): Huang has now conceded under oath that Nvidia chips reached China, while saying he knew of no diversion by Megaspeed and pointing to his general counsel on compliance. Lawmakers call him wilfully blind; his public Senate Banking hearing is next, and S&P's rating review is still open.
+India's delimitation bill (day 8): The Lok Sabha passed the amendment 363 to 166 and the Rajya Sabha votes on Thursday, where NCP, AIADMK, BRS, BJD and YSRCP have promised support. If it clears, at least 14 state legislatures must ratify it before a Delimitation Commission can be set up.
+
+AAPL  US$351.19  -2.81 (-0.79%)
+GOOGL  US$291.63  -8.35 (-2.78%)
+DBS  S$66.60  +0.40 (+0.60%)
+STI  4,975.17  -23.52 (-0.47%)
+S&P 500  7,401.26  -2.94 (-0.04%)
+Yahoo was rate-limited for a fourth day, so these come from web search. GOOGL, the S&P 500 and the STI are Wednesday 2 December closes, each from a single report; AAPL and DBS are still Tuesday 1 December closes because no Wednesday figure could be confirmed. No earnings dates for the holdings turned up; the Fed decides on rates on 9 December.
+
+APPLE
+
+From Apple
+The Newsroom has been quiet since Monday. On Wednesday Apple welcomed the UK Supreme Court's ruling that overturned a US$502 million patent award to Optis, saying it is always willing to pay a fair price for technology and that the High Court can now revisit a reasonable rate for essential cellular patents, which it called important for smaller UK businesses.
+Sources: 9to5Mac https://9to5mac.com/2026/12/02/apple-wins-appeal-in-502m-optis-patent-case-due-to-two-mistakes-by-court/
+
+9to5Mac
+
+FileMaker Pro now lets AI coding agents build business apps
+Apple's Claris subsidiary has opened early access to an Agentic Development Kit that connects tools such as Claude Code, Codex and Cursor to FileMaker Pro. Users can describe changes in plain language to build databases, scripts and screens, or ask agents to map old projects. The preview build runs until February 2027.
+Source: 9to5Mac — https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/
+
+Apple removes 19 fake Meta Ads Manager apps after a researcher's report
+Security researcher Hussein Saleh showed that 19 apps passed App Review as ordinary business tools, then switched remotely into fake Meta logins once approved. Two ran as paid ads above Meta's own app in search. Apple pulled all of them, despite tightening its rules on bait-and-switch apps in October.
+Source: 9to5Mac — https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/
+
+MacRumors
+
+Apple Stores run short of iPhone Duo repair parts
+So many iPhone Duo screens need fixing that stores lack replacement components, according to an internal memo reported by Bloomberg. A cracked screen means replacing the hinge, both batteries and the inner display, so staff may swap whole devices instead. Overall stock of new units is improving before the holidays.
+Source: MacRumors — https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/
+
+Apple job listings show it preparing to sell through AI agents
+Postings for an agentic experience strategist and an agentic experience intelligence lead say Apple's online store is building commerce infrastructure for a world where AI agents shop for people. Axios spotted the listings. Amazon, by contrast, has blocked Meta's Muse agent and is suing Perplexity over its shopping agent.
+For you: Agentic commerce roles at Apple are exactly the product and strategy openings your job search targets, and the shift could matter for AAPL.
+Source: MacRumors — https://www.macrumors.com/2026/12/02/apple-job-listings-sell-products-via-ai-agents/
+
+SINGAPORE
+
+Economists call the US case against CPF dubious
+OCBC's Selena Ling says the US trade office jumped to the conclusion that CPF savings suppress spending and create factory overcapacity. ISEAS fellow Jayant Menon calls it a somewhat desperate attempt to stretch an industry concept to a whole economy, and notes CPF also funds home purchases, which supports consumption.
+For you: A tariff of up to 20 per cent would hit Singapore exporters and bank lending, which matters for your DBS holding.
+Counter-view: The USTR maintains that mandatory savings hold down household spending and feed Singapore's current account surplus.
+Source: CNA — https://www.channelnewsasia.com/singapore/cpf-us-tariffs-domestic-consumption-savings-6598306  [Part of: US excess-capacity tariffs]
+
+Government keeps private housing land supply high for early 2027
+The first-half 2027 sales programme offers 4,760 private homes on the confirmed list, almost half above the 2021 to 2023 average, including a rare executive condo site in Simei. The pipeline of private homes due over the next four to five years rises to about 63,000 units.
+Source: Straits Times — https://www.straitstimes.com/singapore/housing/land-supply-for-private-housing-steady-at-a-high-level-in-first-half-2027-mnd
+
+Travellers on the RTS Link will clear both borders before boarding
+Passengers heading to Johor Bahru will pass Singapore and Malaysia immigration at Woodlands North and walk straight out at Bukit Chagar, and the reverse applies southbound. The station is about ten times the size of a normal MRT stop, links to the Thomson-East Coast Line and opens around February 2027.
+Source: Straits Times — https://www.straitstimes.com/singapore/transport/travellers-can-clear-singapore-malaysia-immigration-at-woodlands-north-before-taking-rts-link-to-jb
+
+IMDA and K-drama studio CJ ENM sign a S$50 million co-production deal
+The three-year agreement will see Singapore firms co-develop dramas and variety shows with the company behind Goblin and Crash Landing On You, with access to its Studio Dragon unit and distribution networks. Singapore writers and producers are meant to work on set in Korea in senior roles.
+Source: Straits Times — https://www.straitstimes.com/singapore/singapore-and-k-drama-powerhouse-cj-enm-to-co-produce-tv-shows-in-50m-partnership
+
+INDIA
+
+Rajya Sabha votes on the delimitation bills today
+After a late-night debate the upper house votes on Thursday on the three bills. If they pass, the constitutional amendment still needs ratification by at least 14 state legislatures before presidential assent, and only then can a commission led by a Supreme Court judge redraw seats under the 50 per cent increase formula.
+Source: Indian Express — https://indianexpress.com/article/india/delimitation-linked-bills-in-rajya-sabha-today-what-next-10989129/  [Part of: India's delimitation bill]
+
+Indians are living 3.2 years longer than a decade ago
+The UN's Human Development Report puts life expectancy at 72.5 years in 2025, with women at 74.1 and men at 71. Maternal deaths fell from 129 to 80 per 100,000 live births between 2015 and 2023, a drop of nearly 38 per cent, as India's HDI reached 0.7.
+Source: Times of India — https://timesofindia.indiatimes.com/india/indians-living-longer-maternal-deaths-down/articleshow/136392739.cms
+
+Asylum claims by Indians in rich countries rose fourfold in five years
+An OECD report counts at least 38,122 new asylum applications by Indians in member countries outside the US in 2025, plus 10,417 in partial US data, against 11,033 in 2020. Claims rose in Australia and fell in Canada, though different reporting methods make the comparison rough.
+Source: Times of India — https://timesofindia.indiatimes.com/world/rest-of-world/asylum-claims-by-indians-rise-across-oecd-nations/articleshow/136394361.cms
+
+Bangladesh PM's aide says Hasina would be executed on live television
+Md Rashed Khan, an aide to Prime Minister Tarique Rahman, said preparations were in place to carry out the death sentence if Sheikh Hasina returns from India, as she has said she will on 16 December. Another adviser spoke of a wall of resistance along the Indian border.
+Source: Times of India — https://timesofindia.indiatimes.com/world/south-asia/if-sheikh-hasina-returns-her-execution-will-be-shown-live-bangladesh-pms-aide/articleshow/136391707.cms  [Single source]
+
+WORLD
+
+Russian strikes kill at least 25 across Ukraine and damage Germany's Kyiv embassy
+Drones hit Kyiv's historic centre, killing at least ten and setting cars alight between the National Opera and the German embassy, whose facade was damaged. A strike on Kharkiv's main bus station killed six, with more deaths in Zaporizhzhia, Odesa, Poltava and Donetsk, and over 90 injured nationwide.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cx7v2m90p87qo
+
+US Supreme Court weighs whether states may ban AR-15 style rifles
+In two hours of argument the justices questioned lawyers on history, firearm design and how these rifles are used. Eleven states and Washington DC ban them; the Trump administration argued against the bans, while Justice Sotomayor said the rifle's real effectiveness lies in how many people it can kill.
+Source: BBC News — https://www.bbc.co.uk/news/articles/c3174x15x75wo
+
+France takes custody of a Syrian ex-general over the 2013 sarin attacks
+Lebanon extradited Bassam al-Hassan, a former adviser to Bashar al-Assad and liaison to Syria's chemical weapons research centre. French prosecutors accuse him of complicity in crimes against humanity over the August 2013 attacks near Damascus, which killed about 1,400 people. Assad and his brother face French warrants too.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan
+
+Congress sends a new Epstein files bill to Trump
+The Senate passed it unopposed a day after a 419-vote House majority. It would let victims, state attorneys general and lawmakers sue the Justice Department over withheld files and give victims unredacted records that mention them. The Justice Department has criticised the bill, and it is unclear whether Trump will sign.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk
+
+EXPLAINER
+
+What on-premises AI means, and why Anthropic just agreed to it
+Most people use a large language model the way they use webmail: it runs in someone else's data centre, and prompts travel there and back. On-premises means the reverse. The model and its hardware sit inside the customer's own building, on power and floor space the customer provides, while the vendor manages the machines.
+Until now Claude was only sold as a cloud service. AWS and Anthropic say enterprises can now run it in their own data centres through AWS AI Factories and Bedrock. The enabler is a new isolation layer, Nitro v7, which walls off prompts, outputs and uploaded files so that neither Amazon nor Anthropic can see them. That matters because the trail of data left by using a model, sometimes called context exhaust, is valuable for training and product ideas, and banks, hospitals and governments do not want to hand it over.
+There is a commercial reason too. Firms that distrust cloud labs have been turning to open-weight models they can host themselves, and this keeps Claude in the running for those contracts.
+The takeaway: where a model runs is now a product and governance choice, not only an IT one. Data residency, audit trails and who can read your prompts increasingly decide enterprise deals, in Singapore as much as anywhere.
+Sources: TechCrunch https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+
+AI IN SINGAPORE
+
+Jensen Huang has conceded under oath that Nvidia chips were diverted to China, and Business Times notes Singapore prosecutors had already charged executives of an Nvidia customer while he was still denying it. In a brighter sign for the hub story, robotics firm Clobotics has opened its global business headquarters in Punggol, citing Singapore's neutral position between Washington and Beijing.
+Sources: Business Times https://www.businesstimes.com.sg/startups-tech/technology/jensen-huang-says-nvidia-chips-were-diverted-china-reversing-denials; Business Times https://www.businesstimes.com.sg/startups-tech/granite-asia-backed-robotics-firm-clobotics-wants-singapore-its-global-business-hub
+
+AI WORLDWIDE
+
+Models and products
+
+Google launches Gemini 4 Live, a voice model three times faster
+The new model can also watch a live camera feed or screen and speak up when something changes, a feature the visual-assistance service Aira is testing. Live translation now waits about two seconds instead of three, and the launch comes a week before Google's Gemini smart glasses go on sale on 10 December.
+For you: A faster voice model and glasses launch on 10 December are the near-term product bets behind your GOOGL holding.
+Source: The Verge — https://www.theverge.com/tech/1048977/google-gemini-4-live-launch
+
+OpenAI brings its Dots agent to the US$20 Plus plan
+Dots, which runs tasks on its own virtual computer and connects to more than 10,000 plug-ins, was previously limited to costlier tiers. It now reaches Plus users and the EU, UK and Switzerland, gains an activity view to stop running tasks, and can pay through ChatGPT's wallet for US subscribers.
+Source: TechCrunch — https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/
+
+DeepSeek open-sources code to run its models on Huawei chips
+The Hangzhou lab released optimised inference code that lets its DeepInfer engine serve DeepSeek V4.1 Flash on Huawei's Ascend hardware. DeepSeek says the setup already handles heavy production traffic with world-leading latency and cost, a step in China's push to run large AI services on home-grown silicon.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny  [Single source]
+
+Money
+
+Jio and Accenture form a US$480 million enterprise AI venture
+Each side puts in US$240 million. The venture will build and test automation products inside Reliance's telecom, retail and energy businesses, then sell them to companies in the US and Europe through Accenture's 9,000 clients. Former Accenture products chief Senthil Ramani will lead it from mid to late 2027.
+Source: TechCrunch — https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/
+
+Ora raises US$75 million to make websites easier for AI agents
+The San Francisco startup, six months old and now valued at US$435 million, is backed by Sequoia, Index and Bessemer. It says agents browsing sites built for people burn up to 45 times as many tokens, and it helps businesses adapt their sites for agent traffic without a rebuild.
+Source: TechCrunch — https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/
+
+Policy and chips
+
+Huang admits chip diversion and says Vance lobbied Nvidia's board
+In nearly 12 hours of closed testimony Huang acknowledged some Nvidia chips reached China, but could not say how many went to Megaspeed and pinned compliance on general counsel Tim Teter, questioned on Wednesday. A committee member says Huang confirmed Vice President Vance urged the board to reinstate him.
+Source: TechCrunch — https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/  [Part of: Nvidia after Huang's return]
+
+Tencent, Alibaba and ByteDance shift Nvidia budgets to Chinese chips
+Four people familiar with the plans say the three are moving part of their 2027 spending on Nvidia chips and rented computing to domestic suppliers. The trigger is last month's US curbs on Chinese access to advanced Nvidia computing in overseas data centres, mostly in Southeast Asia.
+Source: South China Morning Post — https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources  [Single source; Part of: Chip curbs reach Southeast Asia]
+
+Nvidia B300 servers fetch about US$3 million on China's grey market
+Resellers say an eight-chip B300 server now sells for around 22 million yuan, up nearly half in a few months and more than double US prices of US$770,000 to US$1.2 million. Chinese developers are still struggling to move off Nvidia's software ecosystem as Washington closes loopholes.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3376587/nvidia-servers-hit-us3m-chinas-grey-market-us-closes-loopholes  [Part of: Chip curbs reach Southeast Asia]
+
+Built by your morning-brief agent at 7:20am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources.

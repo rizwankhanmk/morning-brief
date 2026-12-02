@@ -1,0 +1,11 @@
+Morning Brief, Thu 3 Dec
+🌧️ Singapore 32/24 · ☀️ Navi Mumbai 33/22
+Jensen Huang has admitted Nvidia chips reached China ahead of his public Senate hearing, India's Rajya Sabha votes on delimitation today, and AWS will let companies run Claude inside their own data centres.
+Today: India's Rajya Sabha votes on the delimitation bills, PM Wong is in Ho Chi Minh City for talks with Vietnam's leaders, and Jensen Huang testifies in public to the Senate Banking Committee late tonight Singapore time.
+AAPL 351.19 (-0.8%) · GOOGL 291.63 (-2.8%) · DBS 66.60 (+0.6%) · STI 4,975.17 (-0.5%) · S&P 500 7,401.26 (-0.0%)
+Top:
+- FileMaker Pro now lets AI coding agents build business apps (Apple)
+- Economists call the US case against CPF dubious (Singapore)
+- Rajya Sabha votes on the delimitation bills today (India)
+- Russian strikes kill at least 25 across Ukraine and damage Germany's Kyiv embassy (World)
+- Google launches Gemini 4 Live, a voice model three times faster (AI worldwide)
