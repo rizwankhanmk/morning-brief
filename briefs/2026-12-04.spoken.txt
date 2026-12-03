@@ -1,0 +1,35 @@
+Good morning. This is your brief for Friday, 4 December 2026.
+
+Weather: Singapore 32 and 24 degrees with rain; Navi Mumbai 33 and 23 degrees with partly cloudy.
+
+Jensen Huang told senators he believes Nvidia chips were smuggled into China, India's Parliament has now fully passed the delimitation bills, and the explainer looks at why Big Tech suddenly wants everyone on post-quantum encryption.
+
+Today, PM Wong is in Ipoh for the Malaysia-Singapore Leaders' Retreat with Anwar Ibrahim, Kyiv holds a day of mourning, and West Bengal's assembly opens its winter session with no opposition leader agreed.
+
+On Chip curbs reach Southeast Asia: Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. RSIS argues they weigh more on US-Singapore ties than the tariffs, and Nomura expects up to US$20 billion a year of Chinese chip spending to shift to local suppliers.
+
+On US excess-capacity tariffs: Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January.
+
+On Nvidia after Huang's return: In his first public hearing Huang said he believes Nvidia chips were smuggled into China through customers and denied lying about Megaspeed. Warren says his past denials amount to lying to Congress, Schumer promises more investigations, and Trump says his support could change.
+
+Apple closed at 350.95, down 0.1 percent.
+
+Alphabet closed at 291.63, down 2.8 percent.
+
+DBS Group closed at 66.55, down 0.1 percent.
+
+In The week in five: Nvidia's chief went from reinstated to grilled under oath. India redrew the path to a bigger Lok Sabha. Singapore chose to fight the US tariff case and talk at the same time.
+
+In Apple: Apple says leaker Jon Prosser is still withholding evidence. iOS 27.2 quietly watermarks AI-edited photos. HomeView orders now ship in February.
+
+In Singapore: Workers' Party backs fighting the US tariffs but rules out trading CPF. Data breaches at Azalea and UOB Kay Hian hit about 172,000 people. MediSave will cover CT, MRI and ultrasound scans in Malaysia from mid-2027.
+
+In India: Delimitation amendment heads to the states, where the NDA governs 20. UP exam aspirants protest after courts void three recruitment results. Mumbai police arrest a fake landlord linked to 28 fraud complaints.
+
+In World: Russia hits a Kyiv shopping centre on a third straight day of strikes. Ethiopia's parliament clears the way for Abiy Ahmed to become president. Canada's Carney drops the 2030 climate target.
+
+Today's explainer, What post-quantum cryptography is, and why Big Tech wants it now. Most of the internet is locked with public-key cryptography, schemes like RSA and elliptic curves whose safety rests on maths problems, such as factoring enormous numbers, that ordinary computers would need millennia to solve. A large quantum computer could solve them quickly, so in 2024 the US standards body NIST published replacement algorithms built on different maths. That family is post-quantum cryptography. This week the NSA warned of unspecified recent discoveries threatening today's encryption, and Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Cloudflare and Oracle jointly urged organisations to switch as soon as possible. Officials pointed to the maths abilities of frontier AI models, though CISA says those advances pose no immediate, widespread threat and nobody has shown a practical attack. Bitcoin, whose wallets rely on elliptic curves, still fell about 14 per cent to a two-year low. Why hurry? Because of harvest now, decrypt later: data stolen today can be stored and opened once the locks weaken, so bank records, health files and state secrets need new locks years before any break arrives. What to take from it: treat encryption as something with an expiry date, and ask every vendor when its post-quantum plan lands.
+
+In AI worldwide: Vibe-coding platforms start running their users' Google Ads. Google tests Pillowfort, a tool for making games with Gemini 4. Amazon pulls unapproved AI chatbot toys for children.
+
+That's the brief. Links are in the email.

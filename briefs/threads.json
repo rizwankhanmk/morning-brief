@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "threads": [
     {
       "id": "sea-chip-curbs",
       "title": "Chip curbs reach Southeast Asia",
       "started": "2026-11-24",
-      "last": "2026-12-03",
-      "day": 7,
-      "status": "Washington's licence rules now cover advanced chips and rented computing in Singapore and its neighbours, and the squeeze is showing: Tencent, Alibaba and ByteDance are shifting 2027 budgets to Chinese chips while B300 servers fetch about US$3 million on China's grey market.",
+      "last": "2026-12-04",
+      "day": 8,
+      "status": "Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. RSIS argues they weigh more on US-Singapore ties than the tariffs, and Nomura expects up to US$20 billion a year of Chinese chip spending to shift to local suppliers.",
       "history": [
         {
           "date": "2026-11-24",
@@ -36,6 +36,10 @@
         {
           "date": "2026-12-03",
           "note": "Chinese giants shift Nvidia budgets home; B300 servers hit US$3 million on China's grey market."
+        },
+        {
+          "date": "2026-12-04",
+          "note": "Nomura sees up to US$20 billion a year of Chinese chip spending moving home; RSIS says chip rules matter more than tariffs."
         }
       ]
     },
@@ -43,9 +47,9 @@
       "id": "us-301-tariffs",
       "title": "US excess-capacity tariffs",
       "started": "2026-11-25",
-      "last": "2026-12-03",
-      "day": 8,
-      "status": "Washington proposes a levy of up to 20 per cent on Singapore from 2027, reducible through a deal. Singapore will contest the case and negotiate, economists call the US argument about CPF dubious, and public comments are due 5 January.",
+      "last": "2026-12-04",
+      "day": 9,
+      "status": "Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January.",
       "history": [
         {
           "date": "2026-11-25",
@@ -78,6 +82,10 @@
         {
           "date": "2026-12-03",
           "note": "Economists tell CNA the US argument about CPF is dubious."
+        },
+        {
+          "date": "2026-12-04",
+          "note": "Workers' Party backs contesting the tariffs but says CPF must not be a concession."
         }
       ]
     },
@@ -85,9 +93,9 @@
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-03",
-      "day": 7,
-      "status": "Huang has now conceded under oath that Nvidia chips reached China, while saying he knew of no diversion by Megaspeed and pointing to his general counsel on compliance. Lawmakers call him wilfully blind; his public Senate Banking hearing is next, and S&P's rating review is still open.",
+      "last": "2026-12-04",
+      "day": 8,
+      "status": "In his first public hearing Huang said he believes Nvidia chips were smuggled into China through customers and denied lying about Megaspeed. Warren says his past denials amount to lying to Congress, Schumer promises more investigations, and Trump says his support could change.",
       "history": [
         {
           "date": "2026-11-24",
@@ -116,6 +124,10 @@
         {
           "date": "2026-12-03",
           "note": "Huang admits some chips reached China and says Vance urged the board to reinstate him."
+        },
+        {
+          "date": "2026-12-04",
+          "note": "Huang tells the Senate he believes chips were smuggled to China via customers; Warren accuses him of lying."
         }
       ]
     },
@@ -123,9 +135,9 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-03",
-      "day": 8,
-      "status": "The Lok Sabha passed the amendment 363 to 166 and the Rajya Sabha votes on Thursday, where NCP, AIADMK, BRS, BJD and YSRCP have promised support. If it clears, at least 14 state legislatures must ratify it before a Delimitation Commission can be set up.",
+      "last": "2026-12-04",
+      "day": 9,
+      "status": "Both Houses have passed the amendment, the Rajya Sabha by 177 to 65. At least 14 state legislatures must now ratify it; the NDA governs 20, Rajasthan says it will go first, and ratification could be done by February or March 2027.",
       "history": [
         {
           "date": "2026-11-26",
@@ -158,6 +170,10 @@
         {
           "date": "2026-12-03",
           "note": "Rajya Sabha debates the bills late into the night ahead of Thursday's vote."
+        },
+        {
+          "date": "2026-12-04",
+          "note": "Rajya Sabha passes the amendment 177 to 65; ratification by 14 states comes next."
         }
       ]
     }
