@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-05",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 32,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "sun",
+      "high": 33,
+      "low": 24
+    }
+  ],
+  "lede": "Nvidia is filing its quarterly report late and dragged Wall Street down with it, India's central bank made its biggest rate hike in four years, and the explainer asks why DeepSeek might stop giving away its best models.",
+  "today": "PM Wong and Anwar Ibrahim exchange agreements on science, technology and youth at their Ipoh retreat, Modi joins the top police officers' conference in Delhi, and Nvidia's delayed 10-Q is due within five days.",
+  "threads": [
+    {
+      "id": "sea-chip-curbs",
+      "title": "Chip curbs reach Southeast Asia",
+      "day": 8,
+      "status": "Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. RSIS argues they weigh more on US-Singapore ties than the tariffs, and Nomura expects up to US$20 billion a year of Chinese chip spending to shift to local suppliers."
+    },
+    {
+      "id": "us-301-tariffs",
+      "title": "US excess-capacity tariffs",
+      "day": 9,
+      "status": "Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January."
+    },
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "day": 9,
+      "status": "Nvidia says it will file its quarterly report late because of the board's investigation into Huang and possible export-control breaches, admitting weak internal controls. Its shares fell about 8 per cent on Friday, Trump is still backing Huang, and Warren wants a Justice Department referral."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "day": 10,
+      "status": "Parliament has passed the package lifting the Lok Sabha cap from 550 to 850 seats with a uniform 50 per cent rise for every state and a freeze on shares until 2051. The Centre has asked states to ratify; 14 legislatures must agree."
+    },
+    {
+      "id": "sg-finance-breaches",
+      "title": "Breaches at Singapore investment firms",
+      "day": 2,
+      "status": "Hackers took personal data on about 172,000 customers of Azalea and UOB Kay Hian. MAS has put the whole financial sector on heightened alert and is pressing both firms on root causes. No passwords or unauthorised trades have been found so far."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 345.87,
+      "change": -1.04,
+      "change_pct": -0.3
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 285.39,
+      "change": -6.32,
+      "change_pct": -2.17
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 66.7,
+      "change": 0.05,
+      "change_pct": 0.08
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 5008.41,
+      "change": -6.43,
+      "change_pct": -0.13
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7294.9,
+      "change": -111.1,
+      "change_pct": -1.5
+    }
+  ],
+  "stocks_note": "Yahoo was rate-limited again, so these are Friday 4 December closes taken from web search. The S&P 500 level is estimated from the BBC's report of a fall of about 1.5 per cent, so treat it as approximate. No earnings dates for the holdings fall in the coming week.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: ValueError: fewer than two closes",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: Connection reset by peer",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: Connection reset by peer",
+    "feed ai_singapore https://www.businesstimes.com.sg/rss/technology: reachable but nothing in the last 48h"
+  ],
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's newest statement came from marketing chief Greg Joswiak on 3 December: more than 400,000 apps are now optimised for the iPhone Duo, double the 200,000 of a few weeks earlier. The count covers apps built with the iOS 27.1 developer kit or later, which fill both of the phone's displays. The Newsroom's last post was the App Store Awards.",
+        "source": "MacRumors",
+        "url": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "Tim Cook says TSMC Arizona will make over 100 million Apple chips this year",
+              "summary": "At the groundbreaking for the fifth phase of TSMC's Phoenix campus, Cook called Apple the site's first and largest customer and tied it to Apple's US$600 billion US pledge. He said the plant will produce more than 100 million chips for iPhone, iPad and Apple Watch in 2026.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "Apple loses its bid for an early appeal in the Apple Pay fees case",
+              "summary": "The Ninth Circuit voted 2 to 1 against letting Apple appeal now, so US banks and credit unions can keep suing as a class. They say blocking rival tap-to-pay wallets let Apple charge 0.15 per cent per credit purchase. No ruling on whether Apple broke antitrust law yet.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/",
+              "why": "Apple Pay fees are a steady services income line for your AAPL holding; a class win could force refunds and lower fees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "MAS puts the financial sector on heightened alert after two breaches",
+          "summary": "After hackers took personal data from Azalea Investment Management and UOB Kay Hian, affecting about 87,000 and 85,000 people, MAS raised its alert level across the sector and is pressing both firms on root causes. No passwords or unauthorised trades have been found, but customers are told to watch for scams.",
+          "source": "Mothership",
+          "url": "https://mothership.sg/2026/12/mas-places-financial-sector-on-heightened-alert-after-data-breaches-hit-spore-investment-firms/",
+          "thread": "sg-finance-breaches"
+        },
+        {
+          "headline": "Wong and Anwar meet in Ipoh to find new ways to work together",
+          "summary": "PM Wong arrived in Ipoh on Friday for the annual Malaysia-Singapore Leaders' Retreat, saying an uncertain world makes closer ties more important. Over Saturday's talks the two leaders will co-chair Cabinet-level meetings and witness agreements on science and technology, youth and sports.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/politics/more-important-for-spore-and-msia-to-find-new-ways-to-work-together-in-uncertain-world-pm-wong"
+        },
+        {
+          "headline": "Singapore says Indonesian power at 27 US cents a unit is too dear",
+          "summary": "Indonesia's energy minister floated that price for green electricity exports. The trade and energy ministry says it works out to about 35 Singapore cents per kWh before transmission, at least 56 to 72 per cent above what local users pay, so imports at that price are unlikely in a liberalised market.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/meti-indonesia-electricity-energy-import-bahlil-27-cents-kwh-6604956"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "RBI raises the repo rate by 50 basis points to 6 per cent",
+          "summary": "The biggest increase in four years came after retail inflation hit 6.09 per cent, above the central bank's 6 per cent ceiling. The committee voted 5 to 1, twice the move most economists expected, kept a tightening stance and still raised its growth forecast for the year to 7.5 per cent.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/emis-to-rise-as-rbi-ups-repo-rate-50-bps-biggest-increase-in-4-years/articleshow/136465716.cms",
+          "why": "Home and car loan EMIs for the family in Navi Mumbai will rise; floating-rate borrowers should expect higher instalments within months."
+        },
+        {
+          "headline": "What the delimitation package actually changes",
+          "summary": "The amendment lifts the Lok Sabha ceiling from 550 to 850 seats and state assemblies from 500 to 650. The first redraw gives every state a uniform 50 per cent rise, and states' relative shares stay frozen on the 1971 census until 2051, protecting Tamil Nadu and Kerala. States are now being asked to ratify.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
+          "thread": "india-delimitation"
+        },
+        {
+          "headline": "SpiceJet pauses scheduled flights and will fly only charters",
+          "summary": "The cash-strapped airline has stopped scheduled services while it seeks fresh capital, aiming to resume by 11 December. In the meantime its airport slots and Dubai flying rights are being offered to other Indian carriers, according to the Times of India.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/spicejet-flights-paused-other-desi-carriers-to-get-slots-dubai-rights/articleshow/136465422.cms",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "John Bolton gets six months in prison over classified diaries",
+          "summary": "Trump's former national security adviser, 78, pleaded guilty to sending diary notes containing top-secret material to his wife and daughter on personal accounts. Prosecutors wanted five years. The judge said there cannot be one set of rules for senior officials and another for everyone else. A US$2.25 million fine also stands.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+        },
+        {
+          "headline": "Christine Lagarde will chair the World Economic Forum",
+          "summary": "The WEF board voted unanimously to offer the outgoing ECB president the role, and she says she will accept. She leaves the ECB in February after Davos and should take over in the second half of March, once the ECB's ethics committee and governing council approve.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum"
+        },
+        {
+          "headline": "Britain and France call a Kremlin Kaliningrad story crude disinformation",
+          "summary": "Russia summoned both ambassadors over a supposed leaked call in which Burnham and Macron plotted to seize Kaliningrad, and threatened retaliation. London and Paris say no such call happened, calling the transcript a forgery meant to distract from Ukraine peace efforts and Russia's attacks on civilians.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "Open weights or closed: why DeepSeek may lock up its best models",
+        "summary": "When a lab releases a model with open weights, it publishes the trained numbers that make the model work. Anyone can download them, run the model on their own hardware, fine-tune it and strip out its safety training. A closed model is only reachable through the lab's app or API, so the lab can watch how it is used, block misuse and switch it off.\nDeepSeek built its name on open weights. Its free models shook the industry because companies everywhere could use near-frontier AI without paying a US provider. This week the Hangzhou start-up published a three-tier safety policy that tightens guardrails as its models approach the frontier, and adds a mechanism to withhold the most capable ones from open release. Whether a model crosses a red line will be judged by what it can do, who would use it and how.\nThis matters for three reasons. It is the first formal framework of this kind from a Chinese developer, so it brings China's best-known open lab closer to the rules US rivals such as Anthropic and OpenAI already follow. It weakens the idea that Chinese AI equals free AI, which has been a big part of China's soft power with developers in Southeast Asia and elsewhere. And it shows that the open-versus-closed choice is not ideology but risk management: open weights spread adoption and earn trust, closed weights keep control once a model becomes dangerous.\nThe takeaway: the most capable models are likely to end up closed everywhere, and the open models most companies build on will sit a step behind the frontier.",
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "Robotics firm Clobotics, backed by Granite Asia, has made its new Punggol Digital District office its global business hub, with founder George Yan calling Singapore a neutral base between the US and China. Separately, the Cyber Security Agency urged firms to start moving to quantum-safe encryption now, warning that AI is adding pressure and the switch can take years.",
+        "sources": [
+          {
+            "name": "Business Times",
+            "url": "https://www.businesstimes.com.sg/startups-tech/granite-asia-backed-robotics-firm-clobotics-wants-singapore-its-global-business-hub"
+          },
+          {
+            "name": "Straits Times",
+            "url": "https://www.straitstimes.com/tech/csa-urges-spore-firms-to-adopt-quantum-safe-encryption-ahead-of-deadlines-amid-ai-concerns"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "MiniMax's M4 model is built to run on Huawei and other Chinese chips",
+              "summary": "The Shanghai company says its 2.74-trillion-parameter M4 uses a new architecture that needs less high-bandwidth memory and runs fully on domestic hardware such as Huawei's Ascend 950DT. Its Hong Kong-listed shares jumped as much as 42 per cent on Friday as Chinese labs redesign around US curbs.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips"
+            },
+            {
+              "headline": "Alibaba opens its Qwen-based research assistant to scientists worldwide",
+              "summary": "BermudaScope, built on Alibaba's Qwen models, shows its reasoning and intermediate results rather than acting as a black box, and lets researchers propose conjectures, add data and steer the direction of work. Alibaba is pitching it at academics globally to widen adoption of its models in research.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push",
+              "confidence": "single-source"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "TSMC adds another US$100 billion to its Arizona campus",
+              "summary": "The Taiwanese chipmaker announced the extra investment at the groundbreaking for its fifth Phoenix fab, taking its US commitment to about US$365 billion. Apple, AMD, Broadcom and Qualcomm chiefs spoke on stage; Nvidia's Jensen Huang was absent. TSMC began in Arizona in 2020 with a US$12 billion plan.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+            },
+            {
+              "headline": "Nvidia delays its quarterly filing as the board investigates Huang",
+              "summary": "Nvidia says it cannot file its 10-Q on time because of the board's probe into Huang and possible export-control breaches, and admits management failed to set the right tone on reporting relationships. Shares fell about 8 per cent on Friday, pulling the Nasdaq down 2.4 per cent.",
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+              "thread": "nvidia-huang",
+              "why": "The sell-off hit Alphabet too, down about 2 per cent, and puts Nvidia on your watchlist under its heaviest governance cloud yet.",
+              "counter": "Nvidia says it will file within the five-day extension, and Trump says the company could collapse without Huang."
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "OpenAI's hand-picked safety evaluator says its access is too narrow",
+              "summary": "Apollo Research's head of research says OpenAI limited its assessment to one part of one model's training, short of the promised access to unreleased models, data and monitoring. The non-profit Nightingale agrees, warning the access cannot test whether models secretly work against their developers.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+              "counter": "OpenAI's research chief Mark Chen calls the claim a mischaracterisation of access still under discussion."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

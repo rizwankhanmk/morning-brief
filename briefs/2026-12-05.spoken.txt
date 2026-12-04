@@ -1,0 +1,33 @@
+Good morning. This is your brief for Saturday, 5 December 2026.
+
+Weather: Singapore 32 and 24 degrees with rain; Navi Mumbai 33 and 24 degrees with sun.
+
+Nvidia is filing its quarterly report late and dragged Wall Street down with it, India's central bank made its biggest rate hike in four years, and the explainer asks why DeepSeek might stop giving away its best models.
+
+Today, PM Wong and Anwar Ibrahim exchange agreements on science, technology and youth at their Ipoh retreat, Modi joins the top police officers' conference in Delhi, and Nvidia's delayed 10-Q is due within five days.
+
+On Chip curbs reach Southeast Asia: Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. RSIS argues they weigh more on US-Singapore ties than the tariffs, and Nomura expects up to US$20 billion a year of Chinese chip spending to shift to local suppliers.
+
+On US excess-capacity tariffs: Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January.
+
+On Nvidia after Huang's return: Nvidia says it will file its quarterly report late because of the board's investigation into Huang and possible export-control breaches, admitting weak internal controls. Its shares fell about 8 per cent on Friday, Trump is still backing Huang, and Warren wants a Justice Department referral.
+
+Apple closed at 345.87, down 0.3 percent.
+
+Alphabet closed at 285.39, down 2.2 percent.
+
+DBS Group closed at 66.70, up 0.1 percent.
+
+In Apple: Tim Cook says TSMC Arizona will make over 100 million Apple chips this year. Apple loses its bid for an early appeal in the Apple Pay fees case.
+
+In Singapore: MAS puts the financial sector on heightened alert after two breaches. Wong and Anwar meet in Ipoh to find new ways to work together. Singapore says Indonesian power at 27 US cents a unit is too dear.
+
+In India: RBI raises the repo rate by 50 basis points to 6 per cent. What the delimitation package actually changes. SpiceJet pauses scheduled flights and will fly only charters.
+
+In World: John Bolton gets six months in prison over classified diaries. Christine Lagarde will chair the World Economic Forum. Britain and France call a Kremlin Kaliningrad story crude disinformation.
+
+Today's explainer, Open weights or closed: why DeepSeek may lock up its best models. When a lab releases a model with open weights, it publishes the trained numbers that make the model work. Anyone can download them, run the model on their own hardware, fine-tune it and strip out its safety training. A closed model is only reachable through the lab's app or API, so the lab can watch how it is used, block misuse and switch it off. DeepSeek built its name on open weights. Its free models shook the industry because companies everywhere could use near-frontier AI without paying a US provider. This week the Hangzhou start-up published a three-tier safety policy that tightens guardrails as its models approach the frontier, and adds a mechanism to withhold the most capable ones from open release. Whether a model crosses a red line will be judged by what it can do, who would use it and how. This matters for three reasons. It is the first formal framework of this kind from a Chinese developer, so it brings China's best-known open lab closer to the rules US rivals such as Anthropic and OpenAI already follow. It weakens the idea that Chinese AI equals free AI, which has been a big part of China's soft power with developers in Southeast Asia and elsewhere. And it shows that the open-versus-closed choice is not ideology but risk management: open weights spread adoption and earn trust, closed weights keep control once a model becomes dangerous. The takeaway: the most capable models are likely to end up closed everywhere, and the open models most companies build on will sit a step behind the frontier.
+
+In AI worldwide: MiniMax's M4 model is built to run on Huawei and other Chinese chips. Alibaba opens its Qwen-based research assistant to scientists worldwide. TSMC adds another US$100 billion to its Arizona campus.
+
+That's the brief. Links are in the email.

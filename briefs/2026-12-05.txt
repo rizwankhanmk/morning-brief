@@ -1,0 +1,130 @@
+MORNING BRIEF, Saturday, 5 December 2026
+
+🌧️ Singapore: 32° / 24°
+☀️ Navi Mumbai: 33° / 24°
+
+Nvidia is filing its quarterly report late and dragged Wall Street down with it, India's central bank made its biggest rate hike in four years, and the explainer asks why DeepSeek might stop giving away its best models.
+Today: PM Wong and Anwar Ibrahim exchange agreements on science, technology and youth at their Ipoh retreat, Modi joins the top police officers' conference in Delhi, and Nvidia's delayed 10-Q is due within five days.
+
+STILL DEVELOPING
+Chip curbs reach Southeast Asia (day 8): Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. RSIS argues they weigh more on US-Singapore ties than the tariffs, and Nomura expects up to US$20 billion a year of Chinese chip spending to shift to local suppliers.
+US excess-capacity tariffs (day 9): Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January.
+Nvidia after Huang's return (day 9): Nvidia says it will file its quarterly report late because of the board's investigation into Huang and possible export-control breaches, admitting weak internal controls. Its shares fell about 8 per cent on Friday, Trump is still backing Huang, and Warren wants a Justice Department referral.
+India's delimitation bill (day 10): Parliament has passed the package lifting the Lok Sabha cap from 550 to 850 seats with a uniform 50 per cent rise for every state and a freeze on shares until 2051. The Centre has asked states to ratify; 14 legislatures must agree.
+Breaches at Singapore investment firms (day 2): Hackers took personal data on about 172,000 customers of Azalea and UOB Kay Hian. MAS has put the whole financial sector on heightened alert and is pressing both firms on root causes. No passwords or unauthorised trades have been found so far.
+
+AAPL  US$345.87  -1.04 (-0.30%)
+GOOGL  US$285.39  -6.32 (-2.17%)
+DBS  S$66.70  +0.05 (+0.08%)
+STI  5,008.41  -6.43 (-0.13%)
+S&P 500  7,294.90  -111.10 (-1.50%)
+Yahoo was rate-limited again, so these are Friday 4 December closes taken from web search. The S&P 500 level is estimated from the BBC's report of a fall of about 1.5 per cent, so treat it as approximate. No earnings dates for the holdings fall in the coming week.
+
+APPLE
+
+From Apple
+Apple's newest statement came from marketing chief Greg Joswiak on 3 December: more than 400,000 apps are now optimised for the iPhone Duo, double the 200,000 of a few weeks earlier. The count covers apps built with the iOS 27.1 developer kit or later, which fill both of the phone's displays. The Newsroom's last post was the App Store Awards.
+Sources: MacRumors https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/
+
+9to5Mac
+
+Tim Cook says TSMC Arizona will make over 100 million Apple chips this year
+At the groundbreaking for the fifth phase of TSMC's Phoenix campus, Cook called Apple the site's first and largest customer and tied it to Apple's US$600 billion US pledge. He said the plant will produce more than 100 million chips for iPhone, iPad and Apple Watch in 2026.
+Source: 9to5Mac — https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/
+
+MacRumors
+
+Apple loses its bid for an early appeal in the Apple Pay fees case
+The Ninth Circuit voted 2 to 1 against letting Apple appeal now, so US banks and credit unions can keep suing as a class. They say blocking rival tap-to-pay wallets let Apple charge 0.15 per cent per credit purchase. No ruling on whether Apple broke antitrust law yet.
+For you: Apple Pay fees are a steady services income line for your AAPL holding; a class win could force refunds and lower fees.
+Source: MacRumors — https://www.macrumors.com/2026/12/04/apple-loses-early-appeal-in-apple-pay-fees-lawsuit/
+
+SINGAPORE
+
+MAS puts the financial sector on heightened alert after two breaches
+After hackers took personal data from Azalea Investment Management and UOB Kay Hian, affecting about 87,000 and 85,000 people, MAS raised its alert level across the sector and is pressing both firms on root causes. No passwords or unauthorised trades have been found, but customers are told to watch for scams.
+Source: Mothership — https://mothership.sg/2026/12/mas-places-financial-sector-on-heightened-alert-after-data-breaches-hit-spore-investment-firms/  [Part of: Breaches at Singapore investment firms]
+
+Wong and Anwar meet in Ipoh to find new ways to work together
+PM Wong arrived in Ipoh on Friday for the annual Malaysia-Singapore Leaders' Retreat, saying an uncertain world makes closer ties more important. Over Saturday's talks the two leaders will co-chair Cabinet-level meetings and witness agreements on science and technology, youth and sports.
+Source: Straits Times — https://www.straitstimes.com/singapore/politics/more-important-for-spore-and-msia-to-find-new-ways-to-work-together-in-uncertain-world-pm-wong
+
+Singapore says Indonesian power at 27 US cents a unit is too dear
+Indonesia's energy minister floated that price for green electricity exports. The trade and energy ministry says it works out to about 35 Singapore cents per kWh before transmission, at least 56 to 72 per cent above what local users pay, so imports at that price are unlikely in a liberalised market.
+Source: CNA — https://www.channelnewsasia.com/singapore/meti-indonesia-electricity-energy-import-bahlil-27-cents-kwh-6604956
+
+INDIA
+
+RBI raises the repo rate by 50 basis points to 6 per cent
+The biggest increase in four years came after retail inflation hit 6.09 per cent, above the central bank's 6 per cent ceiling. The committee voted 5 to 1, twice the move most economists expected, kept a tightening stance and still raised its growth forecast for the year to 7.5 per cent.
+For you: Home and car loan EMIs for the family in Navi Mumbai will rise; floating-rate borrowers should expect higher instalments within months.
+Source: Times of India — https://timesofindia.indiatimes.com/business/india-business/emis-to-rise-as-rbi-ups-repo-rate-50-bps-biggest-increase-in-4-years/articleshow/136465716.cms
+
+What the delimitation package actually changes
+The amendment lifts the Lok Sabha ceiling from 550 to 850 seats and state assemblies from 500 to 650. The first redraw gives every state a uniform 50 per cent rise, and states' relative shares stay frozen on the 1971 census until 2051, protecting Tamil Nadu and Kerala. States are now being asked to ratify.
+Source: The Hindu — https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece  [Part of: India's delimitation bill]
+
+SpiceJet pauses scheduled flights and will fly only charters
+The cash-strapped airline has stopped scheduled services while it seeks fresh capital, aiming to resume by 11 December. In the meantime its airport slots and Dubai flying rights are being offered to other Indian carriers, according to the Times of India.
+Source: Times of India — https://timesofindia.indiatimes.com/business/india-business/spicejet-flights-paused-other-desi-carriers-to-get-slots-dubai-rights/articleshow/136465422.cms  [Unverified]
+
+WORLD
+
+John Bolton gets six months in prison over classified diaries
+Trump's former national security adviser, 78, pleaded guilty to sending diary notes containing top-secret material to his wife and daughter on personal accounts. Prosecutors wanted five years. The judge said there cannot be one set of rules for senior officials and another for everyone else. A US$2.25 million fine also stands.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o
+
+Christine Lagarde will chair the World Economic Forum
+The WEF board voted unanimously to offer the outgoing ECB president the role, and she says she will accept. She leaves the ECB in February after Davos and should take over in the second half of March, once the ECB's ethics committee and governing council approve.
+Source: Al Jazeera — https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum
+
+Britain and France call a Kremlin Kaliningrad story crude disinformation
+Russia summoned both ambassadors over a supposed leaked call in which Burnham and Macron plotted to seize Kaliningrad, and threatened retaliation. London and Paris say no such call happened, calling the transcript a forgery meant to distract from Ukraine peace efforts and Russia's attacks on civilians.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot
+
+EXPLAINER
+
+Open weights or closed: why DeepSeek may lock up its best models
+When a lab releases a model with open weights, it publishes the trained numbers that make the model work. Anyone can download them, run the model on their own hardware, fine-tune it and strip out its safety training. A closed model is only reachable through the lab's app or API, so the lab can watch how it is used, block misuse and switch it off.
+DeepSeek built its name on open weights. Its free models shook the industry because companies everywhere could use near-frontier AI without paying a US provider. This week the Hangzhou start-up published a three-tier safety policy that tightens guardrails as its models approach the frontier, and adds a mechanism to withhold the most capable ones from open release. Whether a model crosses a red line will be judged by what it can do, who would use it and how.
+This matters for three reasons. It is the first formal framework of this kind from a Chinese developer, so it brings China's best-known open lab closer to the rules US rivals such as Anthropic and OpenAI already follow. It weakens the idea that Chinese AI equals free AI, which has been a big part of China's soft power with developers in Southeast Asia and elsewhere. And it shows that the open-versus-closed choice is not ideology but risk management: open weights spread adoption and earn trust, closed weights keep control once a model becomes dangerous.
+The takeaway: the most capable models are likely to end up closed everywhere, and the open models most companies build on will sit a step behind the frontier.
+Sources: South China Morning Post https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety
+
+AI IN SINGAPORE
+
+Robotics firm Clobotics, backed by Granite Asia, has made its new Punggol Digital District office its global business hub, with founder George Yan calling Singapore a neutral base between the US and China. Separately, the Cyber Security Agency urged firms to start moving to quantum-safe encryption now, warning that AI is adding pressure and the switch can take years.
+Sources: Business Times https://www.businesstimes.com.sg/startups-tech/granite-asia-backed-robotics-firm-clobotics-wants-singapore-its-global-business-hub; Straits Times https://www.straitstimes.com/tech/csa-urges-spore-firms-to-adopt-quantum-safe-encryption-ahead-of-deadlines-amid-ai-concerns
+
+AI WORLDWIDE
+
+Models and products
+
+MiniMax's M4 model is built to run on Huawei and other Chinese chips
+The Shanghai company says its 2.74-trillion-parameter M4 uses a new architecture that needs less high-bandwidth memory and runs fully on domestic hardware such as Huawei's Ascend 950DT. Its Hong Kong-listed shares jumped as much as 42 per cent on Friday as Chinese labs redesign around US curbs.
+Source: South China Morning Post — https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips
+
+Alibaba opens its Qwen-based research assistant to scientists worldwide
+BermudaScope, built on Alibaba's Qwen models, shows its reasoning and intermediate results rather than acting as a black box, and lets researchers propose conjectures, add data and steer the direction of work. Alibaba is pitching it at academics globally to widen adoption of its models in research.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push  [Single source]
+
+Money
+
+TSMC adds another US$100 billion to its Arizona campus
+The Taiwanese chipmaker announced the extra investment at the groundbreaking for its fifth Phoenix fab, taking its US commitment to about US$365 billion. Apple, AMD, Broadcom and Qualcomm chiefs spoke on stage; Nvidia's Jensen Huang was absent. TSMC began in Arizona in 2020 with a US$12 billion plan.
+Source: TechCrunch — https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
+
+Nvidia delays its quarterly filing as the board investigates Huang
+Nvidia says it cannot file its 10-Q on time because of the board's probe into Huang and possible export-control breaches, and admits management failed to set the right tone on reporting relationships. Shares fell about 8 per cent on Friday, pulling the Nasdaq down 2.4 per cent.
+For you: The sell-off hit Alphabet too, down about 2 per cent, and puts Nvidia on your watchlist under its heaviest governance cloud yet.
+Counter-view: Nvidia says it will file within the five-day extension, and Trump says the company could collapse without Huang.
+Source: The Guardian — https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report  [Part of: Nvidia after Huang's return]
+
+Policy and chips
+
+OpenAI's hand-picked safety evaluator says its access is too narrow
+Apollo Research's head of research says OpenAI limited its assessment to one part of one model's training, short of the promised access to unreleased models, data and monitoring. The non-profit Nightingale agrees, warning the access cannot test whether models secretly work against their developers.
+Counter-view: OpenAI's research chief Mark Chen calls the claim a mischaracterisation of access still under discussion.
+Source: TechCrunch — https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+
+Built by your morning-brief agent at 7:19am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources.

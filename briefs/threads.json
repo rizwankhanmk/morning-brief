@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "threads": [
     {
       "id": "sea-chip-curbs",
@@ -93,9 +93,9 @@
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-04",
-      "day": 8,
-      "status": "In his first public hearing Huang said he believes Nvidia chips were smuggled into China through customers and denied lying about Megaspeed. Warren says his past denials amount to lying to Congress, Schumer promises more investigations, and Trump says his support could change.",
+      "last": "2026-12-05",
+      "day": 9,
+      "status": "Nvidia says it will file its quarterly report late because of the board's investigation into Huang and possible export-control breaches, admitting weak internal controls. Its shares fell about 8 per cent on Friday, Trump is still backing Huang, and Warren wants a Justice Department referral.",
       "history": [
         {
           "date": "2026-11-24",
@@ -128,6 +128,10 @@
         {
           "date": "2026-12-04",
           "note": "Huang tells the Senate he believes chips were smuggled to China via customers; Warren accuses him of lying."
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Nvidia delays its 10-Q over the board probe; shares fall about 8 per cent."
         }
       ]
     },
@@ -135,9 +139,9 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-04",
-      "day": 9,
-      "status": "Both Houses have passed the amendment, the Rajya Sabha by 177 to 65. At least 14 state legislatures must now ratify it; the NDA governs 20, Rajasthan says it will go first, and ratification could be done by February or March 2027.",
+      "last": "2026-12-05",
+      "day": 10,
+      "status": "Parliament has passed the package lifting the Lok Sabha cap from 550 to 850 seats with a uniform 50 per cent rise for every state and a freeze on shares until 2051. The Centre has asked states to ratify; 14 legislatures must agree.",
       "history": [
         {
           "date": "2026-11-26",
@@ -174,6 +178,28 @@
         {
           "date": "2026-12-04",
           "note": "Rajya Sabha passes the amendment 177 to 65; ratification by 14 states comes next."
+        },
+        {
+          "date": "2026-12-05",
+          "note": "Centre asks states to ratify; details show a uniform 50 per cent seat rise and a freeze to 2051."
+        }
+      ]
+    },
+    {
+      "id": "sg-finance-breaches",
+      "title": "Breaches at Singapore investment firms",
+      "started": "2026-12-04",
+      "last": "2026-12-05",
+      "day": 2,
+      "status": "Hackers took personal data on about 172,000 customers of Azalea and UOB Kay Hian. MAS has put the whole financial sector on heightened alert and is pressing both firms on root causes. No passwords or unauthorised trades have been found so far.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "Azalea and UOB Kay Hian disclose breaches affecting about 172,000 people."
+        },
+        {
+          "date": "2026-12-05",
+          "note": "MAS puts the financial sector on heightened alert."
         }
       ]
     }
