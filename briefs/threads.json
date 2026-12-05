@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "threads": [
     {
       "id": "sea-chip-curbs",
       "title": "Chip curbs reach Southeast Asia",
       "started": "2026-11-24",
-      "last": "2026-12-04",
-      "day": 8,
-      "status": "Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. RSIS argues they weigh more on US-Singapore ties than the tariffs, and Nomura expects up to US$20 billion a year of Chinese chip spending to shift to local suppliers.",
+      "last": "2026-12-06",
+      "day": 9,
+      "status": "Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. Singapore and Malaysia will keep pressing Washington and Anwar has proposed a joint strategy on the curbs, while Nomura expects up to US$20 billion a year of Chinese chip spending to shift home.",
       "history": [
         {
           "date": "2026-11-24",
@@ -40,6 +40,10 @@
         {
           "date": "2026-12-04",
           "note": "Nomura sees up to US$20 billion a year of Chinese chip spending moving home; RSIS says chip rules matter more than tariffs."
+        },
+        {
+          "date": "2026-12-06",
+          "note": "Wong and Anwar say curbs and tariffs make the Johor-Singapore zone more compelling; Anwar floats a joint strategy."
         }
       ]
     },
@@ -93,9 +97,9 @@
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-05",
-      "day": 9,
-      "status": "Nvidia says it will file its quarterly report late because of the board's investigation into Huang and possible export-control breaches, admitting weak internal controls. Its shares fell about 8 per cent on Friday, Trump is still backing Huang, and Warren wants a Justice Department referral.",
+      "last": "2026-12-06",
+      "day": 10,
+      "status": "Nvidia has missed its 10-Q deadline, admitted material weaknesses in its controls and is re-checking chip shipments for export breaches; the report is due around 9 December. A House transcript shows Huang said he did not recall 138 times, and Warren wants a Justice Department referral.",
       "history": [
         {
           "date": "2026-11-24",
@@ -132,6 +136,10 @@
         {
           "date": "2026-12-05",
           "note": "Nvidia delays its 10-Q over the board probe; shares fall about 8 per cent."
+        },
+        {
+          "date": "2026-12-06",
+          "note": "House transcript shows Huang said 'I do not recall' 138 times; 10-Q due around 9 December."
         }
       ]
     },
@@ -139,9 +147,9 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-05",
-      "day": 10,
-      "status": "Parliament has passed the package lifting the Lok Sabha cap from 550 to 850 seats with a uniform 50 per cent rise for every state and a freeze on shares until 2051. The Centre has asked states to ratify; 14 legislatures must agree.",
+      "last": "2026-12-06",
+      "day": 11,
+      "status": "Parliament has passed the package lifting the Lok Sabha cap from 550 to 850 seats with a uniform 50 per cent rise and a freeze to 2051. Six state assemblies meet on Monday to ratify it, more follow on 8 and 9 December, and 14 of 28 must agree.",
       "history": [
         {
           "date": "2026-11-26",
@@ -182,6 +190,10 @@
         {
           "date": "2026-12-05",
           "note": "Centre asks states to ratify; details show a uniform 50 per cent seat rise and a freeze to 2051."
+        },
+        {
+          "date": "2026-12-06",
+          "note": "At least six states schedule Monday sessions to ratify; Karnataka weighs a resolution against it."
         }
       ]
     },

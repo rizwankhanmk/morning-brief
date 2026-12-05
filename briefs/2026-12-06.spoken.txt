@@ -1,0 +1,35 @@
+Good morning. This is your brief for Sunday, 6 December 2026.
+
+Weather: Singapore 32 and 24 degrees with rain; Navi Mumbai 34 and 24 degrees with sun.
+
+Sunday's week ahead starts with Nvidia's overdue filing and India's state ratification votes, OCBC is shutting AI shopping agents out of its banking app, and OpenAI and Anthropic say their models found cracks in the maths behind internet encryption.
+
+Today, Gadi Eisenkot's mandate to form an Israeli government expires at midnight, President Tharman begins a three-day state visit to Oman, and Assam's cabinet has cleared tomorrow's assembly vote to ratify the delimitation amendment.
+
+On Chip curbs reach Southeast Asia: Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. Singapore and Malaysia will keep pressing Washington and Anwar has proposed a joint strategy on the curbs, while Nomura expects up to US$20 billion a year of Chinese chip spending to shift home.
+
+On US excess-capacity tariffs: Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January.
+
+On Nvidia after Huang's return: Nvidia has missed its 10-Q deadline, admitted material weaknesses in its controls and is re-checking chip shipments for export breaches; the report is due around 9 December. A House transcript shows Huang said he did not recall 138 times, and Warren wants a Justice Department referral.
+
+Apple closed at 345.87, down 0.3 percent.
+
+Alphabet closed at 285.39, down 2.2 percent.
+
+DBS Group closed at 66.70, up 0.1 percent.
+
+In The week ahead: Nvidia's overdue quarterly report should land by Wednesday. State assemblies start ratifying the delimitation amendment on Monday. Eisenkot takes his bid to replace Netanyahu to the Knesset.
+
+In Apple: AppleCare+ for Mac gets new prices, some higher and some lower. Connecticut is next in line for driver's licences in Apple Wallet.
+
+In Singapore: Instarem freezes all services and Amaze cards after spotting irregular activity. Wong says US tariffs and chip curbs make the Johor-Singapore zone more compelling. Singapore and Malaysia move their Johor Strait boundary onto modern coordinates.
+
+In India: A projectile hits an Indian tanker off Fujairah, and all 33 crew are safe. A year after the Goa nightclub fire, the inquiry report is still unpublished. Ladakh turns out in force, and talks with Delhi resume on 17 December.
+
+In World: Militants kill eight at Pakistan's Reko Diq mine, three of them foreigners. The US military carries out its first execution since 1961. An F-16 lost near Hormuz takes US aircraft losses in the Iran war to 82.
+
+Today's explainer, What a material weakness is, and why Nvidia had to admit one. Listed US companies must keep internal controls over financial reporting: the approvals, checks and reporting lines that stop a serious error or fraud from slipping into the accounts. When a company finds a gap big enough that a material mistake might not be caught in time, it has to say so publicly. That disclosure is a material weakness. Nvidia admitted one in Friday's late-filing notice. It said senior management failed to set an appropriate tone at the top: executives did not declare personal relationships that the conflict-of-interest policy required, and complaints to the internal Speak Up hotline about a former executive were never passed to the right people. It is also re-checking certain shipments of export-controlled chips. Why it matters: a material weakness does not mean the numbers are wrong, but auditors, lenders and fund managers treat it as a red flag. Fixing one usually takes several quarters, each later filing must report progress, and S&P already has Nvidia's credit rating under review. What to take from it: controls are mostly about people and escalation, not software. AI risk frameworks fail the same way, when a warning has nowhere to go.
+
+In AI worldwide: OpenAI and Anthropic say their models found flaws in the maths behind internet encryption. Singapore's 0G Labs unveils a model with a 120-million-token memory. Crypto markets shed US$200 billion over the AI encryption warning.
+
+That's the brief. Links are in the email.

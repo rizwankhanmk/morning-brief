@@ -1,0 +1,148 @@
+MORNING BRIEF, Sunday, 6 December 2026
+
+🌧️ Singapore: 32° / 24°
+☀️ Navi Mumbai: 34° / 24°
+
+Sunday's week ahead starts with Nvidia's overdue filing and India's state ratification votes, OCBC is shutting AI shopping agents out of its banking app, and OpenAI and Anthropic say their models found cracks in the maths behind internet encryption.
+Today: Gadi Eisenkot's mandate to form an Israeli government expires at midnight, President Tharman begins a three-day state visit to Oman, and Assam's cabinet has cleared tomorrow's assembly vote to ratify the delimitation amendment.
+
+STILL DEVELOPING
+Chip curbs reach Southeast Asia (day 9): Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. Singapore and Malaysia will keep pressing Washington and Anwar has proposed a joint strategy on the curbs, while Nomura expects up to US$20 billion a year of Chinese chip spending to shift home.
+US excess-capacity tariffs (day 9): Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January.
+Nvidia after Huang's return (day 10): Nvidia has missed its 10-Q deadline, admitted material weaknesses in its controls and is re-checking chip shipments for export breaches; the report is due around 9 December. A House transcript shows Huang said he did not recall 138 times, and Warren wants a Justice Department referral.
+India's delimitation bill (day 11): Parliament has passed the package lifting the Lok Sabha cap from 550 to 850 seats with a uniform 50 per cent rise and a freeze to 2051. Six state assemblies meet on Monday to ratify it, more follow on 8 and 9 December, and 14 of 28 must agree.
+Breaches at Singapore investment firms (day 2): Hackers took personal data on about 172,000 customers of Azalea and UOB Kay Hian. MAS has put the whole financial sector on heightened alert and is pressing both firms on root causes. No passwords or unauthorised trades have been found so far.
+
+AAPL  US$345.87  -1.04 (-0.30%)
+GOOGL  US$285.39  -6.32 (-2.17%)
+DBS  S$66.70  +0.05 (+0.08%)
+STI  5,008.41  -6.43 (-0.13%)
+S&P 500  7,294.90  -111.10 (-1.50%)
+Markets were shut on Saturday, so these are still the Friday 4 December closes, taken from web search because Yahoo was rate-limited again; the S&P 500 level remains an estimate from a reported fall of about 1.5 per cent. No earnings dates for the holdings fall in the coming week.
+
+THE WEEK AHEAD
+
+Nvidia's overdue quarterly report should land by Wednesday
+Nvidia missed its 10-Q deadline on Friday and took the standard five-day extension, so the report is due around 9 December. Watch whether it sizes the material weaknesses it admitted and the chip shipments it is re-checking for export breaches, after a House transcript showed Huang saying he did not recall 138 times.
+For you: Nvidia is on your watchlist, and its compliance troubles run through Singapore's Megaspeed and the chip curbs on the region.
+Source: TechCrunch — https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/  [Part of: Nvidia after Huang's return]
+
+State assemblies start ratifying the delimitation amendment on Monday
+Bihar, Assam, Madhya Pradesh, Andhra Pradesh, Maharashtra and Manipur open sessions on Monday to ratify the 132nd Amendment, with Chhattisgarh, Rajasthan and Meghalaya following on 8 and 9 December. Fourteen of 28 states must agree before the President signs; the BJP and its allies run 20, while Congress-led Karnataka is weighing a resolution against it.
+Source: Times of India — https://timesofindia.indiatimes.com/india/states-scramble-to-be-first-to-ratify-delimitation-women-quota-bill/articleshow/136488985.cms  [Part of: India's delimitation bill]
+
+Eisenkot takes his bid to replace Netanyahu to the Knesset
+Gadi Eisenkot's mandate to form a government ends at midnight on Sunday, and he plans to tell President Herzog he has one rather than ask for more time. His bloc is 13 seats short of a majority, so a confidence vote expected this week may turn on ultra-Orthodox and Arab parties choosing to abstain.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand
+
+President Tharman is in Oman from Sunday to Tuesday
+He will be welcomed by Sultan Haitham in Muscat, meet Oman's deputy prime minister for economic affairs and its foreign minister, and talk with Omani youth groups and Singaporeans there. A Singapore Business Federation mission travels alongside to look for deals, returning the Sultan's state visit to Singapore in December 2023.
+Source: CNA — https://www.channelnewsasia.com/singapore/president-tharman-oman-state-visit-6606426
+
+APPLE
+
+From Apple
+The Newsroom has posted nothing new since Thursday 3 December, when Apple named its 2026 App Store Award winners: 17 apps and games picked by its editors from 45 finalists. Things 3 took Mac app of the year, BALL x PIT won iPhone game of the year, and Singapore-registered Gryph Frontier won the iPad game award for Arknights: Endfield.
+Sources: Apple Newsroom https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/
+
+9to5Mac
+
+AppleCare+ for Mac gets new prices, some higher and some lower
+Apple has revised AppleCare+ pricing for several Mac models. Monthly and annual plans now cost up to US$5 more, while several fixed-term plans have become cheaper, which tilts the sums towards paying for cover up front. MacRumors reported the same change on Friday, so the new prices are already live.
+Source: 9to5Mac — https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/
+
+MacRumors
+
+Connecticut is next in line for driver's licences in Apple Wallet
+Connecticut residents should be able to add a driver's licence or state ID to Apple Wallet next year, after the state set an August 2027 target. Apple first named Connecticut as a partner back in 2021. Sixteen states plus Puerto Rico already support it, and the IDs work at TSA checkpoints in more than 250 US airports.
+Source: MacRumors — https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/
+
+SINGAPORE
+
+Instarem freezes all services and Amaze cards after spotting irregular activity
+The Nium-owned payments platform shut its app and website and froze Amaze travel cards on 5 December, after two days of what it first called maintenance. It says customer funds are safe but has given no detail or timeline. MAS is following up with Nium and wants a full root-cause assessment.
+Source: Straits Times — https://www.straitstimes.com/singapore/instarem-suspends-all-services-freezes-amaze-cards-after-detecting-irregular-activity
+
+Wong says US tariffs and chip curbs make the Johor-Singapore zone more compelling
+At their Ipoh retreat, PM Wong said Singapore and Malaysia cannot insulate themselves from US tariffs and chip restrictions but can deepen the economic zone first mooted in 2023. Anwar floated a joint strategy on the chip curbs, with ministries comparing notes. Washington had cited the zone in its excess-capacity case against Singapore.
+For you: A joint Singapore-Malaysia line on chip curbs shapes where AI data centres, and the jobs around them, end up.
+Source: Straits Times — https://www.straitstimes.com/singapore/us-tariffs-chip-curbs-make-rationale-for-johor-singapore-sez-more-compelling-pm-wong  [Part of: Chip curbs reach Southeast Asia]
+
+Singapore and Malaysia move their Johor Strait boundary onto modern coordinates
+A supplementary agreement signed in Ipoh restates the 72 points of the 1995 boundary treaty in the global WGS84 system instead of a 1960s survey datum, without moving the line itself. It takes effect 90 days after signing. Wong said talks on the unresolved boundaries off Tuas and around Pedra Branca are continuing.
+Source: CNA — https://www.channelnewsasia.com/singapore/singapore-malaysia-maritime-boundary-dispute-leaders-retreat-6604236
+
+INDIA
+
+A projectile hits an Indian tanker off Fujairah, and all 33 crew are safe
+The Shipping Corporation of India's MT Desh Viraat was struck at anchor about 18 nautical miles east of Fujairah on Saturday, starting a fire that has since been put out. Shipping minister Sarbananda Sonowal said all 33 Indian seafarers are unhurt. Nineteen Indian sailors have been killed since the Iran war began in February.
+Source: Times of India — https://timesofindia.indiatimes.com/india/oil-tanker-hit-in-uae-all-indian-sailors-safe-19-nationals-killed-since-february/articleshow/136489284.cms
+
+A year after the Goa nightclub fire, the inquiry report is still unpublished
+Twenty-five people died at the Birch by Romeo Lane club in Arpora on 6 December last year. The state has not released its magisterial inquiry, and without it the vigilance department cannot continue disciplinary cases against the officials suspended after the blaze, one of whom was later dismissed.
+Source: Times of India — https://timesofindia.indiatimes.com/india/365-days-after-25-died-goa-nightclub-blaze-report-still-under-wraps/articleshow/136491320.cms
+
+Ladakh turns out in force, and talks with Delhi resume on 17 December
+Turnout in Friday's elections to Ladakh's eight hill development councils reached 71.85 per cent despite subzero temperatures, above the 69.33 per cent of 2020. Lieutenant Governor V K Saxena said the home ministry will resume talks with Ladakhi representatives on 17 December, reopening the dialogue over the territory's demands.
+Source: Times of India — https://timesofindia.indiatimes.com/india/ladakh-lg-thanks-people-for-72-turnout-in-hill-council-polls-says-talks-with-mha-to-resume-on-december-17/articleshow/136487871.cms
+
+WORLD
+
+Militants kill eight at Pakistan's Reko Diq mine, three of them foreigners
+The Balochistan Liberation Front attacked the Barrick-run copper and gold project, killing an Australian, two South Africans and five Pakistanis and taking hostages; seven attackers died in the rescue. More than 1,000 staff were evacuated and Barrick has suspended operations. Pakistan blamed India, which called the claim baseless.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cm782xw1dw56o
+
+The US military carries out its first execution since 1961
+An Army firing squad executed Nidal Hasan at Fort Hood on Saturday, 17 years after he shot dead 13 unarmed soldiers there. His lawyers' last appeal failed this week. Trump, who had dropped a plan to livestream it after criticism, called it an act of justice; 55 victims and relatives watched.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cv8e0507432jo
+
+An F-16 lost near Hormuz takes US aircraft losses in the Iran war to 82
+The jet went down on Friday and its pilot was rescued; reports citing Pentagon sources point to friendly fire. Counting it, at least 82 US aircraft have been lost or damaged since February, most of them Reaper drones, nearly double the tally in May.
+Counter-view: The Pentagon's chief spokesman called most of the published loss figures inaccurate, without saying which.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war  [Contested]
+
+EXPLAINER
+
+What a material weakness is, and why Nvidia had to admit one
+Listed US companies must keep internal controls over financial reporting: the approvals, checks and reporting lines that stop a serious error or fraud from slipping into the accounts. When a company finds a gap big enough that a material mistake might not be caught in time, it has to say so publicly. That disclosure is a material weakness.
+Nvidia admitted one in Friday's late-filing notice. It said senior management failed to set an appropriate tone at the top: executives did not declare personal relationships that the conflict-of-interest policy required, and complaints to the internal Speak Up hotline about a former executive were never passed to the right people. It is also re-checking certain shipments of export-controlled chips.
+Why it matters: a material weakness does not mean the numbers are wrong, but auditors, lenders and fund managers treat it as a red flag. Fixing one usually takes several quarters, each later filing must report progress, and S&P already has Nvidia's credit rating under review.
+What to take from it: controls are mostly about people and escalation, not software. AI risk frameworks fail the same way, when a warning has nowhere to go.
+Sources: TechCrunch https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/; South China Morning Post https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing
+
+AI IN SINGAPORE
+
+OCBC has blocked third-party AI agents such as Meta's Muse from its online and mobile banking, joining JPMorgan and Morgan Stanley, though ST found Muse still reached the login page after repeated tries. DBS and UOB discourage sharing credentials with agents, and experts, including MAS's former fintech chief, want a literacy check for agentic payments before they roll out.
+Sources: Straits Times https://www.straitstimes.com/tech/ocbc-blocks-ai-agents-like-muse-from-transacting-on-users-behalf-other-banks-discourage-use; Straits Times https://www.straitstimes.com/tech/pay-for-goods-or-bills-with-an-ai-agent-improve-consumer-literacy-first-say-experts
+
+AI WORLDWIDE
+
+Models and products
+
+OpenAI and Anthropic say their models found flaws in the maths behind internet encryption
+In a joint statement, the two labs said unreleased models separately uncovered weaknesses in widely used cryptography, which they reported to Washington and which lay behind this week's NSA call to speed up post-quantum migration. They see no immediate public threat, will not share their methods, and will move their own systems by mid-2027.
+For you: A case study for your AI governance course: a capability found in testing went to security agencies before the public.
+Counter-view: Sociologist Zeynep Tufekci called the alarm a freakout built on stacked maybes, while still arguing for standards, monitoring and liability.
+Source: The Verge — https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
+
+Singapore's 0G Labs unveils a model with a 120-million-token memory
+The Singapore-based company says its new AI model can hold 120 million tokens of context, many times what mainstream models work with. It also announced Apollo, a US$20 million accelerator programme for AI builders. The details come from a short Tech in Asia report and have not been independently tested.
+Source: Tech in Asia — https://www.techinasia.com/news/singapores-0g-labs-unveils-ai-model-120mtoken-memory  [Unverified]
+
+Money
+
+Crypto markets shed US$200 billion over the AI encryption warning
+Digital assets lost about US$200 billion in value after the NSA warning and Cloudflare chief Matthew Prince's suggestion that RSA and elliptic-curve systems could be affected. Coinbase's Brian Armstrong declared a code red to speed up post-quantum protection, as exchanges told investors there is no near-term danger to their holdings.
+Source: South China Morning Post — https://www.scmp.com/business/cryptocurrency/article/3376870/extreme-panic-over-code-red-crypto-sector-assets-lose-us200b-nsa-warning
+
+OpenAI's revenue run rate is said to have stalled near US$50 billion
+Annualised revenue was about US$50 billion at the end of November, roughly where it stood two months earlier and short of projections, sources told the Wall Street Journal. New models launched on 17 November gave no immediate lift, though finance chief Sarah Friar says advertising briefly hit a US$3 billion annualised pace on Cyber Monday.
+Source: TechCrunch — https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/  [Single source]
+
+Policy and chips
+
+Huang dropped his Huawei warning before facing the Senate
+Nvidia's chief left out of his Senate statement an earlier argument that US export controls risk handing Huawei a protected home market, as happened with 5G. The longer version had gone to a closed congressional session on Tuesday. The shorter text focused on compliance and admitted he had underestimated geopolitical risk.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows  [Part of: Nvidia after Huang's return]
+
+Built by your morning-brief agent at 7:21am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources.
