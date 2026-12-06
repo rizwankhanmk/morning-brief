@@ -1,0 +1,169 @@
+MORNING BRIEF, Monday, 7 December 2026
+
+🌧️ Singapore: 33° / 24°
+☀️ Navi Mumbai: 34° / 23°
+
+Gadi Eisenkot says he has the government to end Netanyahu's tenure, Indian states start voting on the delimitation amendment today, and America's attorney general says he sees no crime at Nvidia as its overdue filing nears.
+Today: Bihar, Chhattisgarh and other state assemblies hold ratification votes on the delimitation amendment, President Tharman's Oman visit continues, and markets look ahead to Nvidia's late 10-Q and the Fed decision on Wednesday.
+
+STILL DEVELOPING
+India's delimitation bill (day 12): Parliament has passed the package lifting the Lok Sabha cap to 850 seats with a uniform 50 per cent rise and a freeze to 2051. State assemblies begin ratification votes today; 14 of 28 must agree, and the NDA governs about 20 states, so the open question is the margin, not the outcome.
+Nvidia after Huang's return (day 11): Nvidia has missed its 10-Q deadline, admitted material weaknesses in its controls and is re-checking shipments for export breaches; the filing is due around 9 December. Senators want Huang prosecuted, but Attorney General Blanche says he sees no evidence of crimes and is chasing the smugglers instead.
+Chip curbs reach Southeast Asia (day 9): Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. Singapore and Malaysia will keep pressing Washington and Anwar has proposed a joint strategy on the curbs, while Nomura expects up to US$20 billion a year of Chinese chip spending to shift home.
+Breaches at Singapore investment firms (day 2): Hackers took personal data on about 172,000 customers of Azalea and UOB Kay Hian. MAS has put the whole financial sector on heightened alert and is pressing both firms on root causes. No passwords or unauthorised trades have been found so far.
+Israel's next government (day 2): Gadi Eisenkot says he has formed an emergency government and has a week to win a Knesset confidence vote. He has 46 confirmed votes of the 61 needed, so the ultra-Orthodox UTJ and the Arab-led Joint List decide whether Netanyahu's tenure ends.
+
+AAPL  US$345.87  -1.04 (-0.30%)
+GOOGL  US$285.39  -6.32 (-2.17%)
+DBS  S$66.70  +0.05 (+0.08%)
+STI  5,008.41  -6.43 (-0.13%)
+S&P 500  7,297.07  -108.91 (-1.47%)
+Markets have been shut since Friday, so these are still the Friday 4 December closes in New York and on SGX, taken from web search because Yahoo was rate-limited again; the S&P 500 now uses the reported close. None of the holdings reports this week; Nvidia's late 10-Q is due around 9 December.
+
+APPLE
+
+From Apple
+The Newsroom has posted nothing in the past three days. Apple's own announcements carried by 9to5Mac: Apple TV earned 15 Critics Choice nominations, ten of them for Margo's Got Money Troubles, Shrinking and Widow's Bay, a week after Carême won the International Emmy for drama. Apple also says over 400,000 apps are now optimised for iPhone Duo.
+Sources: 9to5Mac https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/
+
+9to5Mac
+
+Claris lets AI coding agents build FileMaker apps directly
+Apple's Claris has opened early access to an Agentic Development Kit, so tools like Claude Code, Cursor and Codex can create and edit FileMaker databases, layouts and scripts. Sign-in, permissions, audit logs and hosting come from the platform, and changes land as readable scripts. General release is due early next year.
+Source: 9to5Mac — https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/
+
+What Apple is expected to ship in the first half of 2027
+Reports point to a MacBook Neo 2 with the A19 Pro and 12GB of memory around February or March, an entry iPad able to run Siri AI, OLED iPad Airs, an M6 MacBook Air, and the iPhone 18, 18e and iPhone Air 2 in spring. None of this is confirmed by Apple.
+Source: 9to5Mac — https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/  [Unverified]
+
+MacRumors
+
+Apple is said to be testing a mushroom-based leather substitute
+Bloomberg's Mark Gurman reports that Apple is exploring a mycelium-based material to follow FineWoven and TechWoven, aiming for something that feels like real leather, lasts longer and is biodegradable. It could reach cases and other accessories, but the work is early and Apple may not go ahead.
+Source: MacRumors — https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/  [Single source]
+
+AirPods Pro 3 are back at their US$149 Black Friday price
+Amazon has restored the all-time low of US$149 on AirPods Pro 3, down from US$249, after the deal disappeared for a few days. AirPods 5 have dropped to US$89. Both are US prices, and the Series 12 watch is also back to its US$100-off low.
+Source: MacRumors — https://www.macrumors.com/2026/12/06/airpods-pro-3-back-in-stock/  [Unverified]
+
+SINGAPORE
+
+Standard Chartered restores online banking after a security shutdown
+The bank switched off internet and mobile banking in several markets on Saturday while its group added cybersecurity controls, and began restoring the SC app on Sunday. MAS says it is following up on the disruption and its root causes, and wants alternative channels kept open for customers meanwhile.
+Source: CNA — https://www.channelnewsasia.com/singapore/standard-chartered-bank-singapore-digital-services-down-6607326
+
+Singapore and Oman will swap resident ambassadors and sign seven pacts
+President Tharman announced the upgrade on the first day of his state visit. The agreements cover trade development, special economic zones, mutual recognition of halal certification, vocational training, ports and a digital economy roadmap. Goods trade between the two reached S$1.96 billion last year, mostly petroleum products.
+Source: Straits Times — https://www.straitstimes.com/singapore/singapore-and-oman-upgrade-mutual-diplomatic-representation
+
+Jetstar's exit leaves Scoot as the only budget carrier to Melbourne
+Jetstar Airways ends Singapore-Bali flights on 1 June and Singapore-Melbourne on 1 August, after quitting Perth in October. Analysts blame dear jet fuel, Middle East disruption and Changi's high fees. They expect little immediate disruption, but fewer low-cost options at Changi over time unless rivals add seats.
+Source: CNA — https://www.channelnewsasia.com/singapore/jetstar-airways-budget-airlines-singapore-travellers-6607741
+
+Hiring managers here pick parents less often than they think
+In an NTUC and Behavioural Insights Team experiment with 2,273 people, candidates who signalled they had children were 3.2 percentage points less likely to be chosen, though managers believed they hired on merit. Bias was strongest at large firms; the researchers recommend structured, skills-based interviews and tracking outcomes.
+For you: Useful for job hunting: large employers here show measurable bias, so structured, skills-based interview processes are a good sign when choosing where to apply.
+Source: Straits Times — https://www.straitstimes.com/singapore/parenting-education/spore-employers-more-biased-against-working-mums-and-dads-than-they-realise-study
+
+INDIA
+
+RJD will vote against delimitation in Bihar, but ratification looks safe
+RJD legislators were told to oppose the 132nd Amendment at Monday's special session, though the NDA holds 201 of Bihar's 243 seats. The party has still not acted on three of its MPs who backed the bill, and Modi used a Tamil Nadu visit to thank the DMK for its support.
+Source: The Hindu — https://www.thehindu.com/news/national/bihar/rjd-mlas-meeting-at-tejashwis-house-special-assembly-session-on-132nd-amendment-ratification/article71783110.ece  [Part of: India's delimitation bill]
+
+Congress sweeps Ladakh's hill council polls and takes Leh from BJP
+Congress won 50 of 97 seats across eight councils, including 19 of 22 in Leh, against 20 for BJP and 23 for independents. Former MP Jamyang Tsering Namgyal lost his seat. Groups pressing for statehood and constitutional safeguards welcomed the result ahead of talks with Delhi on 17 December.
+Source: Times of India — https://timesofindia.indiatimes.com/india/congress-sweeps-ladakh-hill-council-polls-wins-50-seats/articleshow/136508479.cms
+
+Mamata Banerjee joins the Supreme Court challenge to the election commission law
+She argues that replacing the Chief Justice with a minister on the selection panel undermines the commission's independence, which matters more now that an election commissioner will sit on the Delimitation Commission. A five-judge bench starts hearing the petitions on Tuesday.
+Source: The Hindu — https://www.thehindu.com/news/national/mamata-banerjee-moves-supreme-court-to-join-challenge-against-cec-appointment-law/article71784700.ece
+
+Delhi leans on airlines over fares and names Hyderabad and Chennai as next hubs
+Aviation minister Rammohan Naidu says regulators are urging airlines to add capacity on routes where fares have spiked because of disruptions, holiday demand and Gulf fuel costs. Launching Guwahati's international hub-and-spoke link via Delhi, he said Hyderabad and Chennai come next after Delhi and Mumbai.
+Source: The Hindu — https://www.thehindu.com/news/national/centre-trying-to-sensitise-airlines-on-surging-airfares-civil-aviation-minister-naidu/article71783809.ece
+
+WORLD
+
+Eisenkot says he has formed a government to replace Netanyahu
+Just before Sunday's midnight deadline, the Yashar leader told President Herzog he had an emergency government and now has a week to win a Knesset confidence vote. Only 46 lawmakers are confirmed of the 61 needed, so the ultra-Orthodox UTJ and possibly the Arab-led Joint List are decisive.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel  [Part of: Israel's next government]
+
+The F-16 lost near Hormuz was shot down by another US aircraft
+Central Command says Friday's crash followed what it now calls incorrect targeting during Iranian drone and missile attacks on shipping. The pilot ejected and was picked up by a drone boat off Oman. The Pentagon is retiring the phrase friendly fire in favour of that new term.
+Source: The Guardian — https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting
+
+Chuck Schumer will not run again in 2028
+The 76-year-old, re-elected Senate Democratic leader last week by 38 votes to 12, will lead the new majority for two years and then retire. His decision opens a New York Senate race, with Alexandria Ocasio-Cortez mentioned as a contender, and a contest for the party's top Senate job.
+Source: BBC News — https://www.bbc.co.uk/news/articles/c804w3w6el56o
+
+Gambia's Barrow narrowly wins a third term
+Adama Barrow took 39.3 per cent to Ousainou Darboe's 34.5 per cent in a vote cast with marbles dropped into drums, on turnout near 70 per cent. Critics note he once promised a two-term limit; he says he will now push for one. Jobs, power cuts and migration dominated.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo
+
+EXPLAINER
+
+Why an AI detector gives you a probability, not a verdict
+An AI detector is itself a model. It has read huge amounts of human and machine writing and learned the statistical habits of each: how predictable the word choices are, how evenly sentences are built, which phrases recur. Given new text, it estimates how likely each part is to be machine-made. That is a guess with an error rate, not a forensic test.
+Pangram's chief executive made exactly this point at the weekend, after a well-known programmer called the tool a scam when it flagged parts of his essay. Spero says Pangram is very reliable on fully human text but weaker on mixed text, where a person edits an AI draft or borrows its outline. The stakes are rising because publishers, prize committees and Substack now lean on it, and writers trained in formal Commonwealth English say their style gets flagged more often.
+The takeaway for anyone designing AI policy: treat a detector score as a reason to look closer, never as proof on its own, and give people a way to appeal.
+Sources: TechCrunch https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/
+
+AI IN SINGAPORE
+
+Experts want a literacy and suitability check before Singaporeans let AI agents pay bills, modelled on the accredited investor rules, as AXS, Visa and Mastercard prepare agentic payments. Separately, LTA's first autonomous vehicle report counts seven incidents since July, none causing injury, and Grab has paused testing at some Punggol junctions after a 5 November incident.
+Sources: Straits Times https://www.straitstimes.com/tech/pay-for-goods-or-bills-with-an-ai-agent-improve-consumer-literacy-first-say-experts; Mothership https://mothership.sg/2026/12/launch-of-autonomous-vehicles-pulse-report/
+
+AI STARTUPS IN SINGAPORE AND SOUTHEAST ASIA
+
+What they're building
+
+Ecovolt wants AI to run old buildings' aircon and lights without a retrofit
+The NUS-born Singapore startup links siloed air-conditioning, lighting, plug-load and meter systems into one AI control layer, adding cheap sensors and smart relays rather than replacing equipment. Aircon is over half of a typical building's power use here, which is where it targets savings for schools and offices.
+Source: Tech in Asia — https://www.techinasia.com/slashing-building-power-bills-expensive-retrofits  [Unverified]
+
+AI WORLDWIDE
+
+Models and products
+
+Apple may let apps ship their own agents for Siri to call
+Bloomberg's Mark Gurman reports Apple is weighing a model where each app bundles an AI agent that a more agentic Siri can hook into, keeping the App Store at the centre. Gurman himself calls it a legacy approach and says HomeView shows Apple thinking in apps, not agents.
+For you: Touches both your Apple holding and your product interest: whether Apple keeps the App Store as the gate for AI agents shapes its services revenue.
+Source: The Verge — https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store  [Single source]
+
+YouTube stops paying subscription money to fully AI-made songs
+Tracks that are entirely AI-generated will be left out of subscription payouts, following a similar line drawn by Tidal. Songs with some AI elements still count, ad revenue is unchanged, and a new tool lets artists find and report AI clones of their voice.
+Source: TechCrunch — https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
+
+Tencent opens a third round of its CarbonX fund for AI climate tools
+Tencent's CarbonX programme, which has committed more than RMB 350 million (about US$52 million) since 2023, is back for a third phase focused on AI-driven climate solutions. Details of this round's size and criteria come only from the feed summary so far.
+Source: Tech in Asia — https://www.techinasia.com/news/tencent-launches-carbonx-30-ai-climate-solutions  [Unverified]
+
+Money
+
+Vibe-coding startup Anything shuts its app builder a year after a US$100 million valuation
+The San Francisco company will freeze its editor on 11 December, take hosted apps offline on 4 January and point its users to Replit. It had raised US$11 million and spent US$2 million on its domain. Indian rival Rocket closed days earlier after a funding round collapsed.
+For you: A case study for AI product management: thin layers on top of models are easy to copy, and platform rules like Apple's can cut off distribution.
+Source: TechCrunch — https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/
+
+Taiwan's KGI says the AI sell-off is an overreaction
+The brokerage expects global AI computing demand to rise 24-fold by 2030 as spending shifts from building data centres to earning money from them. It forecasts close to 30 per cent annual earnings growth for Taiex companies over two years, driven by data-centre orders.
+Counter-view: Friday's 2.4 per cent Nasdaq drop shows many investors still doubt that AI spending will pay back soon.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030
+
+JPMorgan sees AI driving 2027 deals, with Southeast Asia M&A up 43 per cent
+The bank counts US$497 billion of AI-related minority stake sales this year and hyperscaler capex near US$780 billion, heading for US$1 trillion by 2028. Southeast Asian dealmaking reached US$154 billion, helped by data centres and Singapore's hub role, while Greater China fell 15 per cent.
+Source: Business Times — https://www.businesstimes.com.sg/international/ai-private-company-exits-could-be-among-biggest-sources-deal-supply-jpmorgan
+
+Policy and chips
+
+US attorney general says he sees no evidence Nvidia broke the law
+On Sunday shows Todd Blanche called Nvidia a good corporate citizen and said, from watching the hearings, neither the company nor Huang committed crimes. He said the Justice Department is pursuing the people who lied to Nvidia to get servers into China, and doubted Alice Huang is a spy.
+Counter-view: Senator Warren and House committee chairs accuse Huang of wilful blindness, and Blanche was previously Trump's defence lawyer.
+Source: TechCrunch — https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/  [Part of: Nvidia after Huang's return]
+
+OpenAI and Anthropic bring forward their encryption upgrade to 2027
+After saying their models found weaknesses in today's internet cryptography, the two labs are reported to be accelerating a switch to post-quantum encryption for their own services to 2027. The move builds on post-quantum TLS that Cloudflare has tested since 2019.
+Source: Tech in Asia — https://www.techinasia.com/news/openai-anthropic-move-encryption-upgrade-2027  [Unverified]
+
+Built by your morning-brief agent at 7:21am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources.

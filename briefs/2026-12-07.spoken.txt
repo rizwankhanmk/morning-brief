@@ -1,0 +1,35 @@
+Good morning. This is your brief for Monday, 7 December 2026.
+
+Weather: Singapore 33 and 24 degrees with rain; Navi Mumbai 34 and 23 degrees with sun.
+
+Gadi Eisenkot says he has the government to end Netanyahu's tenure, Indian states start voting on the delimitation amendment today, and America's attorney general says he sees no crime at Nvidia as its overdue filing nears.
+
+Today, Bihar, Chhattisgarh and other state assemblies hold ratification votes on the delimitation amendment, President Tharman's Oman visit continues, and markets look ahead to Nvidia's late 10-Q and the Fed decision on Wednesday.
+
+On India's delimitation bill: Parliament has passed the package lifting the Lok Sabha cap to 850 seats with a uniform 50 per cent rise and a freeze to 2051. State assemblies begin ratification votes today; 14 of 28 must agree, and the NDA governs about 20 states, so the open question is the margin, not the outcome.
+
+On Nvidia after Huang's return: Nvidia has missed its 10-Q deadline, admitted material weaknesses in its controls and is re-checking shipments for export breaches; the filing is due around 9 December. Senators want Huang prosecuted, but Attorney General Blanche says he sees no evidence of crimes and is chasing the smugglers instead.
+
+On Chip curbs reach Southeast Asia: Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. Singapore and Malaysia will keep pressing Washington and Anwar has proposed a joint strategy on the curbs, while Nomura expects up to US$20 billion a year of Chinese chip spending to shift home.
+
+Apple closed at 345.87, down 0.3 percent.
+
+Alphabet closed at 285.39, down 2.2 percent.
+
+DBS Group closed at 66.70, up 0.1 percent.
+
+In Apple: Claris lets AI coding agents build FileMaker apps directly. What Apple is expected to ship in the first half of 2027. Apple is said to be testing a mushroom-based leather substitute.
+
+In Singapore: Standard Chartered restores online banking after a security shutdown. Singapore and Oman will swap resident ambassadors and sign seven pacts. Jetstar's exit leaves Scoot as the only budget carrier to Melbourne.
+
+In India: RJD will vote against delimitation in Bihar, but ratification looks safe. Congress sweeps Ladakh's hill council polls and takes Leh from BJP. Mamata Banerjee joins the Supreme Court challenge to the election commission law.
+
+In World: Eisenkot says he has formed a government to replace Netanyahu. The F-16 lost near Hormuz was shot down by another US aircraft. Chuck Schumer will not run again in 2028.
+
+Today's explainer, Why an AI detector gives you a probability, not a verdict. An AI detector is itself a model. It has read huge amounts of human and machine writing and learned the statistical habits of each: how predictable the word choices are, how evenly sentences are built, which phrases recur. Given new text, it estimates how likely each part is to be machine-made. That is a guess with an error rate, not a forensic test. Pangram's chief executive made exactly this point at the weekend, after a well-known programmer called the tool a scam when it flagged parts of his essay. Spero says Pangram is very reliable on fully human text but weaker on mixed text, where a person edits an AI draft or borrows its outline. The stakes are rising because publishers, prize committees and Substack now lean on it, and writers trained in formal Commonwealth English say their style gets flagged more often. The takeaway for anyone designing AI policy: treat a detector score as a reason to look closer, never as proof on its own, and give people a way to appeal.
+
+In AI startups in Singapore and Southeast Asia: Ecovolt wants AI to run old buildings' aircon and lights without a retrofit.
+
+In AI worldwide: Apple may let apps ship their own agents for Siri to call. YouTube stops paying subscription money to fully AI-made songs. Tencent opens a third round of its CarbonX fund for AI climate tools.
+
+That's the brief. Links are in the email.

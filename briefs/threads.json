@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "threads": [
     {
       "id": "sea-chip-curbs",
@@ -97,9 +97,9 @@
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-06",
-      "day": 10,
-      "status": "Nvidia has missed its 10-Q deadline, admitted material weaknesses in its controls and is re-checking chip shipments for export breaches; the report is due around 9 December. A House transcript shows Huang said he did not recall 138 times, and Warren wants a Justice Department referral.",
+      "last": "2026-12-07",
+      "day": 11,
+      "status": "Nvidia has missed its 10-Q deadline, admitted material weaknesses in its controls and is re-checking shipments for export breaches; the filing is due around 9 December. Senators want Huang prosecuted, but Attorney General Blanche says he sees no evidence of crimes and is chasing the smugglers instead.",
       "history": [
         {
           "date": "2026-11-24",
@@ -140,6 +140,10 @@
         {
           "date": "2026-12-06",
           "note": "House transcript shows Huang said 'I do not recall' 138 times; 10-Q due around 9 December."
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Attorney General Blanche says he sees no evidence Nvidia or Huang committed crimes."
         }
       ]
     },
@@ -147,9 +151,9 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-06",
-      "day": 11,
-      "status": "Parliament has passed the package lifting the Lok Sabha cap from 550 to 850 seats with a uniform 50 per cent rise and a freeze to 2051. Six state assemblies meet on Monday to ratify it, more follow on 8 and 9 December, and 14 of 28 must agree.",
+      "last": "2026-12-07",
+      "day": 12,
+      "status": "Parliament has passed the package lifting the Lok Sabha cap to 850 seats with a uniform 50 per cent rise and a freeze to 2051. State assemblies begin ratification votes today; 14 of 28 must agree, and the NDA governs about 20 states, so the open question is the margin, not the outcome.",
       "history": [
         {
           "date": "2026-11-26",
@@ -194,6 +198,10 @@
         {
           "date": "2026-12-06",
           "note": "At least six states schedule Monday sessions to ratify; Karnataka weighs a resolution against it."
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Ratification votes begin; RJD orders Bihar MLAs to vote against, but the NDA holds 201 of 243 seats."
         }
       ]
     },
@@ -212,6 +220,24 @@
         {
           "date": "2026-12-05",
           "note": "MAS puts the financial sector on heightened alert."
+        }
+      ]
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-07",
+      "day": 2,
+      "status": "Gadi Eisenkot says he has formed an emergency government and has a week to win a Knesset confidence vote. He has 46 confirmed votes of the 61 needed, so the ultra-Orthodox UTJ and the Arab-led Joint List decide whether Netanyahu's tenure ends.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "note": "Eisenkot's mandate to form a government nears its 6 December deadline."
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Eisenkot tells Herzog he has formed an emergency government; a Knesset vote is due within a week."
         }
       ]
     }
