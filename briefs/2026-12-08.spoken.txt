@@ -1,0 +1,33 @@
+Good morning. This is your brief for Tuesday, 8 December 2026.
+
+Weather: Singapore 32 and 25 degrees with rain; Navi Mumbai 33 and 23 degrees with sun.
+
+Five Indian states ratified the delimitation amendment on day one, an Nvidia shareholder is suing the board over Huang's return, and Trump is tying Ukraine aid and US troops abroad to a funding deal due Friday.
+
+Today, Maharashtra resumes its delimitation debate, two men deported over moneylending are charged in Singapore, and markets watch for Nvidia's overdue 10-Q around Wednesday ahead of the Fed decision later this week.
+
+On India's delimitation bill: Five states, led by Bihar and Assam, ratified on the first day by voice vote, so nine more are needed. Maharashtra resumes its debate, several others vote this week, Bengal on 10 December and Haryana on 11 December, and the 14-state bar looks within easy reach.
+
+On Nvidia after Huang's return: Nvidia's overdue 10-Q, with admitted control weaknesses, is expected around 9 December. A shareholder is now suing the board in Delaware over Huang's reinstatement, scrutiny has spread to a 2019 deal with Beijing, and Vance says Huang is not under investigation. Shares sit near US$130.
+
+On Chip curbs reach Southeast Asia: Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. Singapore and Malaysia will keep pressing Washington and Anwar has proposed a joint strategy on the curbs, while Nomura expects up to US$20 billion a year of Chinese chip spending to shift home.
+
+Apple closed at 349.46, up 1.0 percent.
+
+Alphabet closed at 287.96, up 0.9 percent.
+
+DBS Group closed at 65.80, down 1.4 percent.
+
+In Apple: iOS 27.3 reaches release candidate with the redesigned Health app. New Hampshire is reviewing Apple Watch's always-listening features. Claude and ChatGPT are coming to Apple's HomeView.
+
+In Singapore: Former EDB manager admits emailing 64 official documents to himself. Almost 35,000 travellers fined for skipping GST at the checkpoints. Seized S$3 billion laundering properties are costly and hard to sell.
+
+In India: Five states ratify the delimitation amendment on the first day. Bharat Forge group wins the contract to build India's stealth fighter. A US trade deal is on the threshold as Modi plans a four-nation tour.
+
+In World: Trump threatens to pull troops and Ukraine aid if a shutdown comes. Houthi drones hit a Riyadh landmark tower and a Red Sea power plant. The Perijove Covid variant is spreading fast but looks no more severe.
+
+Today's explainer, What an agent interoperability standard is, and why rivals are signing up. An AI agent is only as useful as what it knows about you and what it can do: your instructions, your files, the tools it is allowed to call. Today each vendor stores that context in its own format, so switching from one agent to another means teaching the new one from scratch. An interoperability standard is a shared format for that context, so skills, plugins and instructions written once can travel between agents. On Monday OpenAI, Microsoft, Nvidia and Notion pledged to adopt and extend existing efforts, such as the Model Context Protocol and AGENTS.md, and to build new ones together where gaps remain. Rivals do this when the market is still small and fragmentation hurts everyone: buyers hesitate if they fear lock-in, and developers will not build for five incompatible platforms. The takeaway for a product person: when context becomes portable, the moat moves away from owning a customer's data and towards how well your agent actually uses it.
+
+In AI worldwide: OpenAI, Microsoft, Nvidia and Notion agree to make agent context portable. MiniMax gates its new model's code-breaking skills to vetted researchers. Cohere ships a sharper open transcription model and a phone-sized version.
+
+That's the brief. Links are in the email.

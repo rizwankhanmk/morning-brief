@@ -1,0 +1,160 @@
+MORNING BRIEF, Tuesday, 8 December 2026
+
+🌧️ Singapore: 32° / 25°
+☀️ Navi Mumbai: 33° / 23°
+
+Five Indian states ratified the delimitation amendment on day one, an Nvidia shareholder is suing the board over Huang's return, and Trump is tying Ukraine aid and US troops abroad to a funding deal due Friday.
+Today: Maharashtra resumes its delimitation debate, two men deported over moneylending are charged in Singapore, and markets watch for Nvidia's overdue 10-Q around Wednesday ahead of the Fed decision later this week.
+
+STILL DEVELOPING
+India's delimitation bill (day 13): Five states, led by Bihar and Assam, ratified on the first day by voice vote, so nine more are needed. Maharashtra resumes its debate, several others vote this week, Bengal on 10 December and Haryana on 11 December, and the 14-state bar looks within easy reach.
+Nvidia after Huang's return (day 12): Nvidia's overdue 10-Q, with admitted control weaknesses, is expected around 9 December. A shareholder is now suing the board in Delaware over Huang's reinstatement, scrutiny has spread to a 2019 deal with Beijing, and Vance says Huang is not under investigation. Shares sit near US$130.
+Chip curbs reach Southeast Asia (day 9): Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. Singapore and Malaysia will keep pressing Washington and Anwar has proposed a joint strategy on the curbs, while Nomura expects up to US$20 billion a year of Chinese chip spending to shift home.
+Israel's next government (day 2): Gadi Eisenkot says he has formed an emergency government and has a week to win a Knesset confidence vote. He has 46 confirmed votes of the 61 needed, so the ultra-Orthodox UTJ and the Arab-led Joint List decide whether Netanyahu's tenure ends.
+
+AAPL  US$349.46  +3.59 (+1.04%)
+GOOGL  US$287.96  +2.57 (+0.90%)
+DBS  S$65.80  -0.90 (-1.35%)
+STI  4,942.29  -66.12 (-1.32%)
+S&P 500  7,222.00  -75.07 (-1.03%)
+Monday 7 December closes in New York and on SGX, taken from web search because Yahoo was rate-limited again. Treat them as approximate: the S&P 500 is a rounded report, Apple and Alphabet come from one market roundup, and DBS and the STI from secondary wraps. No holdings report this week.
+
+APPLE
+
+From Apple
+The Newsroom has been quiet since early December, but Apple published a support page on Monday launching Managed Financing: approved lenders at participating resellers can finance an iPhone 15 or later, starting in South Africa. Miss a payment and the lender can lock some apps in a Restricted Mode, though calls, messages and Wallet stay open. Apple also seeded the 27.3 release candidates.
+Sources: 9to5Mac https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/
+
+9to5Mac
+
+iOS 27.3 reaches release candidate with the redesigned Health app
+Apple's first iOS 27.3 release candidate brings back the redesigned Health app that was pulled during 27.2 testing, with an Insights tab for trends and a Longevity view built around Health Age. It also widens Siri's AI features and adds iPhone Duo tools. If testing finds nothing serious, this build ships to everyone.
+Source: 9to5Mac — https://9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone/
+
+New Hampshire is reviewing Apple Watch's always-listening features
+New Hampshire's Data Privacy Unit has contacted Apple about Live Rewind and Siri Recap, which transcribe and summarise nearby conversation, to check them against the state's recording consent law. Apple says no audio is stored, only buffered on the chip. Illinois is inviting complaints; both features are opt-in betas on the newest watches.
+Source: 9to5Mac — https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/
+
+MacRumors
+
+Claude and ChatGPT are coming to Apple's HomeView
+The 27.3 release candidate switches on voice chat apps for HomeView, Apple's home screen device, which borrows CarPlay's app model. Any assistant that already supports CarPlay, including Claude, ChatGPT, Gemini and Perplexity, should work once the iPhone and HomeView both run 27.3, expected as soon as next week. There is no wake word, so Siri stays the default.
+For you: Anthropic is on your watchlist: a Claude slot on Apple's home device is a small but real consumer channel outside the iPhone.
+Source: MacRumors — https://www.macrumors.com/2026/12/07/homeview-ai-apps/
+
+Apple is calling MacBook Pro owners who report eye strain
+Some buyers of the new MacBook Pro with the PROLED XDR display say it gives them headaches and dizziness, apparently from the panel's 240Hz brightness flicker. Forum posters say Apple support has phoned them for details. A macOS setting could fix it if software allows; otherwise relief may wait for the next hardware generation.
+Source: MacRumors — https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity/  [Single source]
+
+SINGAPORE
+
+Former EDB manager admits emailing 64 official documents to himself
+Joshua Gei, 29, pleaded guilty under the Official Secrets Act to keeping EDB meeting notes, strategy papers and briefing decks after he quit in 2025 to join a global investment firm. He meant to use them in his new job. EDB spotted the transfers the day he started there; prosecutors said disclosure could cost Singapore investment.
+Source: Straits Times — https://www.straitstimes.com/singapore/courts-crime/ex-edb-manager-admits-to-official-secrets-act-offence-kept-documents-in-personal-e-mail-account
+
+Almost 35,000 travellers fined for skipping GST at the checkpoints
+Singapore Customs fined 34,936 travellers a total of S$8.3 million from January to October for not declaring taxable goods, up from 23,742 a year earlier and 13,099 in 2024. Cases ran from ceiling fans to luxury watches and trading cards. With year-end trips ahead, it reminds people that overseas sales tax does not count.
+Source: Straits Times — https://www.straitstimes.com/singapore/nearly-35000-travellers-fined-8-3-million-for-evading-taxes-at-spore-checkpoints
+
+Seized S$3 billion laundering properties are costly and hard to sell
+Police and liquidator Deloitte have spent S$9.1 million maintaining assets seized in the 2023 money laundering case, excluding property tax. After nine auctions over three months, only five of about 70 properties have sold, many drawing no bids at all. Agents blame price expectations; some buyers are negotiating privately instead.
+Source: CNA — https://www.channelnewsasia.com/singapore/money-laundering-seized-assets-maintenance-cost-auctions-6609706
+
+8,000 vehicles still lack the unit needed for ERP 2 on 1 January
+LTA says 99 per cent of eligible vehicles now carry an on-board unit, leaving about 8,000 owners to install one before satellite road pricing replaces the gantries on 1 January. Driving without one risks a S$20,000 fine or jail. Off-peak cars will no longer need red plates once the system tracks them.
+Source: Straits Times — https://www.straitstimes.com/singapore/owners-of-8000-eligible-vehicles-urged-to-install-obus-ahead-of-spores-move-to-erp-2
+
+INDIA
+
+Five states ratify the delimitation amendment on the first day
+Bihar cleared the 132nd Amendment at 12.58pm on Monday, two minutes ahead of Assam, and Manipur, Madhya Pradesh and Andhra Pradesh followed, all by voice vote. That is five of the 14 needed. Maharashtra's debate ran too long and resumes later; Bengal votes on 10 December and Haryana on 11 December.
+Source: Times of India — https://timesofindia.indiatimes.com/india/bihar-edges-out-assam-to-be-first-state-to-ratify-delimitation-bill/articleshow/136541305.cms  [Part of: India's delimitation bill]
+
+Bharat Forge group wins the contract to build India's stealth fighter
+A consortium of Bharat Forge, state-run BEML and Data Patterns beat Tata and an L&T-led team to develop the Advanced Medium Combat Aircraft, a Rs 15,000-crore programme. It will build five prototypes with DRDO, the first due in 2029 on a GE engine. The air force wants seven squadrons from around 2035.
+Source: Times of India — https://timesofindia.indiatimes.com/defence/news/amca-project-bharat-forge-led-consortium-wins-race-to-develop-indias-fifth-generation-stealth-fighter-jet/articleshow/136542126.cms
+
+A US trade deal is on the threshold as Modi plans a four-nation tour
+Foreign Secretary Vikram Misri told MPs the India-US trade agreement is close and Canada talks have moved a long way, though he would not promise an announcement. Modi leaves on 10 December for Prague, Canada, the US and Brussels, where he is expected to sign the India-EU deal, returning on 18 December.
+Source: The Hindu — https://www.thehindu.com/news/national/talks-on-ftas-with-us-and-canada-making-significant-progress-foreign-secretary-tells-house-panel/article71788783.ece
+
+Dhaka is unhappy with India's answer as the Ganga water treaty nears expiry
+The 30-year Ganga water-sharing treaty lapses on 12 December. Bangladesh wanted a joint technical committee to carry talks forward, but Jal Shakti minister CR Patil's letter only restated India's commitment and pointed to the existing Joint Rivers Commission. Officials in Dhaka say they are not convinced, which leaves the renewal path unclear.
+Source: Times of India — https://timesofindia.indiatimes.com/world/south-asia/bangladesh-unhappy-with-indias-reply-on-ganga-treaty/articleshow/136541683.cms  [Single source]
+
+WORLD
+
+Trump threatens to pull troops and Ukraine aid if a shutdown comes
+US government funding runs out on 11 December, and Trump says a shutdown would force him to move troops out of Europe, Asia and Africa and halt foreign aid, Ukraine included. Democrats want limits on funding the Iran war in return for their votes, and any bill needs both parties to pass.
+Source: The Guardian — https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding
+
+Houthi drones hit a Riyadh landmark tower and a Red Sea power plant
+Yemen's Houthis struck the 267-metre Al Faisaliah Tower in central Riyadh on Sunday, causing limited damage and no injuries, and hit a power plant on Farasan Island. They called it payback for a Saudi strike on Sanaa. Another wave on Monday killed nine people, and a missile was intercepted over Riyadh.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia
+
+The Perijove Covid variant is spreading fast but looks no more severe
+PJ.2.1, nicknamed Perijove, is a JN.1 descendant now in at least 18 countries and 30 US states, and about a fifth of tracked US cases. The WHO rates it low risk and a variant under monitoring. Experts say current vaccines, tests and antivirals still work, with no new symptoms reported.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread
+
+The UN asks for US$37 billion in aid for 2027, citing Ebola and El Nino
+The 2027 humanitarian appeal is US$4 billion bigger than this year's and aims to reach 148 million people in 41 countries, well short of the 234 million expected to need help. Donors have covered only 46 per cent of the 2026 appeal. Gaza and the West Bank make up the largest single request.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/7/un-increases-2027-aid-appeal-citing-ebola-and-el-nino
+
+EXPLAINER
+
+What an agent interoperability standard is, and why rivals are signing up
+An AI agent is only as useful as what it knows about you and what it can do: your instructions, your files, the tools it is allowed to call. Today each vendor stores that context in its own format, so switching from one agent to another means teaching the new one from scratch. An interoperability standard is a shared format for that context, so skills, plugins and instructions written once can travel between agents.
+On Monday OpenAI, Microsoft, Nvidia and Notion pledged to adopt and extend existing efforts, such as the Model Context Protocol and AGENTS.md, and to build new ones together where gaps remain. Rivals do this when the market is still small and fragmentation hurts everyone: buyers hesitate if they fear lock-in, and developers will not build for five incompatible platforms.
+The takeaway for a product person: when context becomes portable, the moat moves away from owning a customer's data and towards how well your agent actually uses it.
+Sources: The Verge https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+
+AI IN SINGAPORE
+
+A quiet day for official news. Fintech Aspire launched an AI procurement tool in Singapore that turns plain-language requests into purchase orders and flags duplicates, and local firm AI Account rolled out AI bookkeeping in two markets. In a CNA commentary, two NIE academics argue that device-free classes will stay valuable as students lean on AI.
+Sources: Tech in Asia https://www.techinasia.com/news/aspire-launches-aipowered-procurement-platform-singapore; Tech in Asia https://www.techinasia.com/news/sg-software-firm-ai-account-launches-ai-bookkeeping-in-2-markets; CNA https://www.channelnewsasia.com/commentary/chatgpt-ai-impact-learning-university-education-6614061
+
+AI WORLDWIDE
+
+Models and products
+
+OpenAI, Microsoft, Nvidia and Notion agree to make agent context portable
+The four companies pledged on Monday to back shared Interoperable Context standards so skills, plugins and instructions can move between AI agents, adopting existing efforts such as the Model Context Protocol and AGENTS.md and writing new ones where needed. They argue users should not have to re-teach every new agent from scratch.
+For you: Agent interoperability is a live AI product management question, and a likely interview topic for product and strategy roles at labs here.
+Source: The Verge — https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+
+MiniMax gates its new model's code-breaking skills to vetted researchers
+Shanghai-based MiniMax says its M4 model can rapidly find weaknesses in encryption, including some schemes once submitted to NIST, so it is restricting those capabilities to qualified institutions and delaying the open-source release. Its new safety head calls closed access a possible necessity. The Hong Kong-listed shares rose 31 per cent over two sessions.
+For you: A ready case for your AI governance and risk course: gating access by user vetting rather than choosing between open and closed.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head
+
+Cohere ships a sharper open transcription model and a phone-sized version
+Canada's Cohere released Transcribe 2, a 2-billion-parameter open speech model with fewer errors, word timestamps and automatic language detection, which it says tops Hugging Face's open leaderboard. A 450-million-parameter Nano version runs on consumer devices. Open speech models now rival paid ones, giving app builders more control over cost and audio privacy.
+Source: TechCrunch — https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/
+
+Money
+
+Nvidia shareholder sues the board for reinstating Huang
+A trust holding Nvidia stock has sued directors in Delaware, saying they breached their duties by bringing Huang back and that he hid his relationship with former Megaspeed executive Alice Huang. It wants damages, possibly tied to a US$290 billion buyback. Separately, Vice-President Vance said Huang is not under investigation. Shares are around US$130.
+Source: Al Jazeera — https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang  [Part of: Nvidia after Huang's return]
+
+Moore Threads rises as a 20,000-GPU cluster goes live despite a share unlock
+Beijing chipmaker Moore Threads rose as much as 9.3 per cent on Monday after delivering its largest single AI cluster order, even as a lock-up expiry freed 186 million shares, nearly 40 per cent of the company and worth about US$7.6 billion. One major holder said it has no plans to sell.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry
+
+Policy and chips
+
+A 2019 Nvidia deal with Beijing may have helped DeepSeek work around chip limits
+To win Chinese approval for buying Mellanox, Nvidia privately agreed to keep its networking technology accessible in China. DeepSeek later used that InfiniBand gear to offset the slower links on export-grade H800 chips when it trained V3 cheaply. Lawmakers are now asking whether the arrangement undercut US export controls.
+Counter-view: Nvidia has not commented, and the networking gear was not itself export-controlled then, so this may be a gap in the rules rather than a breach.
+Source: TechCrunch — https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/  [Part of: Nvidia after Huang's return]
+
+Taiwan is working with the US on AI server transshipment cases
+Taiwan says it is cooperating with American investigators on AI servers that may have been rerouted to banned buyers. Its prosecutors already indicted nine people in August, including employees of Nvidia and Super Micro. The details here come only from a short report, but they fit a widening hunt for chip smuggling routes across Asia.
+Source: Tech in Asia — https://www.techinasia.com/news/taiwan-works-investigate-ai-server-transshipments  [Unverified]
+
+OpenAI's chief scientist wants an agreed stopping point for AI
+Jakub Pachocki says his biggest fear is an AI arms race and that no lab can slow down alone without ceding ground. He proposes labs compare progress using perplexity, an internal measure he calls a better yardstick than public benchmarks, so that future commitments to pause could be checked and enforced across companies and countries.
+Counter-view: Sceptics say calls for coordinated limits from the leading labs could also lock in the incumbents' lead.
+Source: MIT Technology Review — https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+
+Built by your morning-brief agent at 7:19am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources.

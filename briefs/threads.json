@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "threads": [
     {
       "id": "sea-chip-curbs",
@@ -97,9 +97,9 @@
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-07",
-      "day": 11,
-      "status": "Nvidia has missed its 10-Q deadline, admitted material weaknesses in its controls and is re-checking shipments for export breaches; the filing is due around 9 December. Senators want Huang prosecuted, but Attorney General Blanche says he sees no evidence of crimes and is chasing the smugglers instead.",
+      "last": "2026-12-08",
+      "day": 12,
+      "status": "Nvidia's overdue 10-Q, with admitted control weaknesses, is expected around 9 December. A shareholder is now suing the board in Delaware over Huang's reinstatement, scrutiny has spread to a 2019 deal with Beijing, and Vance says Huang is not under investigation. Shares sit near US$130.",
       "history": [
         {
           "date": "2026-11-24",
@@ -144,6 +144,10 @@
         {
           "date": "2026-12-07",
           "note": "Attorney General Blanche says he sees no evidence Nvidia or Huang committed crimes."
+        },
+        {
+          "date": "2026-12-08",
+          "note": "Shareholder sues the board; Vance says Huang is not under investigation; Mellanox deal scrutinised."
         }
       ]
     },
@@ -151,9 +155,9 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-07",
-      "day": 12,
-      "status": "Parliament has passed the package lifting the Lok Sabha cap to 850 seats with a uniform 50 per cent rise and a freeze to 2051. State assemblies begin ratification votes today; 14 of 28 must agree, and the NDA governs about 20 states, so the open question is the margin, not the outcome.",
+      "last": "2026-12-08",
+      "day": 13,
+      "status": "Five states, led by Bihar and Assam, ratified on the first day by voice vote, so nine more are needed. Maharashtra resumes its debate, several others vote this week, Bengal on 10 December and Haryana on 11 December, and the 14-state bar looks within easy reach.",
       "history": [
         {
           "date": "2026-11-26",
@@ -202,6 +206,10 @@
         {
           "date": "2026-12-07",
           "note": "Ratification votes begin; RJD orders Bihar MLAs to vote against, but the NDA holds 201 of 243 seats."
+        },
+        {
+          "date": "2026-12-08",
+          "note": "Bihar, Assam, Manipur, Madhya Pradesh and Andhra Pradesh ratify; Maharashtra's vote slips."
         }
       ]
     },
