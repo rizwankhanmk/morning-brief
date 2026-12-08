@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "threads": [
     {
       "id": "sea-chip-curbs",
       "title": "Chip curbs reach Southeast Asia",
       "started": "2026-11-24",
-      "last": "2026-12-06",
-      "day": 9,
-      "status": "Licence rules now cover advanced chips and rented computing in Singapore and its neighbours. Singapore and Malaysia will keep pressing Washington and Anwar has proposed a joint strategy on the curbs, while Nomura expects up to US$20 billion a year of Chinese chip spending to shift home.",
+      "last": "2026-12-09",
+      "day": 10,
+      "status": "Licence rules now cover advanced chips and rented computing in Singapore and its neighbours, and US prosecutors have charged three intermediaries over US$2.5 billion of Nvidia servers allegedly bought for Singapore's Megaspeed. Singapore and Malaysia keep pressing Washington, and Anwar wants a joint strategy.",
       "history": [
         {
           "date": "2026-11-24",
@@ -44,52 +44,10 @@
         {
           "date": "2026-12-06",
           "note": "Wong and Anwar say curbs and tariffs make the Johor-Singapore zone more compelling; Anwar floats a joint strategy."
-        }
-      ]
-    },
-    {
-      "id": "us-301-tariffs",
-      "title": "US excess-capacity tariffs",
-      "started": "2026-11-25",
-      "last": "2026-12-04",
-      "day": 9,
-      "status": "Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January.",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "note": "US said to be preparing tariffs on India and 15 others after its excess-capacity probe."
         },
         {
-          "date": "2026-11-26",
-          "note": "USTR proposes 15 to 20 per cent levies; India 17 per cent, Singapore in the top band."
-        },
-        {
-          "date": "2026-11-27",
-          "note": "Singapore says it is very disappointed; DPM Gan rejects the CPF argument."
-        },
-        {
-          "date": "2026-11-28",
-          "note": "Close reading of the 168-page US case finds weak evidence on CPF and labour protections."
-        },
-        {
-          "date": "2026-11-29",
-          "note": "Balakrishnan says the US report mischaracterises Singapore's economy."
-        },
-        {
-          "date": "2026-12-01",
-          "note": "PM Wong says Singapore will vigorously contest the tariff hike."
-        },
-        {
-          "date": "2026-12-02",
-          "note": "Balakrishnan says Singapore will negotiate in good faith without surrendering national interests."
-        },
-        {
-          "date": "2026-12-03",
-          "note": "Economists tell CNA the US argument about CPF is dubious."
-        },
-        {
-          "date": "2026-12-04",
-          "note": "Workers' Party backs contesting the tariffs but says CPF must not be a concession."
+          "date": "2026-12-09",
+          "note": "US charges three men with diverting US$2.5 billion of Nvidia servers to Megaspeed."
         }
       ]
     },
@@ -155,9 +113,9 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-08",
-      "day": 13,
-      "status": "Five states, led by Bihar and Assam, ratified on the first day by voice vote, so nine more are needed. Maharashtra resumes its debate, several others vote this week, Bengal on 10 December and Haryana on 11 December, and the 14-state bar looks within easy reach.",
+      "last": "2026-12-09",
+      "day": 14,
+      "status": "Five states ratified on the first day, so nine more are needed for the 14-state bar, with Bengal voting on 10 December and Haryana on 11 December. Congress is backing youth wing protests against opposition MPs who voted for the bill.",
       "history": [
         {
           "date": "2026-11-26",
@@ -210,6 +168,10 @@
         {
           "date": "2026-12-08",
           "note": "Bihar, Assam, Manipur, Madhya Pradesh and Andhra Pradesh ratify; Maharashtra's vote slips."
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Rahul Gandhi backs Youth Congress protests against opposition MPs who voted for the bill."
         }
       ]
     },
@@ -235,9 +197,9 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-07",
-      "day": 2,
-      "status": "Gadi Eisenkot says he has formed an emergency government and has a week to win a Knesset confidence vote. He has 46 confirmed votes of the 61 needed, so the ultra-Orthodox UTJ and the Arab-led Joint List decide whether Netanyahu's tenure ends.",
+      "last": "2026-12-09",
+      "day": 3,
+      "status": "Eisenkot is drafting a coalition deal with the ultra-Orthodox UTJ, whose seven seats would give him a Jewish majority and bring him close to the 61 needed in a Knesset confidence vote due within days. Netanyahu is calling his supporters to protest outside the Knesset.",
       "history": [
         {
           "date": "2026-12-06",
@@ -246,9 +208,61 @@
         {
           "date": "2026-12-07",
           "note": "Eisenkot tells Herzog he has formed an emergency government; a Knesset vote is due within a week."
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Eisenkot drafts a coalition deal with UTJ; Netanyahu calls a protest."
         }
       ]
     }
   ],
-  "retired": []
+  "retired": [
+    {
+      "id": "us-301-tariffs",
+      "title": "US excess-capacity tariffs",
+      "started": "2026-11-25",
+      "last": "2026-12-04",
+      "day": 9,
+      "status": "Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January.",
+      "history": [
+        {
+          "date": "2026-11-25",
+          "note": "US said to be preparing tariffs on India and 15 others after its excess-capacity probe."
+        },
+        {
+          "date": "2026-11-26",
+          "note": "USTR proposes 15 to 20 per cent levies; India 17 per cent, Singapore in the top band."
+        },
+        {
+          "date": "2026-11-27",
+          "note": "Singapore says it is very disappointed; DPM Gan rejects the CPF argument."
+        },
+        {
+          "date": "2026-11-28",
+          "note": "Close reading of the 168-page US case finds weak evidence on CPF and labour protections."
+        },
+        {
+          "date": "2026-11-29",
+          "note": "Balakrishnan says the US report mischaracterises Singapore's economy."
+        },
+        {
+          "date": "2026-12-01",
+          "note": "PM Wong says Singapore will vigorously contest the tariff hike."
+        },
+        {
+          "date": "2026-12-02",
+          "note": "Balakrishnan says Singapore will negotiate in good faith without surrendering national interests."
+        },
+        {
+          "date": "2026-12-03",
+          "note": "Economists tell CNA the US argument about CPF is dubious."
+        },
+        {
+          "date": "2026-12-04",
+          "note": "Workers' Party backs contesting the tariffs but says CPF must not be a concession."
+        }
+      ],
+      "retired": "2026-12-09"
+    }
+  ]
 }

@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-09",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 33,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "sun",
+      "high": 34,
+      "low": 23
+    }
+  ],
+  "lede": "US prosecutors charged three men over US$2.5 billion of Nvidia servers allegedly bound for Singapore's Megaspeed, DBS started selling gold in 1g tokens, and Israel's ultra-Orthodox UTJ looks set to help Eisenkot replace Netanyahu.",
+  "today": "Nvidia's overdue quarterly filing is expected today, the US Supreme Court hears arguments on third-country deportations, and West Bengal votes on the delimitation amendment tomorrow.",
+  "threads": [
+    {
+      "id": "sea-chip-curbs",
+      "title": "Chip curbs reach Southeast Asia",
+      "day": 10,
+      "status": "Licence rules now cover advanced chips and rented computing in Singapore and its neighbours, and US prosecutors have charged three intermediaries over US$2.5 billion of Nvidia servers allegedly bought for Singapore's Megaspeed. Singapore and Malaysia keep pressing Washington, and Anwar wants a joint strategy."
+    },
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "day": 12,
+      "status": "Nvidia's overdue 10-Q, with admitted control weaknesses, is expected around 9 December. A shareholder is now suing the board in Delaware over Huang's reinstatement, scrutiny has spread to a 2019 deal with Beijing, and Vance says Huang is not under investigation. Shares sit near US$130."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "day": 14,
+      "status": "Five states ratified on the first day, so nine more are needed for the 14-state bar, with Bengal voting on 10 December and Haryana on 11 December. Congress is backing youth wing protests against opposition MPs who voted for the bill."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "day": 3,
+      "status": "Eisenkot is drafting a coalition deal with the ultra-Orthodox UTJ, whose seven seats would give him a Jewish majority and bring him close to the 61 needed in a Knesset confidence vote due within days. Netanyahu is calling his supporters to protest outside the Knesset."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 352.85,
+      "change": 3.39,
+      "change_pct": 0.97
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 284.55,
+      "change": -3.2,
+      "change_pct": -1.11
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 65.5,
+      "change": -0.3,
+      "change_pct": -0.46
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4940.43,
+      "change": -1.86,
+      "change_pct": -0.04
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7255.63,
+      "change": 33.09,
+      "change_pct": 0.46
+    }
+  ],
+  "stocks_note": "Tuesday 8 December closes in New York and on SGX, taken from web search because Yahoo was rate-limited for a second day. The S&P 500, STI and DBS come from market wraps, Apple from a price history table, and Alphabet from a report that may be a late-session price. No holdings report this week.",
+  "applied": [],
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's newsroom had one post on Tuesday: a holiday update for the Apple Arcade game Sneaky Sasquatch. From 15 December an Imaginary Friends mode lets players meet in the valley to swap gifts, throw snowballs and skate. Apple Stores worldwide will run Draw with Sneaky Sasquatch sessions every weekend until 6 January.",
+        "source": "Apple Newsroom",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "You can now buy batteries to repair Magic keyboards, mice and trackpads yourself",
+              "summary": "Apple's Self Service Repair Store now has an accessories section selling replacement batteries and tools for USB-C Magic Keyboards, Magic Mouse and Magic Trackpad. Parts also arrived for the A20 Pro iPad mini and the touchscreen MacBook Pro, where a new 14-inch display costs US$967 before an US$88 credit for the old one.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/"
+            },
+            {
+              "headline": "Bloomberg says a robotic-arm HomeView could arrive in 2027",
+              "summary": "Bloomberg's Mark Gurman reports that Apple has quietened the motorised arm and refined the software for a HomeView with a roughly 9-inch screen that tilts, swivels and turns to follow people. A preview at WWDC in June is possible. Apple has reportedly weighed prices from several hundred dollars up to US$1,000.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
+              "confidence": "single-source"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "Apple earned 17 per cent more from iPhones while shipping fewer",
+              "summary": "Counterpoint Research estimates iPhone revenue rose 17 per cent in the September quarter while shipments slipped 1 per cent, as the average wholesale price passed US$1,000 for the first time in that quarter. Apple took half of all smartphone revenue, up from 44 per cent, in a market where shipments fell 19 per cent.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/08/apple-ships-fewer-iphones-but-revenue-jumps/",
+              "confidence": "single-source",
+              "why": "Pricing power rather than volume is now carrying Apple's biggest product line, which matters for your AAPL holding."
+            },
+            {
+              "headline": "Apple opens its first European developer centre in Berlin",
+              "summary": "The new centre in Berlin's Mitte district joins those in Bengaluru, Cupertino, Shanghai and Singapore, with another planned for Turkey next year. Apple also said it has more than 4,700 staff in Germany, is building a large Munich research site, and signed its first offshore wind purchase there.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/08/apple-developer-center-opens-europe/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "Drink-driving limits more than halve from 1 March 2027",
+          "summary": "Law Minister Edwin Tong set the start date for the lower limits passed in August: 15 micrograms of alcohol per 100ml of breath, down from 35, and 30mg per 100ml of blood, down from 80. Two glasses of wine could be enough to break the law. Drink-driving arrests rose to 888 in the first half of 2026.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/lower-alcohol-limits-to-curb-drink-driving-will-start-march-1-2027-edwin-tong"
+        },
+        {
+          "headline": "DBS becomes the first Singapore bank to sell tokenised gold to retail customers",
+          "summary": "DBS and POSB customers can now buy gold from 1g in the Digibank app, in steps of 0.01g, with each token backed by a gram held in a DBS vault in Singapore. A gram cost about S$158.90 on Tuesday. Redemption for 1kg bars is being worked on, as Singapore builds itself into a regional gold hub.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/dbs-gold-tokenised-first-retail-investors-6631331",
+          "why": "A new retail product from DBS, one of your holdings, and a live example of the tokenisation explained below."
+        },
+        {
+          "headline": "Police seize S$11 million in cash and crypto in a casino-linked laundering case",
+          "summary": "Four people were arrested on 7 December over laundering money for overseas scam syndicates. Police say a Resorts World Sentosa casino relationship manager helped patrons turn USDT into Singapore dollars and casino chips, including one case of about S$8 million. Officers seized S$4.44 million in cash and about S$7 million in crypto.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/4-arrested-for-alleged-money-laundering-over-11-million-in-cash-and-cryptocurrencies-seized"
+        },
+        {
+          "headline": "Grab, Gojek and TADA stop short of matching Zig's deal with drivers",
+          "summary": "Zig signed Singapore's first collective agreements with driver associations on 27 November, promising itemised fare statements and consultation before major app changes. Drivers told CNA that lower fares and high commissions worry them more. Grab, Gojek and TADA did not say whether they would sign similar agreements or consult drivers first.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/grab-zig-gojek-tada-driver-private-hire-taxi-commission-fare-earnings-6609561"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Rahul Gandhi backs the youth wing protesting against opposition MPs who voted for delimitation",
+          "summary": "Rahul Gandhi met Youth Congress workers who were detained after protests outside the homes of DMK, NCP (SP) and RJD MPs who voted for the bill, including paint on Kanimozhi's nameplate. Sources say he told them those who switched sides betrayed the Constitution, despite unease in Congress about attacking former allies.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/rahul-gandhi-meets-youth-congress-protestors-who-targeted-opposition-mps-for-supporting-delimitation-bill/article71792459.ece",
+          "thread": "india-delimitation"
+        },
+        {
+          "headline": "Karnataka passes a law to set up an AI university",
+          "summary": "The Legislative Council passed the Karnataka Artificial Intelligence University Bill and an amendment to the state's Innovation Authority law, both already cleared by the Assembly. BJP members wanted a longer debate and questioned the need for another university when existing ones struggle for funds, and a Congress member objected to how its board is chosen.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/two-bills-pertaining-to-innovation-authority-and-ai-university-passed-in-karnataka-legislative-council/article71792310.ece"
+        },
+        {
+          "headline": "Farmers are ignoring government procurement because markets pay more",
+          "summary": "Under the PM-AASHA price support scheme, agencies have bought only 2,113 tonnes of oilseeds and pulses this kharif season against a target of 22.4 lakh tonnes. Mandi prices are running 20 to 30 per cent above the minimum support price, with tur at about Rs 10,250 a quintal against an MSP of Rs 8,450.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/farmers-shun-government-procurement-as-market-prices-outpace-msp-by-up-to-30/articleshow/136572887.cms"
+        },
+        {
+          "headline": "An NIA court summons Hafiz Saeed and six others in the Headley case",
+          "summary": "A special court issued a public proclamation ordering Lashkar-e-Taiba chief Hafiz Saeed, Zakiur Rehman Lakhvi and five others linked to the 26/11 Mumbai attacks to appear by 10 February 2027. Earlier non-bailable warrants went unexecuted in Pakistan, so the order must be published in newspapers in both countries.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/nia-court-issues-proclamation-against-hafiz-saeed-lakhvi-and-five-others-in-headley-case/article71793052.ece",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Netanyahu's ultra-Orthodox ally UTJ moves towards backing Eisenkot",
+          "summary": "Gadi Eisenkot confirmed he is drafting a coalition deal with United Torah Judaism, whose seven seats would give him the Jewish-majority government some partners demand. UTJ has backed Netanyahu since 2009 but is frustrated over conscription exemptions. Netanyahu has urged supporters to protest outside the Knesset against what he calls a government of disaster.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+          "thread": "israel-eisenkot"
+        },
+        {
+          "headline": "The far-right AfD takes power in a German state for the first time",
+          "summary": "Ulrich Siegmund of the AfD was sworn in as premier of Saxony-Anhalt, the first time a far-right party has led a German state since the Nazi era. The vote drew protests, and Chancellor Friedrich Merz called it a profound turning point for the country.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii",
+          "confidence": "unverified"
+        },
+        {
+          "headline": "France's government faces a no-confidence vote after forcing its budget through",
+          "summary": "Prime Minister Sebastien Lecornu used a constitutional power to push part of the 2027 social security budget through without a vote, and the Socialists filed a no-confidence motion, with France Unbowed set to follow. Marine Le Pen hinted her National Rally may spare the government after Lecornu kept pensions linked to inflation.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision"
+        },
+        {
+          "headline": "A 17-year-old is charged with murder over a New York subway killing",
+          "summary": "Chef Liang Jie Cai, a 42-year-old Chinese immigrant, died on 4 December after being beaten on a Brooklyn train and platform on 25 November. A 17-year-old is charged with murder, a 13-year-old with attempted murder and a 15-year-old with assault. Thousands marched over the Brooklyn Bridge, and police patrols have been stepped up.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "What tokenised gold is, and why DBS is selling it by the gram",
+        "summary": "A token is a digital record of ownership kept by the issuer, here DBS. Each Physical Gold Token stands for one gram of real gold sitting in a DBS vault in Singapore. You never touch the metal; you own a claim on it, and the bank's ledger tracks who holds which grams.\nWhy bother? Physical gold has always been awkward for small investors. Bars are expensive, and you have to store, insure and eventually resell them. Gold funds avoid that but give you units of a fund, not metal. Tokens split the difference: you buy as little as 1g, in steps of 0.01g, and the bank handles the storage. The trade-off is trust in the custodian, which is why the vault, audits and the promised option to swap tokens for 1kg bars matter.\nFor Singapore it is one piece of a larger plan: MAS opened a gold vault for central banks in November and SGX is building a gold clearing system for early 2027. The takeaway: tokenisation is mostly about turning a clunky asset into clean data that is cheap to divide, record and trade.",
+        "sources": [
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/dbs-gold-tokenised-first-retail-investors-6631331"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "OCBC is widening its research tie-up with SIT for three years, with applied AI first: the pair will study how teams of AI agents can handle banking work such as card disputes and credit checks, as about 2,000 staff move into Punggol Digital District. Separately, US security firm Tanium opened a Singapore data region for customers who need data kept local.",
+        "sources": [
+          {
+            "name": "Straits Times",
+            "url": "https://www.straitstimes.com/singapore/ocbc-expands-sit-partnership-for-frontier-tech-moves-2000-staff-to-punggol-digital-district"
+          },
+          {
+            "name": "Tech in Asia",
+            "url": "https://www.techinasia.com/news/cybersecurity-firm-tanium-opens-singapore-data-region"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "Google's Nano Banana 3 splits images into editable layers",
+              "summary": "Google's new image model can pick out individual objects, separate a picture into layers, make transparent backgrounds and export SVG files, aiming at professional editing. It is rolling out in the Gemini app, Search and Google's productivity apps, and to developers through the Gemini API, with partners including Adobe and Figma. Every output carries a SynthID watermark.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+            },
+            {
+              "headline": "Alibaba's HappyWan makes 45-second AI videos in one pass",
+              "summary": "Alibaba says its new HappyWan video model is the first to generate a 45-second clip in one continuous run, up from 30 seconds for Wan 3.0 in August. Longer single runs mean creators no longer splice short clips, which often breaks character consistency. It comes from a lab that merged the Wan and HappyHorse teams.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "Canva launches Cora to cut its AI costs after layoffs",
+              "summary": "The Australian design company released Cora, a single assistant that builds posters, websites, slides and charts using Canva's own models. Canva says that will cut its AI costs by 90 per cent, after an earlier agent revamp sent costs soaring. The launch follows layoffs of 22 per cent of staff and a lower growth forecast.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "Inco raises US$45 million to make AI inference cheaper with agents",
+              "summary": "Six-month-old Inco AI raised a US$45 million seed round led by B Capital, E14 and Tectonic. It runs customers' models on its own servers and uses agents to tune speculative decoding, where a small model drafts tokens and a big one checks them. It says it serves about 4 trillion tokens a day.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+            },
+            {
+              "headline": "The New York Times sues SpaceX over Grok",
+              "summary": "The Times filed a copyright suit in San Francisco claiming SpaceX, which owns Grok, used its articles to train the chatbot and that Grok reproduces them nearly word for word, costing it traffic and subscriptions. It is the paper's fourth such case against an AI company, after OpenAI and Microsoft, Perplexity and Brave.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "US charges three men over US$2.5 billion of Nvidia servers meant for Megaspeed",
+              "summary": "A New York indictment accuses three intermediaries of buying about US$2.5 billion of servers with B200 and H200 chips to resell to Singapore-based Megaspeed for use in China, after Nvidia put the firm on hold in February 2025. No one at Nvidia or Megaspeed is charged. Nvidia says it is cooperating.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+              "thread": "sea-chip-curbs",
+              "why": "A US criminal case built around a Singapore firm keeps Singapore at the centre of chip enforcement, which shapes AI hiring and data centres here."
+            },
+            {
+              "headline": "Anthropic bars Claude from research on breaking widely used encryption",
+              "summary": "Anthropic's new safeguards block attempts to find new attacks on standard and post-quantum cryptography, even for verified security researchers, and it warns some legitimate maths may be caught. It follows an NSA warning and a New York Times report that Anthropic and OpenAI found a weakness in elliptic curve cryptography.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+              "counter": "Chinese researchers and state media argue such AI-found attacks remain far from real-world use, according to the South China Morning Post."
+            },
+            {
+              "headline": "Dutch industry, including ASML, lobbies Europe against the US Match Act",
+              "summary": "FME, the Dutch technology group whose 2,100 members include ASML, wants a joint EU response, and talks with Beijing where possible, to stop the US Match Act. The bipartisan bill would push allies to copy US limits on selling and servicing chipmaking equipment in China or face American curbs.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/policy/article/3377238/dutch-tech-group-calls-joint-eu-response-dialogue-china-block-us-match-act"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h",
+    "feed ai_singapore https://www.businesstimes.com.sg/rss/technology: reachable but nothing in the last 48h"
+  ]
+}

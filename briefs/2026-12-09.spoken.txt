@@ -1,0 +1,33 @@
+Good morning. This is your brief for Wednesday, 9 December 2026.
+
+Weather: Singapore 33 and 24 degrees with rain; Navi Mumbai 34 and 23 degrees with sun.
+
+US prosecutors charged three men over US$2.5 billion of Nvidia servers allegedly bound for Singapore's Megaspeed, DBS started selling gold in 1g tokens, and Israel's ultra-Orthodox UTJ looks set to help Eisenkot replace Netanyahu.
+
+Today, Nvidia's overdue quarterly filing is expected today, the US Supreme Court hears arguments on third-country deportations, and West Bengal votes on the delimitation amendment tomorrow.
+
+On Chip curbs reach Southeast Asia: Licence rules now cover advanced chips and rented computing in Singapore and its neighbours, and US prosecutors have charged three intermediaries over US$2.5 billion of Nvidia servers allegedly bought for Singapore's Megaspeed. Singapore and Malaysia keep pressing Washington, and Anwar wants a joint strategy.
+
+On Nvidia after Huang's return: Nvidia's overdue 10-Q, with admitted control weaknesses, is expected around 9 December. A shareholder is now suing the board in Delaware over Huang's reinstatement, scrutiny has spread to a 2019 deal with Beijing, and Vance says Huang is not under investigation. Shares sit near US$130.
+
+On India's delimitation bill: Five states ratified on the first day, so nine more are needed for the 14-state bar, with Bengal voting on 10 December and Haryana on 11 December. Congress is backing youth wing protests against opposition MPs who voted for the bill.
+
+Apple closed at 352.85, up 1.0 percent.
+
+Alphabet closed at 284.55, down 1.1 percent.
+
+DBS Group closed at 65.50, down 0.5 percent.
+
+In Apple: You can now buy batteries to repair Magic keyboards, mice and trackpads yourself. Bloomberg says a robotic-arm HomeView could arrive in 2027. Apple earned 17 per cent more from iPhones while shipping fewer.
+
+In Singapore: Drink-driving limits more than halve from 1 March 2027. DBS becomes the first Singapore bank to sell tokenised gold to retail customers. Police seize S$11 million in cash and crypto in a casino-linked laundering case.
+
+In India: Rahul Gandhi backs the youth wing protesting against opposition MPs who voted for delimitation. Karnataka passes a law to set up an AI university. Farmers are ignoring government procurement because markets pay more.
+
+In World: Netanyahu's ultra-Orthodox ally UTJ moves towards backing Eisenkot. The far-right AfD takes power in a German state for the first time. France's government faces a no-confidence vote after forcing its budget through.
+
+Today's explainer, What tokenised gold is, and why DBS is selling it by the gram. A token is a digital record of ownership kept by the issuer, here DBS. Each Physical Gold Token stands for one gram of real gold sitting in a DBS vault in Singapore. You never touch the metal; you own a claim on it, and the bank's ledger tracks who holds which grams. Why bother? Physical gold has always been awkward for small investors. Bars are expensive, and you have to store, insure and eventually resell them. Gold funds avoid that but give you units of a fund, not metal. Tokens split the difference: you buy as little as 1g, in steps of 0.01g, and the bank handles the storage. The trade-off is trust in the custodian, which is why the vault, audits and the promised option to swap tokens for 1kg bars matter. For Singapore it is one piece of a larger plan: MAS opened a gold vault for central banks in November and SGX is building a gold clearing system for early 2027. The takeaway: tokenisation is mostly about turning a clunky asset into clean data that is cheap to divide, record and trade.
+
+In AI worldwide: Google's Nano Banana 3 splits images into editable layers. Alibaba's HappyWan makes 45-second AI videos in one pass. Canva launches Cora to cut its AI costs after layoffs.
+
+That's the brief. Links are in the email.
