@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "threads": [
     {
       "id": "sea-chip-curbs",
       "title": "Chip curbs reach Southeast Asia",
       "started": "2026-11-24",
-      "last": "2026-12-09",
-      "day": 10,
-      "status": "Licence rules now cover advanced chips and rented computing in Singapore and its neighbours, and US prosecutors have charged three intermediaries over US$2.5 billion of Nvidia servers allegedly bought for Singapore's Megaspeed. Singapore and Malaysia keep pressing Washington, and Anwar wants a joint strategy.",
+      "last": "2026-12-10",
+      "day": 11,
+      "status": "Licence rules cover advanced chips in Singapore and its neighbours, and three men are charged over US$2.5 billion of Nvidia servers for Megaspeed. One of them once ran a Singapore firm, Megaspeed denies he acted for it, and a US defence bill would close remaining loopholes.",
       "history": [
         {
           "date": "2026-11-24",
@@ -48,6 +48,10 @@
         {
           "date": "2026-12-09",
           "note": "US charges three men with diverting US$2.5 billion of Nvidia servers to Megaspeed."
+        },
+        {
+          "date": "2026-12-10",
+          "note": "CNA finds charged man Shao Shuwei once ran Lettall Holding in Singapore; NDAA would tighten chip rules."
         }
       ]
     },
@@ -55,9 +59,9 @@
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-08",
-      "day": 12,
-      "status": "Nvidia's overdue 10-Q, with admitted control weaknesses, is expected around 9 December. A shareholder is now suing the board in Delaware over Huang's reinstatement, scrutiny has spread to a 2019 deal with Beijing, and Vance says Huang is not under investigation. Shares sit near US$130.",
+      "last": "2026-12-10",
+      "day": 13,
+      "status": "Huang is back as CEO on a US$1 salary through fiscal 2028, while Nvidia's quarterly report remains delayed by the board probe. A shareholder is suing the board over his reinstatement, and officials say he is not under investigation.",
       "history": [
         {
           "date": "2026-11-24",
@@ -106,6 +110,10 @@
         {
           "date": "2026-12-08",
           "note": "Shareholder sues the board; Vance says Huang is not under investigation; Mellanox deal scrutinised."
+        },
+        {
+          "date": "2026-12-10",
+          "note": "Nvidia cuts Huang's salary to US$1 and pays Kress for her interim stint."
         }
       ]
     },
@@ -113,9 +121,9 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-09",
-      "day": 14,
-      "status": "Five states ratified on the first day, so nine more are needed for the 14-state bar, with Bengal voting on 10 December and Haryana on 11 December. Congress is backing youth wing protests against opposition MPs who voted for the bill.",
+      "last": "2026-12-10",
+      "day": 15,
+      "status": "Nine states have now ratified the amendment, so five more are needed for the 14-state bar. West Bengal votes on 10 December and Rajasthan on 11 December, and Chhattisgarh has moved a resolution. Congress is backing youth wing protests against opposition MPs who voted for it.",
       "history": [
         {
           "date": "2026-11-26",
@@ -172,24 +180,10 @@
         {
           "date": "2026-12-09",
           "note": "Rahul Gandhi backs Youth Congress protests against opposition MPs who voted for the bill."
-        }
-      ]
-    },
-    {
-      "id": "sg-finance-breaches",
-      "title": "Breaches at Singapore investment firms",
-      "started": "2026-12-04",
-      "last": "2026-12-05",
-      "day": 2,
-      "status": "Hackers took personal data on about 172,000 customers of Azalea and UOB Kay Hian. MAS has put the whole financial sector on heightened alert and is pressing both firms on root causes. No passwords or unauthorised trades have been found so far.",
-      "history": [
-        {
-          "date": "2026-12-04",
-          "note": "Azalea and UOB Kay Hian disclose breaches affecting about 172,000 people."
         },
         {
-          "date": "2026-12-05",
-          "note": "MAS puts the financial sector on heightened alert."
+          "date": "2026-12-10",
+          "note": "Meghalaya, Arunachal Pradesh and Mizoram ratify, taking the tally to nine."
         }
       ]
     },
@@ -197,9 +191,9 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-09",
-      "day": 3,
-      "status": "Eisenkot is drafting a coalition deal with the ultra-Orthodox UTJ, whose seven seats would give him a Jewish majority and bring him close to the 61 needed in a Knesset confidence vote due within days. Netanyahu is calling his supporters to protest outside the Knesset.",
+      "last": "2026-12-10",
+      "day": 4,
+      "status": "Eisenkot has signed UTJ, giving him 54 of 120 seats and a Jewish majority, and needs the Arab-led parties to abstain as promised in Thursday's confidence vote. His deals promise a 7 October inquiry and a conscription law. Netanyahu is rallying supporters.",
       "history": [
         {
           "date": "2026-12-06",
@@ -212,6 +206,10 @@
         {
           "date": "2026-12-09",
           "note": "Eisenkot drafts a coalition deal with UTJ; Netanyahu calls a protest."
+        },
+        {
+          "date": "2026-12-10",
+          "note": "Eisenkot signs UTJ; confidence vote set for Thursday."
         }
       ]
     }
@@ -263,6 +261,25 @@
         }
       ],
       "retired": "2026-12-09"
+    },
+    {
+      "id": "sg-finance-breaches",
+      "title": "Breaches at Singapore investment firms",
+      "started": "2026-12-04",
+      "last": "2026-12-05",
+      "day": 2,
+      "status": "Hackers took personal data on about 172,000 customers of Azalea and UOB Kay Hian. MAS has put the whole financial sector on heightened alert and is pressing both firms on root causes. No passwords or unauthorised trades have been found so far.",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "Azalea and UOB Kay Hian disclose breaches affecting about 172,000 people."
+        },
+        {
+          "date": "2026-12-05",
+          "note": "MAS puts the financial sector on heightened alert."
+        }
+      ],
+      "retired": "2026-12-10"
     }
   ]
 }

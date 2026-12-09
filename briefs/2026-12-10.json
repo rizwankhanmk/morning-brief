@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-10",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 32,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "sun",
+      "high": 33,
+      "low": 23
+    }
+  ],
+  "lede": "The Fed raised rates for a second time this year and pencilled in more for 2027, Eisenkot faces his Knesset confidence vote today, and one of the men charged in the Nvidia smuggling case turns out to have run a Singapore firm.",
+  "today": "Israel's Knesset votes on Eisenkot's government this afternoon, West Bengal votes on ratifying the delimitation amendment, and Apple opens its first Hyderabad store at 5pm India time.",
+  "threads": [
+    {
+      "id": "sea-chip-curbs",
+      "title": "Chip curbs reach Southeast Asia",
+      "day": 11,
+      "status": "Licence rules cover advanced chips in Singapore and its neighbours, and three men are charged over US$2.5 billion of Nvidia servers for Megaspeed. One of them once ran a Singapore firm, Megaspeed denies he acted for it, and a US defence bill would close remaining loopholes."
+    },
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "day": 13,
+      "status": "Huang is back as CEO on a US$1 salary through fiscal 2028, while Nvidia's quarterly report remains delayed by the board probe. A shareholder is suing the board over his reinstatement, and officials say he is not under investigation."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "day": 15,
+      "status": "Nine states have now ratified the amendment, so five more are needed for the 14-state bar. West Bengal votes on 10 December and Rajasthan on 11 December, and Chhattisgarh has moved a resolution. Congress is backing youth wing protests against opposition MPs who voted for it."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "day": 4,
+      "status": "Eisenkot has signed UTJ, giving him 54 of 120 seats and a Jewish majority, and needs the Arab-led parties to abstain as promised in Thursday's confidence vote. His deals promise a 7 October inquiry and a conscription law. Netanyahu is rallying supporters."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 352.27,
+      "change": -1.78,
+      "change_pct": -0.5
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 282.54,
+      "change": -2.01,
+      "change_pct": -0.71
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 64.87,
+      "change": -0.63,
+      "change_pct": -0.96
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4909.4,
+      "change": -31.03,
+      "change_pct": -0.63
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7258.07,
+      "change": 0.99,
+      "change_pct": 0.01
+    }
+  ],
+  "stocks_note": "Wednesday 9 December closes in New York and on SGX, taken from web search because Yahoo was rate-limited again. Apple, Alphabet and DBS come from a price history table, the S&P 500 from an AP market wrap, and the STI from a report that may be a late-session reading. No holdings report this week.",
+  "applied": [],
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's latest Newsroom post, on Tuesday, announced a holiday update for the Apple Arcade game Sneaky Sasquatch arriving on 15 December. On Wednesday it also gave a first official look at its Grenoble lab, which works on iPhone camera sensors and helped build the under-display Face ID camera, and previewed Apple Kukatpally, its first Hyderabad store and seventh in India.",
+        "source": "Apple Newsroom",
+        "url": "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "A judge orders ex-Apple executive Tang Tan to account for 600 files",
+              "summary": "In Apple's trade secret case against OpenAI and io, Judge Davila ruled that Tan's answer about deleted Apple documents was incomplete. He must review 600 files Apple flagged, explain when and why he removed them, and reply by 21 December. The ruling covers files moved to external drives as well as deleted ones.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/09/judge-orders-ex-apple-executive-to-revisit-his-handling-of-600-files-in-openai-lawsuit/"
+            },
+            {
+              "headline": "Apple emails Apple Card users four steps to stop scammers",
+              "summary": "With holiday scams rising, Apple has begun emailing Apple Card holders to say scammers are getting smarter, with four account protection steps and advice for anyone already caught. It points them to an Apple Card specialist in the Wallet app and to reportphishing@apple.com for forwarding suspicious emails.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/09/apple-cautions-apple-card-users-to-take-these-four-steps-to-protect-account/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "Apple asks an EU court to throw out its US$2 billion Spotify fine",
+              "summary": "At the EU General Court, Apple challenged the 2024 fine on five grounds, arguing that the Commission added 1.8 billion euros to a roughly 41 million euro base without justification and kept incomplete records of its talks with Spotify. A ruling will come later, and either side can appeal further.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/"
+            },
+            {
+              "headline": "ChatGPT and Gemini top Apple's most downloaded iPhone apps of 2026",
+              "summary": "Apple's year-end US lists put AI chatbots first: ChatGPT led free iPhone apps, followed by Google Gemini, with TikTok and WhatsApp also high. Shadowrocket topped paid apps, Block Blast and Roblox led free games, and PowerWash Simulator was the most played Apple Arcade title.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "A man charged in the Nvidia smuggling case once ran a Singapore firm",
+          "summary": "CNA found that Shao Shuwei, indicted in the US for shipping Nvidia servers to China, was a director of Lettall Holding (Singapore) from 2020 to 2025. The firm, at Suntec Tower Three, is owned by a Chinese company with ties to a firm linked to ex-Megaspeed executive Alice Huang. Megaspeed denies Shao ever acted for it.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/china-us-nvidia-chip-export-singapore-6658901",
+          "thread": "sea-chip-curbs"
+        },
+        {
+          "headline": "Komala's central kitchen is shut over a cockroach infestation",
+          "summary": "The Singapore Food Agency suspended the Indian restaurant chain's Taman Jurong central kitchen from 8 December after finding live cockroaches, a damaged ceiling and floor. All food handlers there must retake the basic food safety course, and the suspension lasts until further notice. Komala's lists five outlets.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/komalas-foods-services-central-kitchen-food-business-ops-suspended-over-severe-pest-infestation"
+        },
+        {
+          "headline": "Small-car COEs are now just S$199 cheaper than big-car ones",
+          "summary": "Category A premiums eased to S$128,790 while Category B rose 2.7 per cent to S$128,989 in Wednesday's tender, and the open category fell 5.2 per cent. Dealers expect a year-end push before EV rebates shrink in January. A review that may merge categories A and B is due by mid-2027.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/transport/coe-premium-for-cat-a-dips-1-to-128790-cat-b-inches-up"
+        },
+        {
+          "headline": "Diners' details leak in a hack of restaurant platform Atlas Kitchen",
+          "summary": "Atlas, which runs ordering and loyalty systems for hundreds of local restaurants, says names, emails and order details were copied in late November. Card numbers and passwords were not taken, but scammers are already quoting real orders to ask for payment. The PDPC is investigating, the latest in a run of local breaches.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/diner-data-exposed-in-cyber-attack-on-restaurant-platform-atlas-kitchen"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Three more states ratify the delimitation amendment, taking the count to nine",
+          "summary": "Meghalaya, Arunachal Pradesh and Mizoram approved the 132nd Amendment on Wednesday, joining six states that already had, including Maharashtra. Five more are needed. Rajasthan takes up the bill on 11 December and Chhattisgarh has moved a resolution, while Rajasthan's opposition complained the session was called in a hurry.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/meghalaya-arunachal-pradesh-and-mizoram-ratify-delimitation-bill/article71795731.ece",
+          "thread": "india-delimitation"
+        },
+        {
+          "headline": "Telangana confirms a fifth Nipah death as cases reach six",
+          "summary": "A Karimnagar man who had travelled from Jagtial for treatment died in a Hyderabad hospital, and a private hospital nurse is among the dead. Two suspected deaths in Jagtial tested negative. The state has banned toddy sales in affected areas, and neighbouring Karnataka has stepped up surveillance in five border districts.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-reports-5th-nipah-death-as-karimnagar-man-succumbs-to-infection-another-patient-tests-positive-taking-states-confirmed-case-count-to-6/articleshow/136599710.cms"
+        },
+        {
+          "headline": "Maharashtra suspends Zepto, Instamart and BigBasket sites over hygiene",
+          "summary": "Inspections on 7 and 8 December found live cockroaches and poor cold storage at Zepto's Ghatkopar warehouse, which scored 41 per cent. The food regulator suspended 18 licences across the state, including Instamart in Thane and four sites in Thane and Navi Mumbai, and seized food worth Rs 7.11 lakh.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/mumbai/maharashtra-fda-suspends-licences-of-18-food-establishments-including-zepto-bigbasket/article71796082.ece",
+          "why": "Quick-commerce sites near your family in Navi Mumbai and Thane were among those suspended, so deliveries there may be patchy."
+        },
+        {
+          "headline": "Rubio says an India trade deal is close but not ready for the G20",
+          "summary": "The US Secretary of State said there will be no India deal announced at the G20 summit in Miami, but called the remaining obstacles surmountable with a few more weeks of work. He said Washington is closer to a deal with India than with Canada.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/international/us-state-secretary-rubio-on-trade-deal-with-india/article71797393.ece"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "The Fed raises rates again and signals more hikes in 2027",
+          "summary": "The Federal Reserve lifted its key rate a quarter point to 4 to 4.25 per cent, its second rise this year, with inflation at 3.8 per cent. Most officials expect two or three more increases next year. Chair Kevin Warsh said the vote was unanimous, and Trump accused the Fed of trying to kill the economy.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo",
+          "why": "Higher US rates tend to lift Singapore borrowing costs and bank margins, which matters for your DBS shares."
+        },
+        {
+          "headline": "Eisenkot signs the ultra-Orthodox UTJ and faces a confidence vote today",
+          "summary": "With UTJ's seven seats, Eisenkot controls 54 of 120 Knesset seats and a majority of Jewish members. He needs the two Arab-led parties to abstain, as they have promised, in Thursday's vote. The coalition deals promise an inquiry into 7 October within two weeks and a conscription law within three months.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo",
+          "thread": "israel-eisenkot"
+        },
+        {
+          "headline": "Rubio calls Zelensky ungrateful for doubting US support",
+          "summary": "After Zelensky told Politico the Trump administration does not want Ukraine to win, Rubio said he should show gratitude for US aid and warned allies not to expect a quick end to the war. The UN says more Ukrainian civilians have died in 2026 than in any year since 2022.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o"
+        },
+        {
+          "headline": "Colombia's president says a deadly drone attack was aimed at him",
+          "summary": "Abelardo de la Espriella said a drone meant for his helicopter and security team at a helipad in Pasto crashed nearby, killing a woman and critically injuring another person. He blamed narco-terrorists and promised the full weight of the law, though critics say his hardline approach has not reduced violence.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+          "confidence": "single-source"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "Why a Fed rate hike reaches Singapore without MAS touching rates",
+        "summary": "Most central banks steer their economy by setting an interest rate. MAS does not. Because Singapore trades so much, it manages the Singapore dollar's exchange rate against a basket of currencies instead, and lets interest rates follow world markets.\nThat is why Wednesday's Fed decision matters here. When US rates rise, money can earn more in US dollars, so it flows that way unless Singapore dollar rates rise too. Local benchmarks such as SORA, which sets the cost of many home loans and business loans, tend to drift up behind the Fed with a lag. Fixed deposits pay a bit more, and floating mortgages cost a bit more.\nBanks sit in the middle. Higher rates usually widen the gap between what DBS earns on loans and pays on deposits, though this week's selling of bank shares shows the worry that competition for deposits could eat that gain.\nThe takeaway: in Singapore, the Fed is effectively a second rate-setter, and the signal for 2027 is more hikes, not cuts.",
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "Claude now takes 65 per cent of tracked AI spending among Singapore startups on Aspire, up from 22 per cent a year ago, while ChatGPT fell to 29 per cent, and firms building AI products grew 168 per cent. Separately, MHA and MDDI said they will review rules on AI smart glasses amid privacy and voyeurism worries.",
+        "sources": [
+          {
+            "name": "Business Times",
+            "url": "https://www.businesstimes.com.sg/startups-tech/technology/singapore-hong-kong-startups-have-fewer-staff-faster-expand-overseas-report"
+          },
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/mha-mddi-smart-ai-glasses-misuse-regulations-privacy-voyeurism-6647326"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "Google rolls out its Gemini agent for work, and lets teams build Minis",
+              "summary": "The cloud-based Gemini agent can act across Gmail, Docs, Calendar and connected apps like Slack, and is rolling out globally in phases. Teams can also create Minis, narrower agents with their own Workspace accounts and limits. It is built for Gemini 4 Neon but also runs Claude models, with OpenAI's to follow.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+              "why": "An Alphabet product bet in agentic work tools, and a live case study in how AI product teams package agents for enterprises."
+            },
+            {
+              "headline": "Alibaba merges DingTalk and its AI work tools into one enterprise unit",
+              "summary": "Alibaba is folding DingTalk, the QwenWork agent, the Qoder coding tool and its Lingyang data arm into a single enterprise AI division under its Token Hub group, led by Chen Yusen. It comes a day after ByteDance announced its own AI reorganisation.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "UK researchers say Moonshot's open Kimi model matches top US cyber skills",
+              "summary": "British government researchers found Kimi K3.1 Pro, from Chinese start-up Moonshot AI, performs offensive cyber tasks at the level of Anthropic's Mythos, the first open-weight model to do so. Because anyone can download and modify it, usage limits are much harder to enforce than for closed models.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find",
+              "confidence": "single-source"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "Nvidia cuts Huang's salary to US$1 while its earnings stay delayed",
+              "summary": "A filing after Wednesday's close says Huang will take a US$1 base salary, no cash bonus and no new equity awards through fiscal 2028. Colette Kress gets US$250,000 and US$20 million in stock for her time as interim CEO. Investors are still waiting for the delayed quarterly report.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+              "thread": "nvidia-huang"
+            },
+            {
+              "headline": "Drug-trial paperwork startup Valkai is valued at US$1.5 billion",
+              "summary": "The two-year-old company, run by 29-year-old Vignesh Rajendran, raised a Series B led by Index with Sequoia and a16z, taking its total above US$250 million. Its AI pulls data from scattered internal systems to help drug makers design trials and prepare regulatory filings, with AbbVie among its customers.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+            },
+            {
+              "headline": "Samsung moves to buy data centre cooling maker Modexus",
+              "summary": "Tech in Asia reports a US$14.5 billion deal for Modexus, the former Modine, whose data centre sales nearly doubled last quarter. Earlier reports put talks at about US$15 billion and Samsung said no decision was final. Signed, it would be the largest overseas takeover by a Korean company.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/samsung-buy-data-center-cooling-maker-modexus-145b",
+              "confidence": "unverified",
+              "counter": "Samsung had said no final decision was made, so the deal may not yet be signed."
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "Hawley becomes the first Republican senator to seek a data centre pause",
+              "summary": "His bill would halt new AI data centres and upgrades for a year unless operators cover all their utility costs, disclose subsidies, allow community input, drop NDAs and pay 150 per cent of market value for land taken. Polls show local data centres are deeply unpopular with voters of both parties.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+            },
+            {
+              "headline": "The US defence bill would close remaining chip export loopholes",
+              "summary": "The 2027 NDAA, which the House could vote on this week, folds in the AI Overwatch, Match and Chip Security Acts to keep top Nvidia chips out of China and press allies to stop servicing Chinese foundries' tools. Beijing says it firmly opposes the provisions.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+              "thread": "sea-chip-curbs"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h"
+  ]
+}
