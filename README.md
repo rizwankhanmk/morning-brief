@@ -62,7 +62,15 @@ Then check your inbox, and look for the `briefs` branch on GitHub.
 
 ## Prices
 
-`fetch.py` asks Yahoo first. Cloud addresses are often rate-limited there, so it falls back to Twelve Data, which needs a free API key: sign up at twelvedata.com, then on the task's page open its cloud environment settings and add an environment variable named `TWELVEDATA_API_KEY` with the key as its value. Without a key the run reads the Yahoo page through its WebFetch tool, and failing that uses web search, which works but costs a few turns and gives a less precise STI figure.
+`fetch.py` asks Yahoo first. Cloud addresses are rate-limited there, so it falls back to a keyed provider. Any one of these free keys works; set it as an environment variable on the task's cloud environment (open the task, click the environment name, add the variable):
+
+| Provider | Variable | Where to get the key | Covers |
+| --- | --- | --- | --- |
+| Alpha Vantage | `ALPHAVANTAGE_API_KEY` | alphavantage.co/support/#api-key, one form, key shown instantly, 25 calls a day | AAPL, GOOGL, probably DBS; not the indices |
+| EODHD | `EODHD_API_KEY` | eodhd.com, sign up, 20 calls a day | all five, symbols to confirm on the first run |
+| Twelve Data | `TWELVEDATA_API_KEY` | twelvedata.com, sign up, 800 calls a day | all five, symbols to confirm on the first run |
+
+Quotes a provider cannot serve show under FAILURES in the run's transcript and fall back to the run's WebFetch tool on the Yahoo page, then web search, which works but costs a few turns and gives a less precise STI figure.
 
 ## Weather
 

@@ -50,16 +50,18 @@ WINDOWS = {
 # HTTP
 # ---------------------------------------------------------------------------
 
-def get(url: str, ua: str = UA, timeout: int = TIMEOUT) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "*/*"})
+def get(url: str, ua: str = UA, timeout: int = TIMEOUT, headers: dict | None = None) -> bytes:
+    h = {"User-Agent": ua, "Accept": "*/*"}
+    h.update(headers or {})
+    req = urllib.request.Request(url, headers=h)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
 
-def try_get(url: str, **kw):
+def try_get(url: str, headers: dict | None = None, **kw):
     """Return (bytes, None) or (None, 'reason')."""
     try:
-        return get(url, **kw), None
+        return get(url, headers=headers, **kw), None
     except urllib.error.HTTPError as e:
         return None, f"HTTP {e.code}"
     except Exception as e:  # URLError, timeout, TLS
@@ -232,8 +234,57 @@ def quote_twelvedata(t: dict):
         return None, f"{type(e).__name__}: {str(e)[:60]}"
 
 
+ALPHA = "https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol={sym}&outputsize=compact&apikey={key}"
+EODHD = "https://eodhd.com/api/eod/{sym}?period=d&order=d&fmt=json&api_token={key}"
+
+
+def _two_closes(pairs):
+    """pairs: [(date 'YYYY-MM-DD', close float)] newest first."""
+    if len(pairs) < 2:
+        raise ValueError("fewer than two closes")
+    (d1, last), (d0, prev) = pairs[0], pairs[1]
+    return {"price": round(last, 2), "prev": round(prev, 2), "change": round(last - prev, 2),
+            "change_pct": round((last - prev) / prev * 100, 2),
+            "close_date": datetime.fromisoformat(d1).strftime("%A %-d %B"),
+            "prev_date": datetime.fromisoformat(d0).strftime("%A %-d %B")}
+
+
+def parse_alphavantage(data: dict) -> dict:
+    series = data.get("Time Series (Daily)")
+    if not series:
+        raise ValueError(str(data.get("Note") or data.get("Information") or data.get("Error Message") or "no series")[:80])
+    pairs = sorted(((d, float(v["4. close"])) for d, v in series.items()), reverse=True)
+    return _two_closes(pairs)
+
+
+def parse_eodhd(data) -> dict:
+    if not isinstance(data, list):
+        raise ValueError(str(data)[:80])
+    rows = [r for r in data if r.get("close") is not None]
+    return _two_closes([(r["date"], float(r["close"])) for r in rows[:2]])
+
+
+def quote_keyed(t: dict, field: str, env: str, url_tpl: str, parser):
+    """A keyed provider: symbol from sources.json field, key from the environment."""
+    import os
+    sym = t.get(field)
+    key = os.environ.get(env, "").strip()
+    if not sym:
+        return None, f"no {field} symbol"
+    if not key:
+        return None, f"no {env}"
+    raw, err = try_get(url_tpl.format(sym=sym, key=key), headers=JSON_HEADERS if "JSON_HEADERS" in globals() else None)
+    if err:
+        return None, err
+    try:
+        return parser(json.loads(raw)), None
+    except Exception as e:
+        return None, f"{type(e).__name__}: {str(e)[:60]}"
+
+
 def quote_one(t: dict):
-    """Yahoo (two hosts, one retry on 429), then Twelve Data, then Stooq where it carries the symbol."""
+    """Yahoo (two hosts, one retry on 429), then whichever keyed provider has a key
+    (Twelve Data, Alpha Vantage, EODHD), then Stooq where it carries the symbol."""
     import time
     errs = []
     for host in ("query1", "query2"):
@@ -253,6 +304,12 @@ def quote_one(t: dict):
     if q:
         return q, None
     errs.append(f"twelvedata: {err}")
+    for name, field, env, tpl, parser in (("alphavantage", "alphavantage", "ALPHAVANTAGE_API_KEY", ALPHA, parse_alphavantage),
+                                          ("eodhd", "eodhd", "EODHD_API_KEY", EODHD, parse_eodhd)):
+        q, err = quote_keyed(t, field, env, tpl, parser)
+        if q:
+            return q, None
+        errs.append(f"{name}: {err}")
     if t.get("stooq"):
         raw, err = try_get(STOOQ.format(sym=t["stooq"]))
         if not err:
