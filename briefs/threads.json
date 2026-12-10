@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "threads": [
     {
       "id": "sea-chip-curbs",
       "title": "Chip curbs reach Southeast Asia",
       "started": "2026-11-24",
-      "last": "2026-12-10",
-      "day": 11,
-      "status": "Licence rules cover advanced chips in Singapore and its neighbours, and three men are charged over US$2.5 billion of Nvidia servers for Megaspeed. One of them once ran a Singapore firm, Megaspeed denies he acted for it, and a US defence bill would close remaining loopholes.",
+      "last": "2026-12-11",
+      "status": "New US curbs on remote chip access have stalled data centre builds in Malaysia and Thailand. Three men face charges over US$2.5 billion of servers for Singapore's Megaspeed, and Nvidia now plans to keep ownership of systems it supplies to overseas cloud providers.",
       "history": [
         {
           "date": "2026-11-24",
@@ -52,6 +51,10 @@
         {
           "date": "2026-12-10",
           "note": "CNA finds charged man Shao Shuwei once ran Lettall Holding in Singapore; NDAA would tighten chip rules."
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Data centre projects in Malaysia and Thailand pause; Huang proposes Nvidia keep ownership of overseas cloud systems."
         }
       ]
     },
@@ -59,9 +62,8 @@
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-10",
-      "day": 13,
-      "status": "Huang is back as CEO on a US$1 salary through fiscal 2028, while Nvidia's quarterly report remains delayed by the board probe. A shareholder is suing the board over his reinstatement, and officials say he is not under investigation.",
+      "last": "2026-12-11",
+      "status": "Huang remains CEO on a US$1 salary after a third Congress appearance in which he apologised for lax security and confirmed past clearances. Nvidia's delayed filing is out, listing US probes and weak internal controls, and he plans to keep ownership of servers sent to overseas clouds.",
       "history": [
         {
           "date": "2026-11-24",
@@ -114,6 +116,10 @@
         {
           "date": "2026-12-10",
           "note": "Nvidia cuts Huang's salary to US$1 and pays Kress for her interim stint."
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Huang apologises to the House Intelligence Committee and confirms he once held security clearances."
         }
       ]
     },
@@ -121,9 +127,8 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-10",
-      "day": 15,
-      "status": "Nine states have now ratified the amendment, so five more are needed for the 14-state bar. West Bengal votes on 10 December and Rajasthan on 11 December, and Chhattisgarh has moved a resolution. Congress is backing youth wing protests against opposition MPs who voted for it.",
+      "last": "2026-12-11",
+      "status": "Fourteen states have ratified the amendment, meeting the constitutional bar, while Kerala voted to reject it. Presidential assent is expected by 16 December, after which a delimitation commission is to be set up and start work around March 2027.",
       "history": [
         {
           "date": "2026-11-26",
@@ -184,6 +189,10 @@
         {
           "date": "2026-12-10",
           "note": "Meghalaya, Arunachal Pradesh and Mizoram ratify, taking the tally to nine."
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Gujarat, Odisha, Uttarakhand and West Bengal ratify, reaching the 14 states needed."
         }
       ]
     },
@@ -191,9 +200,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-10",
-      "day": 4,
-      "status": "Eisenkot has signed UTJ, giving him 54 of 120 seats and a Jewish majority, and needs the Arab-led parties to abstain as promised in Thursday's confidence vote. His deals promise a 7 October inquiry and a conscription law. Netanyahu is rallying supporters.",
+      "last": "2026-12-11",
+      "status": "Eisenkot is prime minister after a 58 to 50 confidence vote, leading a minority coalition that relies on Arab-led parties abstaining. He promises a 7 October inquiry and a conscription law, and Netanyahu, now in opposition, has vowed to bring the government down.",
       "history": [
         {
           "date": "2026-12-06",
@@ -210,6 +218,27 @@
         {
           "date": "2026-12-10",
           "note": "Eisenkot signs UTJ; confidence vote set for Thursday."
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Eisenkot wins the confidence vote 58 to 50 and is sworn in, ending Netanyahu's rule."
+        }
+      ]
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-11",
+      "status": "Changi Airport Group says passport details of about 1.7 million passengers were taken from a cloud system, a day after Atlas Kitchen confirmed 340,000 diners' records were accessed. The PDPC is investigating Changi, and regulators want the whole air hub to tighten its defences.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "note": "Atlas Kitchen hack exposes diner data; 340,000 records confirmed."
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Changi Airport Group says passport data of 1.7 million passengers was taken."
         }
       ]
     }
@@ -220,7 +249,6 @@
       "title": "US excess-capacity tariffs",
       "started": "2026-11-25",
       "last": "2026-12-04",
-      "day": 9,
       "status": "Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January.",
       "history": [
         {
@@ -267,7 +295,6 @@
       "title": "Breaches at Singapore investment firms",
       "started": "2026-12-04",
       "last": "2026-12-05",
-      "day": 2,
       "status": "Hackers took personal data on about 172,000 customers of Azalea and UOB Kay Hian. MAS has put the whole financial sector on heightened alert and is pressing both firms on root causes. No passwords or unauthorised trades have been found so far.",
       "history": [
         {

@@ -1,0 +1,35 @@
+Good morning. This is your brief for Friday, 11 December 2026.
+
+Weather: Singapore 33 and 24 degrees with rain; Navi Mumbai 33 and 22 degrees with sun.
+
+Gadi Eisenkot is Israel's new prime minister, Wall Street had one of its worst days in six months, and hackers took passport details of 1.7 million Changi passengers.
+
+Today, Watch whether US stocks steady after Thursday's 2.9 per cent S&P 500 drop, and Modi's next stops on a tour ending with the India-EU trade deal signing on 16 December.
+
+On Chip curbs reach Southeast Asia: New US curbs on remote chip access have stalled data centre builds in Malaysia and Thailand. Three men face charges over US$2.5 billion of servers for Singapore's Megaspeed, and Nvidia now plans to keep ownership of systems it supplies to overseas cloud providers.
+
+On Nvidia after Huang's return: Huang remains CEO on a US$1 salary after a third Congress appearance in which he apologised for lax security and confirmed past clearances. Nvidia's delayed filing is out, listing US probes and weak internal controls, and he plans to keep ownership of servers sent to overseas clouds.
+
+On India's delimitation bill: Fourteen states have ratified the amendment, meeting the constitutional bar, while Kerala voted to reject it. Presidential assent is expected by 16 December, after which a delimitation commission is to be set up and start work around March 2027.
+
+Apple closed at 341.43, down 3.1 percent.
+
+Alphabet closed at 271.98, down 3.7 percent.
+
+DBS Group closed at 64.84, down 0.1 percent.
+
+In The week in five: Israel has a new prime minister after Netanyahu's long run. Huang apologises to Congress as Nvidia's troubles pile up. Chip curbs stall data centre building in Southeast Asia.
+
+In Apple: Meta's Muse tops the free App Store chart in every EU country. A Korean report says Apple will sell four iPhone Pro models in 2027. Lenders will be able to lock iPhone apps if financing payments lapse.
+
+In Singapore: Passport details of 1.7 million Changi passengers stolen in a cyberattack. A record 7,400 two-room flexi flats among 20,000 BTO units in 2027. NEA investigates Bumitama Agri under the tougher haze law.
+
+In India: Modi starts a four-nation tour that ends with the EU trade deal. Gukesh loses the world chess title to Uzbekistan's Sindarov. West Bengal's assembly votes to rename the state Paschimbanga.
+
+In World: Putin sets spring as the target for taking all of Donetsk. Navi Pillay accepts the Nobel Peace Prize and defends her Gaza report. Canada creates its first foreign spy agency.
+
+Today's explainer, Why Nvidia wants to keep owning the servers it ships. Until now Nvidia mostly sold its chips and servers outright. Once a cloud provider paid, the hardware was its property: it could rent it out, move it or quietly resell it. That is how, US prosecutors allege, Nvidia servers bought through Singapore's Megaspeed ended up in China. In testimony to the House Intelligence Committee on Thursday, Jensen Huang proposed a different model for cloud providers outside the US. Nvidia would deliver complete systems, keep legal ownership of them for their whole working life, require providers to name every end user, check that export licences are in place, and inspect the machines in person. Its newest Vera Rubin chips would go only to providers who accept this. In Huang's words, a cloud provider cannot resell systems it does not own. This turns a sale into something closer to a monitored lease. It gives Nvidia, and through it Washington, a view of who is using the hardware, but it also puts more cost and liability on Nvidia and gives it more power over its customers. For operators in Singapore and Johor it means more paperwork and less control. What to take from it: in AI governance, whoever owns the hardware is whoever can be held responsible for where it ends up.
+
+In AI worldwide: MiniMax says its new flagship model runs on Chinese chips alone. Google adds two transcription models to the Gemini app. Dubai's Careem tests an agent that books rides and food from a message.
+
+That's the brief. Links are in the email.

@@ -102,11 +102,12 @@ PARA_WORDS = (45, 65)
 EXPLAINER_WORDS = {"weekday": (150, 250), "saturday": (250, 350)}
 TODAY_WORDS = (8, 45)
 WHY_WORDS = (8, 30)
-MAX_WHY = 3
+MAX_WHY = 2
 CONFIDENCE = {"single-source": "Single source", "unverified": "Unverified", "contested": "Contested"}
 
 FOOTER = ("Built by your morning-brief agent at {time} Singapore time. "
-          "Prices from Yahoo Finance; summaries written from the linked sources.")
+          "Prices from Yahoo Finance; summaries written from the linked sources. "
+          "Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.")
 
 
 def shape_for(d: date) -> dict:
@@ -154,6 +155,31 @@ def thread_titles(data) -> dict:
     return {t["id"]: t["title"] for t in data.get("threads", []) if t.get("id")}
 
 
+THREAD_RECENT_DAYS = 2   # a thread shows in the strip only if it had news this recently
+THREAD_STRIP_MAX = 3
+
+
+def live_threads(data) -> list:
+    """Threads for the 'Still developing' strip: news within THREAD_RECENT_DAYS, newest
+    first, at most THREAD_STRIP_MAX. The day count is computed from 'started', never
+    taken from the JSON."""
+    issue = date.fromisoformat(data["date"])
+    out = []
+    for t in data.get("threads", []):
+        if not t.get("status"):
+            continue
+        try:
+            started = date.fromisoformat(t["started"])
+            last = date.fromisoformat(t.get("last") or t["started"])
+        except (KeyError, ValueError):
+            continue
+        if (issue - last).days > THREAD_RECENT_DAYS:
+            continue
+        out.append(dict(t, day=(issue - started).days + 1, _last=last))
+    out.sort(key=lambda t: t["_last"], reverse=True)
+    return out[:THREAD_STRIP_MAX]
+
+
 # ---------------------------------------------------------------------------
 # HTML
 # ---------------------------------------------------------------------------
@@ -186,8 +212,7 @@ def render_today(today: str) -> str:
             f"""<span style="font-weight:600;">Today</span>&nbsp; {esc(today)}</p>""")
 
 
-def render_threads(threads) -> str:
-    live = [t for t in threads if t.get("status")]
+def render_threads(live) -> str:
     if not live:
         return ""
     rows = []
@@ -340,7 +365,7 @@ def render_text(data, footer) -> str:
     lines += ["", data.get("lede", "")]
     if data.get("today"):
         lines.append("Today: " + data["today"])
-    live = [t for t in data.get("threads", []) if t.get("status")]
+    live = live_threads(data)
     if live:
         lines += ["", "STILL DEVELOPING"]
         for t in live:
@@ -406,8 +431,8 @@ def render_spoken(data) -> str:
     out.append(data.get("lede", ""))
     if data.get("today"):
         out.append("Today, " + data["today"])
-    live = [t for t in data.get("threads", []) if t.get("status")]
-    for t in live[:3]:
+    live = live_threads(data)
+    for t in live:
         out.append(f"On {t['title']}: {t['status']}")
     for s in data["stocks"]:
         direction = "up" if float(s["change_pct"]) >= 0 else "down"
@@ -494,6 +519,12 @@ def check_writing(data):
         n = len(t.get("status", "").split())
         if t.get("status") and not 15 <= n <= 60:
             warn(f"thread '{t.get('title','?')}' status is {n} words, want 15 to 60")
+        for k in ("id", "title", "started", "last"):
+            if not t.get(k):
+                warn(f"thread '{t.get('title') or t.get('id') or '?'}' is missing '{k}' (the strip needs id, title, started, last, status)")
+    shown = live_threads(data)
+    if data.get("threads") and not shown:
+        warn("no thread has news in the last 2 days, so the 'Still developing' strip will be empty; that is fine if true")
     whys = 0
     for section in data["sections"]:
         title = section["title"]
@@ -596,7 +627,7 @@ def main(path: str, previous):
         .replace("{{DATE_LINE}}", esc(nice_date(data["date"])))
         .replace("{{WEATHER}}", render_weather(data.get("weather", [])))
         .replace("{{LEDE}}", esc(data.get("lede", "")) + "</p>" + render_today(data.get("today", "")).lstrip("\n")
-                 + render_threads(data.get("threads", [])).lstrip("\n") + "<p style=\"display:none;\">")
+                 + render_threads(live_threads(data)).lstrip("\n") + "<p style=\"display:none;\">")
         .replace("{{STOCKS}}", render_stocks(data["stocks"], data.get("stocks_note", ""), data.get("indices", [])))
         .replace("{{SECTIONS}}", "".join(render_section(s, threads) for s in data["sections"]))
         .replace("{{FOOTER}}", esc(footer))

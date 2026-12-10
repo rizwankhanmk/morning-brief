@@ -16,7 +16,7 @@ A daily email brief for Rizwan, built from a fixed template and sent by a schedu
 
 ## Shape of an issue
 
-Top: weather, `lede` (one sentence), `today` (one sentence, 8 to 45 words), `threads` (the "Still developing" strip: id, title, day, status), `stocks` (AAPL, GOOGL, DBS), `indices` (STI, S&P 500), `stocks_note`, `applied` (phrases from replies, shown in the footer), `failures` (the fetch FAILURES lines, for the next day's comparison; not rendered).
+Top: weather, `lede` (one sentence), `today` (one sentence, 8 to 45 words), `threads` (every active thread: id, title, started, last, status; the builder shows up to three with news in the last two days and computes the day count), `stocks` (AAPL, GOOGL, DBS), `indices` (STI, S&P 500), `stocks_note`, `applied` (phrases from replies, shown in the footer), `failures` (the fetch FAILURES lines, for the next day's comparison; not rendered).
 
 | Section | Mon to Fri | Sat and Sun |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ Top: weather, `lede` (one sentence), `today` (one sentence, 8 to 45 words), `thr
 | AI startups in Singapore and Southeast Asia (Mondays only): Funding / Hiring / What they're building | 3 to 5 | |
 | AI worldwide: Models and products / Money / Policy and chips; at least 2 Chinese, 1 from outside the US and China | 8 | 5 |
 
-Item fields: `headline`, `summary` (35 to 60 words), `source`, `url`, and optionally `thread` (id from `threads`), `why` ("For you" line, 8 to 30 words, at most 3 per issue), `confidence` (`single-source`, `unverified`, `contested`), `counter` (one sentence). The builder checks all of it; fix the JSON, never the template.
+Item fields: `headline`, `summary` (35 to 60 words), `source`, `url`, and optionally `thread` (id from `threads`), `why` ("For you" line, 8 to 30 words, at most 2 per issue, zero is normal), `confidence` (`single-source`, `unverified`, `contested`), `counter` (one sentence). The builder checks all of it; fix the JSON, never the template.
 
 ## Writing rules
 

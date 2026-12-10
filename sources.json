@@ -61,20 +61,30 @@
         "yahoo": "AAPL",
         "name": "Apple",
         "currency": "US$",
-        "stooq": "aapl.us"
+        "stooq": "aapl.us",
+        "twelvedata": "AAPL",
+        "alphavantage": "AAPL",
+        "eodhd": "AAPL.US"
       },
       {
         "display": "GOOGL",
         "yahoo": "GOOGL",
         "name": "Alphabet",
         "currency": "US$",
-        "stooq": "googl.us"
+        "stooq": "googl.us",
+        "twelvedata": "GOOGL",
+        "alphavantage": "GOOGL",
+        "eodhd": "GOOGL.US"
       },
       {
         "display": "DBS",
         "yahoo": "D05.SI",
         "name": "DBS Group",
-        "currency": "S$"
+        "currency": "S$",
+        "twelvedata": "D05",
+        "exchange": "SGX",
+        "alphavantage": "D05.SI",
+        "eodhd": "D05.SG"
       }
     ],
     "yahoo_chart": "https://query1.finance.yahoo.com/v8/finance/chart/{yahoo}?range=5d&interval=1d",
@@ -84,17 +94,22 @@
         "display": "STI",
         "yahoo": "^STI",
         "name": "Straits Times Index",
-        "currency": ""
+        "currency": "",
+        "twelvedata": "STI",
+        "exchange": "SGX",
+        "eodhd": "STI.INDX"
       },
       {
         "display": "S&P 500",
         "yahoo": "^GSPC",
         "name": "S&P 500",
         "currency": "",
-        "stooq": "^spx"
+        "stooq": "^spx",
+        "twelvedata": "SPX",
+        "eodhd": "GSPC.INDX"
       }
     ],
-    "_fallbacks": "fetch.py tries Yahoo query1, then query2 (one retry after a 429), then Stooq daily CSV where a 'stooq' symbol is given. DBS and the STI have no Stooq symbol, so they fall back to web search."
+    "_fallbacks": "fetch.py tries Yahoo query1, then query2 (one retry after a 429), then whichever keyed provider has a key in the task's environment: Twelve Data (TWELVEDATA_API_KEY), Alpha Vantage (ALPHAVANTAGE_API_KEY; US stocks sure, D05.SI unverified, no indices), EODHD (EODHD_API_KEY; all five, symbols unverified, 20 calls a day on the free plan), then Stooq. From cloud addresses Yahoo answers 429 and Stooq resets the connection, so without a key the quotes fall back to WebFetch and web search in the prompt. Any symbol a provider cannot serve is listed under FAILURES and falls back the same way."
   },
   "apple_official": [
     "https://www.apple.com/newsroom/rss-feed.rss"
