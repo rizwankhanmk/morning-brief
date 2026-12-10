@@ -88,7 +88,6 @@ Source: Straits Times — https://www.straitstimes.com/singapore/environment/why
 
 MOH releases its N95 mask stockpile to help retailers meet haze demand
 The Ministry of Health has opened up its stock of N95 or equivalent masks so retailers can keep up with public demand during the haze. Pet owners are also seeing effects, with some vets reporting up to 15 per cent more eye and breathing cases.
-For you: Worth a box of N95s at home before the shelves clear again.
 Source: Mothership — https://mothership.sg/2026/10/moh-releases-n95-masks-stockpile-haze/  [Part of: The haze]
 
 COE premiums climb again in first tender after the system review was announced
@@ -204,4 +203,4 @@ Alibaba says chips using its RISC-V design have shipped more than 6 billion unit
 Damo Academy's chief scientist told the RISC-V Summit in Shenzhen that chips built on its XuanTie designs have passed six billion cumulative units, a company-reported figure. It also unveiled the E908A automotive core with ASIL-D safety support and promised a C950A chip for autonomous driving by the end of 2027.
 Source: South China Morning Post — https://www.scmp.com/tech/big-tech/article/3371402/alibabas-risc-v-ip-powers-over-6-billion-shipped-chips-tech-giant-targets-ai-autos  [Single source]
 
-Built by your morning-brief agent at 7:43am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. From your replies: more Singapore business, as you asked on Monday.
+Built by your morning-brief agent at 1:08pm Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.

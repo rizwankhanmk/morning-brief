@@ -21,14 +21,14 @@
       "id": "haze-2026",
       "title": "The haze",
       "started": "2026-10-14",
-      "day": 8,
+      "last": "2026-10-21",
       "status": "Smoke from Sumatra fires has kept the PSI in the unhealthy range on and off for a week. The health ministry has released its N95 stockpile to retailers, and the government is pressing Indonesia over which companies' land is burning."
     },
     {
       "id": "anthropic-ipo",
       "title": "Anthropic's listing",
       "started": "2026-10-16",
-      "day": 6,
+      "last": "2026-10-20",
       "status": "Anthropic is expected to list in November. This week brought its draft safety bill, reports of strained cloud partnerships, and a new Singapore office with nine local roles."
     }
   ],
@@ -202,8 +202,7 @@
           "summary": "The Ministry of Health has opened up its stock of N95 or equivalent masks so retailers can keep up with public demand during the haze. Pet owners are also seeing effects, with some vets reporting up to 15 per cent more eye and breathing cases.",
           "source": "Mothership",
           "url": "https://mothership.sg/2026/10/moh-releases-n95-masks-stockpile-haze/",
-          "thread": "haze-2026",
-          "why": "Worth a box of N95s at home before the shelves clear again."
+          "thread": "haze-2026"
         },
         {
           "headline": "COE premiums climb again in first tender after the system review was announced",

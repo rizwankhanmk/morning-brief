@@ -110,6 +110,10 @@ details summary{{cursor:pointer;font-weight:600}} .hit{{border-top:1px solid var
     if live:
         parts.append("<h2>Running threads</h2>")
         for t in live:
+            try:
+                t["day"] = (date.today() - date.fromisoformat(t["started"])).days + 1
+            except (KeyError, ValueError):
+                t["day"] = t.get("day", "")
             hist = "".join(f'<div class="hit soft"><b>{esc(h.get("date",""))}</b> {esc(h.get("note",""))}</div>' for h in t.get("history", [])[-10:])
             parts.append(f'<div class="card"><h3>{esc(t["title"])} <span class="soft">since {esc(t.get("started",""))}, day {esc(t.get("day",""))}</span></h3><p>{esc(t["status"])}</p><details><summary class="soft">History</summary>{hist}</details></div>')
     # prices
