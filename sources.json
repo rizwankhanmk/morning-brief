@@ -61,20 +61,24 @@
         "yahoo": "AAPL",
         "name": "Apple",
         "currency": "US$",
-        "stooq": "aapl.us"
+        "stooq": "aapl.us",
+        "twelvedata": "AAPL"
       },
       {
         "display": "GOOGL",
         "yahoo": "GOOGL",
         "name": "Alphabet",
         "currency": "US$",
-        "stooq": "googl.us"
+        "stooq": "googl.us",
+        "twelvedata": "GOOGL"
       },
       {
         "display": "DBS",
         "yahoo": "D05.SI",
         "name": "DBS Group",
-        "currency": "S$"
+        "currency": "S$",
+        "twelvedata": "D05",
+        "exchange": "SGX"
       }
     ],
     "yahoo_chart": "https://query1.finance.yahoo.com/v8/finance/chart/{yahoo}?range=5d&interval=1d",
@@ -84,17 +88,20 @@
         "display": "STI",
         "yahoo": "^STI",
         "name": "Straits Times Index",
-        "currency": ""
+        "currency": "",
+        "twelvedata": "STI",
+        "exchange": "SGX"
       },
       {
         "display": "S&P 500",
         "yahoo": "^GSPC",
         "name": "S&P 500",
         "currency": "",
-        "stooq": "^spx"
+        "stooq": "^spx",
+        "twelvedata": "SPX"
       }
     ],
-    "_fallbacks": "fetch.py tries Yahoo query1, then query2 (one retry after a 429), then Stooq daily CSV where a 'stooq' symbol is given. DBS and the STI have no Stooq symbol, so they fall back to web search."
+    "_fallbacks": "fetch.py tries Yahoo query1, then query2 (one retry after a 429), then Twelve Data (free key in the TWELVEDATA_API_KEY environment variable on the task's cloud environment; symbols in 'twelvedata' with optional 'exchange'), then Stooq where a 'stooq' symbol is given. From cloud addresses Yahoo answers 429 and Stooq resets the connection, so without a Twelve Data key the quotes fall back to WebFetch and web search in the prompt. The D05 and STI symbols on Twelve Data are unverified; if they fail, check the symbol search on twelvedata.com."
   },
   "apple_official": [
     "https://www.apple.com/newsroom/rss-feed.rss"

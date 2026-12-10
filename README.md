@@ -60,6 +60,10 @@ Then check your inbox, and look for the `briefs` branch on GitHub.
 - It pushes the archive before it sends the email, so a missing Gmail connector costs you the email but never the issue.
 - The builder prints warnings for wrong counts, short or long summaries, homepage links, misspelled outlet names and stories repeated from the previous day, and the prompt tells the run to fix them before sending.
 
+## Prices
+
+`fetch.py` asks Yahoo first. Cloud addresses are often rate-limited there, so it falls back to Twelve Data, which needs a free API key: sign up at twelvedata.com, then on the task's page open its cloud environment settings and add an environment variable named `TWELVEDATA_API_KEY` with the key as its value. Without a key the run reads the Yahoo page through its WebFetch tool, and failing that uses web search, which works but costs a few turns and gives a less precise STI figure.
+
 ## Weather
 
 The top line shows today's high and low for Singapore and Navi Mumbai with a weather emoji, fetched from Open-Meteo (free, no key). met.no is the primary source and Open-Meteo the fallback, because Open-Meteo rate-limits the shared cloud address most mornings; both are in `sources.json`.

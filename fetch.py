@@ -188,8 +188,52 @@ def parse_stooq(raw: bytes) -> dict:
             "prev_date": datetime.fromisoformat(d0).strftime("%A %-d %B")}
 
 
+TWELVE = "https://api.twelvedata.com/time_series?symbol={sym}&interval=1day&outputsize=3{exchange}"
+
+
+def parse_twelvedata(data: dict) -> dict:
+    if data.get("status") == "error" or "values" not in data:
+        raise ValueError(str(data.get("message", "no values"))[:80])
+    rows = [v for v in data["values"] if v.get("close")]  # newest first
+    if len(rows) < 2:
+        raise ValueError("fewer than two closes")
+    last, prev = float(rows[0]["close"]), float(rows[1]["close"])
+    d1, d0 = rows[0]["datetime"][:10], rows[1]["datetime"][:10]
+    return {"price": round(last, 2), "prev": round(prev, 2), "change": round(last - prev, 2),
+            "change_pct": round((last - prev) / prev * 100, 2),
+            "close_date": datetime.fromisoformat(d1).strftime("%A %-d %B"),
+            "prev_date": datetime.fromisoformat(d0).strftime("%A %-d %B")}
+
+
+def quote_twelvedata(t: dict):
+    """Twelve Data: key from TWELVEDATA_API_KEY (set it on the task's cloud environment),
+    or injected by the network proxy if a secret is saved for api.twelvedata.com."""
+    import os
+    sym = t.get("twelvedata")
+    if not sym:
+        return None, "no twelvedata symbol in sources.json"
+    exchange = f"&exchange={t['exchange']}" if t.get("exchange") else ""
+    url = TWELVE.format(sym=sym, exchange=exchange)
+    key = os.environ.get("TWELVEDATA_API_KEY", "").strip()
+    headers = {"User-Agent": "morning-brief/1.0", "Accept": "application/json"}
+    if key:
+        headers["Authorization"] = f"apikey {key}"
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            raw = r.read()
+    except urllib.error.HTTPError as e:
+        return None, f"HTTP {e.code}" + (" (set TWELVEDATA_API_KEY)" if e.code == 401 else "")
+    except Exception as e:
+        return None, type(e).__name__
+    try:
+        return parse_twelvedata(json.loads(raw)), None
+    except Exception as e:
+        return None, f"{type(e).__name__}: {str(e)[:60]}"
+
+
 def quote_one(t: dict):
-    """Yahoo (two hosts, one retry on 429), then Stooq where it carries the symbol."""
+    """Yahoo (two hosts, one retry on 429), then Twelve Data, then Stooq where it carries the symbol."""
     import time
     errs = []
     for host in ("query1", "query2"):
@@ -205,6 +249,10 @@ def quote_one(t: dict):
             return parse_yahoo(json.loads(raw)), None
         except Exception as e:
             errs.append(f"yahoo {host}: {type(e).__name__}: {str(e)[:60]}")
+    q, err = quote_twelvedata(t)
+    if q:
+        return q, None
+    errs.append(f"twelvedata: {err}")
     if t.get("stooq"):
         raw, err = try_get(STOOQ.format(sym=t["stooq"]))
         if not err:
