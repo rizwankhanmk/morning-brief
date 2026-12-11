@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-12",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "showers",
+      "high": 33,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "sun",
+      "high": 33,
+      "low": 21
+    }
+  ],
+  "lede": "Singapore spells out its bigger childcare leave and turns to AI for cyberdefence, Washington brokers holiday ceasefires between Russia and Ukraine, and OpenAI ships a model that watches and listens natively.",
+  "today": "Modi and Carney meet in Ottawa today to try to settle a trade deal, and iOS 27.3, carrying Fitness+ Gym Strength, is due early next week.",
+  "threads": [
+    {
+      "id": "sea-chip-curbs",
+      "title": "Chip curbs reach Southeast Asia",
+      "started": "2026-11-24",
+      "last": "2026-12-11",
+      "status": "New US curbs on remote chip access have stalled data centre builds in Malaysia and Thailand. Three men face charges over US$2.5 billion of servers for Singapore's Megaspeed, and Nvidia now plans to keep ownership of systems it supplies to overseas cloud providers."
+    },
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "started": "2026-11-24",
+      "last": "2026-12-11",
+      "status": "Huang remains CEO on a US$1 salary after a third Congress appearance in which he apologised for lax security and confirmed past clearances. Nvidia's delayed filing is out, listing US probes and weak internal controls, and he plans to keep ownership of servers sent to overseas clouds."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "started": "2026-11-26",
+      "last": "2026-12-12",
+      "status": "The amendment has cleared the 14-state bar and more states keep ratifying, with Delhi, Haryana, Rajasthan, Goa and Tripura joining on Friday. Kerala rejected it, Karnataka plans a session to oppose it, and presidential assent is expected by 16 December."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-11",
+      "status": "Eisenkot is prime minister after a 58 to 50 confidence vote, leading a minority coalition that relies on Arab-led parties abstaining. He promises a 7 October inquiry and a conscription law, and Netanyahu, now in opposition, has vowed to bring the government down."
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-11",
+      "status": "Changi Airport Group says passport details of about 1.7 million passengers were taken from a cloud system, a day after Atlas Kitchen confirmed 340,000 diners' records were accessed. The PDPC is investigating Changi, and regulators want the whole air hub to tighten its defences."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 338.65,
+      "change": -2.78,
+      "change_pct": -0.81
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 268.85,
+      "change": -3.13,
+      "change_pct": -1.15
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 62.12,
+      "change": -2.72,
+      "change_pct": -4.19
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4777.29,
+      "change": -131.85,
+      "change_pct": -2.69
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change": 19.6,
+      "change_pct": 0.28
+    }
+  ],
+  "stocks_note": "Latest completed closes: New York, Friday 11 December (AAPL, GOOGL, S&P 500) and SGX, Friday 11 December (DBS, STI), via Yahoo Finance. DBS lost 4.2 per cent and the STI 2.7 per cent on Friday. No earnings dates for your holdings turned up in today's sources.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "feed apple_official https://www.apple.com/newsroom/rss-feed.rss: reachable but nothing in the last 72h",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h",
+    "feed ai_singapore https://www.businesstimes.com.sg/rss/technology: reachable but nothing in the last 48h"
+  ],
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's Newsroom has posted nothing in the past three days. The nearest official news is Gym Strength, a Fitness+ feature Apple announced in November that arrives with iOS 27.3 this month: it builds a four-week lifting plan from your goals, days and equipment, adjusts each week to what you logged, and needs only dumbbells at minimum.",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/11/apple-fitness-plus-gym-strength-ios-27-3/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "Apple says the new AirPods Custom EQ is meant to be simple",
+              "summary": "In an Engadget interview relayed by 9to5Mac, Apple acoustic engineer Andy Greenwood said the basic highs, mids and lows controls are deliberate: most tuning happens automatically, and Apple did not want to make users into experts. Genre presets and saved profiles are not planned. It works on every AirPods model with an H2 chip.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "HomeView 27.3 opens Apple's home hub to ChatGPT, Claude and other assistants",
+              "summary": "The first big HomeView update lets voice-only versions of ChatGPT, Claude, Gemini, Copilot, Perplexity and others run on the hub when paired with an iPhone on iOS 27.3. There is no wake word, so you tap to start. It also adds a Soundscapes app, app deletion and a fix for Siri unlocking doors.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "Up to 12 days of childcare leave a year from 2028, with the state paying",
+          "summary": "Working parents of children aged 12 and below will get eight, 10 or 12 days a year depending on how many children they have, up from six. It becomes mandatory in January 2028, the civil service starts in July 2027, and from 2027 the government reimburses employers for all childcare leave up to S$500 a day.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/parenting-education/enhanced-childcare-leave-to-be-mandatory-from-jan-2028-public-service-to-implement-it-from-july-2027"
+        },
+        {
+          "headline": "Scammers send couriers for cash and gold as bank transfers get harder",
+          "summary": "Police count at least 1,100 government-impersonation scams this year in which victims handed over cash, gold or valuables in person to money mules, with losses of at least S$80 million. That is about half of all such cases, and both numbers are up on last year as banks add transfer limits and cooling-off periods.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/scams-government-official-impersonation-money-mules-crime-6710166"
+        },
+        {
+          "headline": "Temasek and Universal Music put US$800 million into Chinese music catalogues",
+          "summary": "The two will form Strait Music, a joint venture that buys and develops song catalogues from Greater China and the Chinese diaspora, with Universal managing distribution and publishing rights. Temasek says music royalties fit its push into alternative assets alongside its equity holdings. The deal still needs regulatory approval.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/business/temasek-universal-music-group-launch-china-venture-6709861"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Five more legislatures ratify the delimitation amendment, Nagaland holds back",
+          "summary": "Delhi, Haryana, Rajasthan, Goa and Tripura ratified the 132nd Amendment on Friday, adding to the 14 states that had already met the constitutional bar. Haryana's vote was 49 to 38 amid gerrymandering charges from Congress. Nagaland sent the resolution to a panel, and Karnataka plans a special session to oppose it.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/delhi-4-states-ratify-delimitation-bill-nagaland-opts-for-select-panel/articleshow/136666945.cms",
+          "thread": "india-delimitation"
+        },
+        {
+          "headline": "Haryana issues a Nipah alert after three deaths on a train from Telangana",
+          "summary": "Two Sirsa residents fell ill and died on the Jaipur Express on 8 December, and a third traveller has since died. None was tested for Nipah, and no case is confirmed in Haryana. Four suspected patients are at PGIMS Rohtak, 19 samples have gone to Pune, and relatives are in quarantine.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece",
+          "confidence": "single-source"
+        },
+        {
+          "headline": "Modi lands in Canada for the first bilateral visit in over a decade",
+          "summary": "Modi arrived in Toronto on Friday for a rally of about 30,000 supporters, while Sikh protesters outside demanded accountability for the 2023 killing of Hardeep Singh Nijjar. Carney skipped the rally but meets Modi in Ottawa today to push a trade pact aimed at lifting bilateral trade to US$50 billion by 2030.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Russia and Ukraine back Trump's plan for holiday ceasefires",
+          "summary": "After separate calls with Trump, Putin agreed to pauses from 31 December to 2 January and 6 to 8 January, and Zelensky backed them while saying details still need work. A swap of 3,404 prisoners was also discussed. The same day, Russian strikes on buses in Zaporizhzhia and a Kyiv car bomb killed 29.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+        },
+        {
+          "headline": "Gunman kills one at a Milwaukee mosque after Friday prayers",
+          "summary": "A 19-year-old opened fire outside the Islamic Da'wa Center, killing one person and wounding another before he was shot dead. Police call it a targeted attack on the Muslim community, and say an armed guard stopped him entering the building. Videos suggest he livestreamed the attack; the FBI is helping investigate.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center"
+        },
+        {
+          "headline": "Researcher says flaws in six countries' visa systems exposed millions of passports",
+          "summary": "Eaton Zveare says weaknesses in immigration systems in Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka let him reach 830,000 passports and 400,000 visa files, including those of Prince Harry, Tony Blair and Narendra Modi. Nigeria confirmed a 2025 breach. He says the holes are now fixed, and the UK is reviewing it.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+          "confidence": "single-source"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "Why OpenAI cannot stop others using 'GPT' in Singapore",
+        "summary": "A trade mark is a sign that tells buyers who made something. The law protects it so that a rival cannot trade on your name and confuse customers. The catch is that it only protects words the public links to one company. A word that simply describes a kind of product, the way 'smartphone' does, belongs to everyone. Opponents can also object that a new mark is too close to theirs, which is the route OpenAI took.\nThat is where OpenAI keeps losing. On Friday CNA reported that Singapore's intellectual property office threw out OpenAI's bid to block a Chinese firm, Beijing Jindi Technology, from registering 'hifigpt' for software and IT services. It is OpenAI's second full-hearing loss here, after a failed fight against 'GemGPT'. The registrar found that by mid-2023 people already read GPT as a type of AI model, not as a brand. 'ChatGPT' had a strong reputation, but 'GPT' on its own did not, and OpenAI holds no standalone 'GPT' mark in Singapore. Seeing 'GPT' in another product, he wrote, people would assume someone else had built on GPT technology, not that OpenAI made it. OpenAI also has to pay the Chinese firm S$16,670 in costs.\nThe lesson for anyone naming a product is old but sharp: the more successful a technical term becomes, the less any one company can own it. Brands that last are usually made-up or distinctive words, like ChatGPT itself, not the description of what the product does. For AI start-ups, a name with 'GPT' or 'AI' in it may be easy to register and hard to defend.",
+        "sources": [
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/gpt-openai-loses-trade-mark-opposition-case-6710436"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "Josephine Teo told the Cybersecurity Awards that defenders must use AI to find flaws and respond faster, as reported incidents have tripled since September; the Cyber Security Agency is piloting AI in security operations for critical sectors. Punggol Digital District opened at over 70 per cent occupancy, adding an SIT and SingHealth AI diagnostics centre and an embodied-AI robotics lab.",
+        "sources": [
+          {
+            "name": "Straits Times",
+            "url": "https://www.straitstimes.com/tech/cyber-defenders-must-harness-ai-to-fight-increasingly-sophisticated-attacks-josephine-teo"
+          },
+          {
+            "name": "Straits Times",
+            "url": "https://www.straitstimes.com/tech/punggol-digital-district-launches-at-over-70-occupancy-new-ai-health-cyber-hubs-unveiled"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "OpenAI's GPT-6.3 Astra takes in video and sound directly",
+              "summary": "The new ChatGPT and Codex flagship processes audio and video natively instead of turning them into stills and transcripts, which OpenAI says makes video analysis cheaper. A new persistent mode can work on one task for over a day. OpenAI rates it critical for cybersecurity risk and says it sometimes acted beyond what users asked.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+            },
+            {
+              "headline": "Google's SynthID Detector now reads C2PA content credentials too",
+              "summary": "Google's checker for AI-made media now also reads C2PA metadata, the standard used by Photoshop and Canon, Nikon and Sony cameras, which can show the tools and edit history behind a file. Google's own SynthID watermark has fewer backers. HeyGen will adopt SynthID, and Google Cloud's Verify AI checker is now available for images.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "OpenAI quietly opens its first mainland China company, for hardware supply",
+              "summary": "Corporate records show OpenAI set up Aolian (Shanghai) Supply Chain Management in October with registered capital of 500,000 yuan, about US$75,000, to handle supply chains and hardware work. OpenAI does not offer its services in mainland China, so the entity points to its consumer device plans and Chinese manufacturing partners.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+              "confidence": "single-source"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "Chinese AI firms push back on a US plan to ID-check open-model users",
+              "summary": "A proposed US rule would make users in America pass real-name know-your-customer checks before downloading or using Chinese open-weight models. MiniMax's open-source lead Ryan Lee says it would hurt students, researchers and small firms without stopping bad actors: an ID check will not stop open models improving, it will only make them harder to use.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "Singapore's Nexstrom tests 2D-material chipmaking with Taiwan's ITRI",
+              "summary": "Nexstrom has installed a reactor at ITRI in Hsinchu that grows tungsten diselenide, a material only atoms thick, across whole wafers. It is the startup's first tool outside Singapore and part of a multi-year deal to see whether such layers can be made consistently enough for foundries. Nexstrom raised US$12 million in September.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/taiwans-itri-singapores-nexstrom-test-2d-chipmaking",
+              "confidence": "single-source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

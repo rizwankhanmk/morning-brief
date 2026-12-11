@@ -1,0 +1,33 @@
+Good morning. This is your brief for Saturday, 12 December 2026.
+
+Weather: Singapore 33 and 24 degrees with showers; Navi Mumbai 33 and 21 degrees with sun.
+
+Singapore spells out its bigger childcare leave and turns to AI for cyberdefence, Washington brokers holiday ceasefires between Russia and Ukraine, and OpenAI ships a model that watches and listens natively.
+
+Today, Modi and Carney meet in Ottawa today to try to settle a trade deal, and iOS 27.3, carrying Fitness+ Gym Strength, is due early next week.
+
+On India's delimitation bill: The amendment has cleared the 14-state bar and more states keep ratifying, with Delhi, Haryana, Rajasthan, Goa and Tripura joining on Friday. Kerala rejected it, Karnataka plans a session to oppose it, and presidential assent is expected by 16 December.
+
+On Chip curbs reach Southeast Asia: New US curbs on remote chip access have stalled data centre builds in Malaysia and Thailand. Three men face charges over US$2.5 billion of servers for Singapore's Megaspeed, and Nvidia now plans to keep ownership of systems it supplies to overseas cloud providers.
+
+On Nvidia after Huang's return: Huang remains CEO on a US$1 salary after a third Congress appearance in which he apologised for lax security and confirmed past clearances. Nvidia's delayed filing is out, listing US probes and weak internal controls, and he plans to keep ownership of servers sent to overseas clouds.
+
+Apple closed at 338.65, down 0.8 percent.
+
+Alphabet closed at 268.85, down 1.1 percent.
+
+DBS Group closed at 62.12, down 4.2 percent.
+
+In Apple: Apple says the new AirPods Custom EQ is meant to be simple. HomeView 27.3 opens Apple's home hub to ChatGPT, Claude and other assistants.
+
+In Singapore: Up to 12 days of childcare leave a year from 2028, with the state paying. Scammers send couriers for cash and gold as bank transfers get harder. Temasek and Universal Music put US$800 million into Chinese music catalogues.
+
+In India: Five more legislatures ratify the delimitation amendment, Nagaland holds back. Haryana issues a Nipah alert after three deaths on a train from Telangana. Modi lands in Canada for the first bilateral visit in over a decade.
+
+In World: Russia and Ukraine back Trump's plan for holiday ceasefires. Gunman kills one at a Milwaukee mosque after Friday prayers. Researcher says flaws in six countries' visa systems exposed millions of passports.
+
+Today's explainer, Why OpenAI cannot stop others using 'GPT' in Singapore. A trade mark is a sign that tells buyers who made something. The law protects it so that a rival cannot trade on your name and confuse customers. The catch is that it only protects words the public links to one company. A word that simply describes a kind of product, the way 'smartphone' does, belongs to everyone. Opponents can also object that a new mark is too close to theirs, which is the route OpenAI took. That is where OpenAI keeps losing. On Friday CNA reported that Singapore's intellectual property office threw out OpenAI's bid to block a Chinese firm, Beijing Jindi Technology, from registering 'hifigpt' for software and IT services. It is OpenAI's second full-hearing loss here, after a failed fight against 'GemGPT'. The registrar found that by mid-2023 people already read GPT as a type of AI model, not as a brand. 'ChatGPT' had a strong reputation, but 'GPT' on its own did not, and OpenAI holds no standalone 'GPT' mark in Singapore. Seeing 'GPT' in another product, he wrote, people would assume someone else had built on GPT technology, not that OpenAI made it. OpenAI also has to pay the Chinese firm S$16,670 in costs. The lesson for anyone naming a product is old but sharp: the more successful a technical term becomes, the less any one company can own it. Brands that last are usually made-up or distinctive words, like ChatGPT itself, not the description of what the product does. For AI start-ups, a name with 'GPT' or 'AI' in it may be easy to register and hard to defend.
+
+In AI worldwide: OpenAI's GPT-6.3 Astra takes in video and sound directly. Google's SynthID Detector now reads C2PA content credentials too. OpenAI quietly opens its first mainland China company, for hardware supply.
+
+That's the brief. Links are in the email.

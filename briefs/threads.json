@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "threads": [
     {
       "id": "sea-chip-curbs",
@@ -127,8 +127,8 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-11",
-      "status": "Fourteen states have ratified the amendment, meeting the constitutional bar, while Kerala voted to reject it. Presidential assent is expected by 16 December, after which a delimitation commission is to be set up and start work around March 2027.",
+      "last": "2026-12-12",
+      "status": "The amendment has cleared the 14-state bar and more states keep ratifying, with Delhi, Haryana, Rajasthan, Goa and Tripura joining on Friday. Kerala rejected it, Karnataka plans a session to oppose it, and presidential assent is expected by 16 December.",
       "history": [
         {
           "date": "2026-11-26",
@@ -193,6 +193,10 @@
         {
           "date": "2026-12-11",
           "note": "Gujarat, Odisha, Uttarakhand and West Bengal ratify, reaching the 14 states needed."
+        },
+        {
+          "date": "2026-12-12",
+          "note": "Delhi, Haryana, Rajasthan, Goa and Tripura ratify; Nagaland sends it to a panel."
         }
       ]
     },
