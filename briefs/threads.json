@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "threads": [
     {
       "id": "sea-chip-curbs",
@@ -127,8 +127,8 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-12",
-      "status": "The amendment has cleared the 14-state bar and more states keep ratifying, with Delhi, Haryana, Rajasthan, Goa and Tripura joining on Friday. Kerala rejected it, Karnataka plans a session to oppose it, and presidential assent is expected by 16 December.",
+      "last": "2026-12-13",
+      "status": "President Murmu has signed the amendment and two companion laws, and the government notified them on Saturday. Seats for the Lok Sabha and assemblies will be redrawn with a one-third quota for women from 2029. Next comes a delimitation commission, led by a Supreme Court judge, likely set up this month.",
       "history": [
         {
           "date": "2026-11-26",
@@ -197,6 +197,10 @@
         {
           "date": "2026-12-12",
           "note": "Delhi, Haryana, Rajasthan, Goa and Tripura ratify; Nagaland sends it to a panel."
+        },
+        {
+          "date": "2026-12-13",
+          "note": "President gives assent and the government notifies the three delimitation laws."
         }
       ]
     },
@@ -233,8 +237,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-11",
-      "status": "Changi Airport Group says passport details of about 1.7 million passengers were taken from a cloud system, a day after Atlas Kitchen confirmed 340,000 diners' records were accessed. The PDPC is investigating Changi, and regulators want the whole air hub to tighten its defences.",
+      "last": "2026-12-13",
+      "status": "At least 21 cyber incidents hit Singapore organisations between 24 October and 10 December, including Changi's 1.7 million passport records and Atlas Kitchen's diners. Incident response firms are working 14-hour days, turning clients away and doubling teams, and the PDPC is investigating Changi.",
       "history": [
         {
           "date": "2026-12-10",
@@ -243,6 +247,10 @@
         {
           "date": "2026-12-11",
           "note": "Changi Airport Group says passport data of 1.7 million passengers was taken."
+        },
+        {
+          "date": "2026-12-13",
+          "note": "Cyber responders report turning clients away as at least 21 incidents are tallied since late October."
         }
       ]
     }

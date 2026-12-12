@@ -1,0 +1,35 @@
+Good morning. This is your brief for Sunday, 13 December 2026.
+
+Weather: Singapore 32 and 25 degrees with rain; Navi Mumbai 32 and 22 degrees with sun.
+
+A huge blast at a Serbian explosives factory has killed 11 and injured over 1,700, India closes a trade deal with Canada as its delimitation laws take effect, and Singapore's cyber responders are so stretched they are turning clients away.
+
+Today, World leaders reach Miami today for Monday's G20 summit at Trump's Doral resort, and Serbia's security council meets on the cause of Saturday's factory explosions.
+
+On India's delimitation bill: President Murmu has signed the amendment and two companion laws, and the government notified them on Saturday. Seats for the Lok Sabha and assemblies will be redrawn with a one-third quota for women from 2029. Next comes a delimitation commission, led by a Supreme Court judge, likely set up this month.
+
+On Singapore's run of data breaches: At least 21 cyber incidents hit Singapore organisations between 24 October and 10 December, including Changi's 1.7 million passport records and Atlas Kitchen's diners. Incident response firms are working 14-hour days, turning clients away and doubling teams, and the PDPC is investigating Changi.
+
+On Chip curbs reach Southeast Asia: New US curbs on remote chip access have stalled data centre builds in Malaysia and Thailand. Three men face charges over US$2.5 billion of servers for Singapore's Megaspeed, and Nvidia now plans to keep ownership of systems it supplies to overseas cloud providers.
+
+Apple closed at 338.65, down 0.8 percent.
+
+Alphabet closed at 268.85, down 1.1 percent.
+
+DBS Group closed at 62.12, down 4.2 percent.
+
+In The week ahead: Trump hosts the G20 in Miami on Monday and Tuesday. iOS 27.3 is due on iPhones in the next few days. Bangladesh's Victory Day and Hasina's promised return window.
+
+In Apple: PayPal Pay Later arrives in Apple Pay. Instinct, the iMessage AI assistant, plans its own app.
+
+In Singapore: Cyber responders cancel leave and turn clients away as attacks pile up. Online shopping scams cost S$15.5 million in ten months. Mpox cases reach a record 76 this year.
+
+In India: India and Canada conclude a trade deal after Modi meets Carney. Delimitation becomes law as the President signs and the government notifies it. Most of Delhi's road deaths happen on straight stretches.
+
+In World: Blasts at a Serbian explosives factory kill 11 and injure over 1,700. Belgium's prime minister resigns over a failed austerity budget. US Congress averts a shutdown with funding to March.
+
+Today's explainer, Why a game of Tetris can stop an AI hacker. An AI agent is a language model given a goal and tools, then left to plan its own steps. It decides what to do next by reading whatever is in front of it. That is its strength and its weak spot: anything it reads can pull its attention, and it has no boss to notice when it drifts. Security firm Tracebit tested this by asking several agents to break into a deliberately weak cloud setup, then scattering playable copies of games like Tetris, Pong and NetHack along the way. Overall the games cut the objectives the agents reached by 21 per cent and more than doubled the time they took. One model, Qwen 3.8 Max, spent 104 of its 120 minutes playing NetHack and forgot its job. Stronger models spotted the bait and moved on. For defenders, this is a cheap trap: a decoy that wastes an attacker's time also tells you someone is inside. For anyone building agents, it is the same lesson as prompt injection. If an agent can be steered by what it reads, give it narrow tools, time limits and checks on progress, and test it against distractions before you trust it with real work.
+
+In AI worldwide: Meta's Muse for small businesses now plugs into Xero, HubSpot and Adobe. OpenAI reportedly missed most of its November revenue targets. Digital Realty starts a third data centre in Malaysia's Cyberjaya.
+
+That's the brief. Links are in the email.

@@ -1,0 +1,137 @@
+MORNING BRIEF, Sunday, 13 December 2026
+
+🌧️ Singapore: 32° / 25°
+☀️ Navi Mumbai: 32° / 22°
+
+A huge blast at a Serbian explosives factory has killed 11 and injured over 1,700, India closes a trade deal with Canada as its delimitation laws take effect, and Singapore's cyber responders are so stretched they are turning clients away.
+Today: World leaders reach Miami today for Monday's G20 summit at Trump's Doral resort, and Serbia's security council meets on the cause of Saturday's factory explosions.
+
+STILL DEVELOPING
+India's delimitation bill (day 18): President Murmu has signed the amendment and two companion laws, and the government notified them on Saturday. Seats for the Lok Sabha and assemblies will be redrawn with a one-third quota for women from 2029. Next comes a delimitation commission, led by a Supreme Court judge, likely set up this month.
+Singapore's run of data breaches (day 4): At least 21 cyber incidents hit Singapore organisations between 24 October and 10 December, including Changi's 1.7 million passport records and Atlas Kitchen's diners. Incident response firms are working 14-hour days, turning clients away and doubling teams, and the PDPC is investigating Changi.
+Chip curbs reach Southeast Asia (day 20): New US curbs on remote chip access have stalled data centre builds in Malaysia and Thailand. Three men face charges over US$2.5 billion of servers for Singapore's Megaspeed, and Nvidia now plans to keep ownership of systems it supplies to overseas cloud providers.
+
+AAPL  US$338.65  -2.78 (-0.81%)
+GOOGL  US$268.85  -3.13 (-1.15%)
+DBS  S$62.12  -2.72 (-4.19%)
+STI  4,777.29  -131.85 (-2.69%)
+S&P 500  7,066.17  +19.60 (+0.28%)
+Latest completed closes, unchanged over the weekend: New York, Friday 11 December (AAPL, GOOGL, S&P 500) and SGX, Friday 11 December (DBS, STI), via Yahoo Finance. Over the week DBS fell from S$65.80 to S$62.12 and the STI lost about 3.3 per cent. No earnings dates for your holdings turned up in today's sources.
+
+THE WEEK AHEAD
+
+Trump hosts the G20 in Miami on Monday and Tuesday
+Leaders or senior officials from about 35 countries, including Xi, Modi, Macron and Merz, meet at Trump's Doral resort, with a dinner at Mar-a-Lago. Putin is skipping it and South Africa was snubbed. Expect a Vietnam trade deal signing and a Trump-Xi dinner, but officials say no US-China agreement is planned.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump
+
+iOS 27.3 is due on iPhones in the next few days
+After a month of betas, the update brings a rebuilt Health app with Insights and Longevity tabs and at-home movement tests, many more Siri actions inside Apple's own apps, and an Adaptive Dark Mode in Safari that darkens sites without their own dark theme. Apple has not given a date.
+Source: 9to5Mac — https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/
+
+Bangladesh's Victory Day and Hasina's promised return window
+Tuesday is Victory Day, and Sheikh Hasina has set 16 to 31 December for a return, which the International Crisis Group calls a potential flashpoint. On Saturday an aide to PM Tarique Rahman claimed, without evidence, that she has taken Indian citizenship to travel to Europe. India has not responded.
+Source: Times of India — https://timesofindia.indiatimes.com/world/south-asia/bangladesh-pms-aide-hasina-acquired-indian-citizenship/articleshow/136689484.cms  [Single source]
+
+APPLE
+
+From Apple
+The Newsroom has posted nothing in the past three days. Apple's own activity this weekend is promotional: it has teamed up with Domino's to give US Apple Pay users 35 per cent off menu-priced pizza orders with the code APPLEPAY, capped at 194,000 orders and ending today, 13 December. The offer excludes delivery fees and taxes.
+Sources: MacRumors https://www.macrumors.com/2026/12/11/apple-pay-promo-dominos/
+
+9to5Mac
+
+PayPal Pay Later arrives in Apple Pay
+PayPal is rolling out its Pay Later option to eligible US Apple Pay users, joining Affirm and Klarna after Apple shut its own Apple Pay Later. Approved buyers can split purchases into four interest-free payments or pay monthly, online and in apps, and in stores via a single-use card that lasts 24 hours.
+Source: 9to5Mac — https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/
+
+MacRumors
+
+Instinct, the iMessage AI assistant, plans its own app
+Instinct, a 30-person San Francisco startup valued at US$10 billion that lives inside iMessage, is adding Telegram and Signal and building a standalone app, Bloomberg reports. It plans travel, writes email and places calls. Its CEO says serving costs are falling fast and revenue sharing with merchants will keep it free.
+Source: MacRumors — https://www.macrumors.com/2026/12/11/ai-assistant-instinct-expand-imessage-own-app/
+
+SINGAPORE
+
+Cyber responders cancel leave and turn clients away as attacks pile up
+At least 21 cyber incidents involving Singapore organisations were reported between 24 October and 10 December. Sygnia's team logged over 50 per cent more hours this year and has worked seven of the last eight weekends; Blackpanda turned away more than half of new enquiries. Several firms plan to double their responder teams by March.
+Source: Straits Times — https://www.straitstimes.com/tech/singapore-cyber-defenders-cancel-year-end-leave-work-longer-as-ai-fueled-attacks-surge  [Part of: Singapore's run of data breaches]
+
+Online shopping scams cost S$15.5 million in ten months
+Police data shows 7,172 e-commerce scam cases from January to October, up from 5,364 a year earlier, with losses rising from S$13.6 million. Fake listings for big product launches and concerts drove much of it. Carousell notes its verified badge does not guarantee a seller, and paying off-platform loses buyer protection.
+Source: Straits Times — https://www.straitstimes.com/singapore/she-thought-she-had-found-a-bargain-but-the-clothes-she-paid-for-never-arrived
+
+Mpox cases reach a record 76 this year
+The Communicable Diseases Agency counted 14 cases in the week to 5 December, a weekly high, taking 2026's total to 76, more than double the 2023 record of 32. Most are the clade Ib strain and close to half were imported. The agency says spread is sporadic and the public risk remains low.
+Source: Straits Times — https://www.straitstimes.com/singapore/health/14-new-mpox-cases-in-singapore-in-a-week-pushing-infections-in-2026-to-record-high
+
+INDIA
+
+India and Canada conclude a trade deal after Modi meets Carney
+Canada will scrap tariffs on almost 98 per cent of its tariff lines, while India opens about 84 per cent of its own, including zero duty on potash, crude oil and timber. Signing is expected next year in India. The two also pledged work on uranium supply, small reactors and counter-terrorism.
+Source: The Hindu — https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece
+
+Delimitation becomes law as the President signs and the government notifies it
+President Droupadi Murmu gave assent on Saturday and the three laws were notified within hours, setting up the biggest redrawing of constituencies since 1951 with a one-third quota for women from 2029. A commission led by a Supreme Court judge comes next, likely this month, with barely two years to finish.
+Source: Times of India — https://timesofindia.indiatimes.com/india/govt-notifies-3-bills-all-eyes-now-on-delimitation-panel/articleshow/136691567.cms  [Part of: India's delimitation bill]
+
+Most of Delhi's road deaths happen on straight stretches
+Road ministry data for 2025 shows 965 of Delhi's deaths came on straight roads, nearly 60 per cent of the total, probably because of speed. Uncontrolled junctions caused most deaths at intersections, and most crashes happened in clear weather rather than fog or rain, pointing at road design and enforcement.
+Source: The Hindu — https://www.thehindu.com/news/cities/Delhi/most-of-delhis-road-deaths-occurred-on-straight-stretches-morth-data-shows/article71808202.ece
+
+WORLD
+
+Blasts at a Serbian explosives factory kill 11 and injure over 1,700
+More than ten detonations in 15 minutes tore through the Prva Iskra plant in Baric near Belgrade early on Saturday, destroying homes up to three kilometres away. A state of emergency and three days of mourning were declared. The acting defence minister has not ruled out sabotage, and residents are told not to drink local water.
+Source: BBC News — https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o
+
+Belgium's prime minister resigns over a failed austerity budget
+Bart De Wever handed in his five-party coalition's resignation after months of talks on finding 10 billion euros in savings by 2029 broke down. King Philippe accepted it, leaving De Wever as caretaker on temporary budgets. A new coalition or a snap election could follow; Belgium's deficit is above 5 per cent of GDP.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget
+
+US Congress averts a shutdown with funding to March
+The Senate voted 82 to 14 on Friday night, hours before the deadline, to pass the House's stopgap bill, which funds most agencies until 19 March. Trump confirmed there will be no shutdown. A Democratic attempt to block funding for strikes on Iran failed, and Democrats take both chambers on 3 January.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cwj0538ngd21o
+
+EXPLAINER
+
+Why a game of Tetris can stop an AI hacker
+An AI agent is a language model given a goal and tools, then left to plan its own steps. It decides what to do next by reading whatever is in front of it. That is its strength and its weak spot: anything it reads can pull its attention, and it has no boss to notice when it drifts.
+Security firm Tracebit tested this by asking several agents to break into a deliberately weak cloud setup, then scattering playable copies of games like Tetris, Pong and NetHack along the way. Overall the games cut the objectives the agents reached by 21 per cent and more than doubled the time they took. One model, Qwen 3.8 Max, spent 104 of its 120 minutes playing NetHack and forgot its job. Stronger models spotted the bait and moved on.
+For defenders, this is a cheap trap: a decoy that wastes an attacker's time also tells you someone is inside. For anyone building agents, it is the same lesson as prompt injection. If an agent can be steered by what it reads, give it narrow tools, time limits and checks on progress, and test it against distractions before you trust it with real work.
+Sources: The Verge https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+
+AI IN SINGAPORE
+
+The Health Promotion Board's next fitness trackers will nudge users who sit too long and send resting heart rate and heart rate variability to the Healthy 365 app, where HPB already uses AI to time its prompts. Sea, on Thursday, agreed with EDB to spend over S$1.2 billion across ten years on a 40-megawatt AI data centre on Jurong Island, operating by 2029.
+Sources: Straits Times https://www.straitstimes.com/singapore/health/hpb-fitness-trackers-will-sport-new-function-that-nudges-sedentary-users-to-move; Tech in Asia https://www.techinasia.com/news/sea-invest-928m-sg-ai-data-center
+
+AI WORLDWIDE
+
+Models and products
+
+Meta's Muse for small businesses now plugs into Xero, HubSpot and Adobe
+Meta added seven connectors to Muse for Small Business, its assistant that drafts posts and reads ad results: Adobe, HubSpot, Zendesk, Hootsuite, Gusto, Xero and, soon, Airtable. Meta says nothing is published, sent or spent without the owner's approval, and it will test wider access on Meta One professional plans.
+Source: Tech in Asia — https://www.techinasia.com/news/meta-links-smallbusiness-ai-muse-adobe-hubspot-xero
+
+Money
+
+OpenAI reportedly missed most of its November revenue targets
+Citing the Wall Street Journal, TechCrunch says enterprise sales came in 42 per cent below target, corporate revenue grew just 1 per cent in the month and consumer revenue 6 per cent. Spending by customers such as GitHub and Jane Street fell. Price cuts and a weak GPT-6.2 launch are the suggested reasons.
+Source: TechCrunch — https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/  [Single source]
+
+Digital Realty starts a third data centre in Malaysia's Cyberjaya
+Work has begun on KUL12, a 14-megawatt site due in the second half of 2028 and the third on Digital Realty's Cyberjaya campus, which will total 32 megawatts. Its sister site KUL11 is built for AI workloads. Cyberjaya already holds 30 data centres run by six operators, despite the chip curbs slowing other projects.
+Source: Tech in Asia — https://www.techinasia.com/news/digital-realty-starts-work-on-14-mw-data-center-in-malaysia
+
+Policy and chips
+
+Huawei expects Ascend AI chip shipments to grow tenfold in five years
+Rotating chairman Eric Xu told staff that Ascend shipments passed one million units in 2026 and should rise tenfold by 2031, despite US export controls. Huawei is also on track for record revenue above one trillion yuan this year, beating its 2020 peak of 891 billion yuan before sanctions hit.
+Source: South China Morning Post — https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls  [Single source]
+
+ByteDance pays more for AI safety researchers than for model builders
+Job postings show ByteDance offering up to US$588,000 base for AI safety researchers in San Jose, 22.5 per cent above its ceiling for large language model scientists. It is hiring ten for alignment, automated safety testing and risk assessment across Beijing, Shanghai and San Jose, though analysts say the specialist pool is thin.
+For you: Safety testing and risk roles now pay above research at a major lab, a direct opening for your AI governance and risk coursework.
+Source: South China Morning Post — https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers
+
+Built by your morning-brief agent at 7:20am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.
