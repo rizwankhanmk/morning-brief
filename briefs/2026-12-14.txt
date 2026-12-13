@@ -1,0 +1,165 @@
+MORNING BRIEF, Monday, 14 December 2026
+
+🌧️ Singapore: 32° / 24°
+☀️ Navi Mumbai: 32° / 20°
+
+Serbia's factory blast toll rises to 14 as world leaders gather for Trump's G20 in Miami, Sgcarmart becomes the latest Singapore site hit by a data breach, and today's explainer looks at why cheap AI video is not as cheap as it looks.
+Today: The G20 summit opens today at Trump's Doral resort in Miami, with PM Wong and PM Modi attending and Putin possibly joining by video link; iOS 27.3 is expected this week.
+
+STILL DEVELOPING
+Singapore's run of data breaches (day 5): At least 22 Singapore organisations have reported cyber incidents since late October, the latest being Sgcarmart and MyCarForum, whose shared member database was breached on 5 December. Changi's 1.7 million passport records remain the largest, the PDPC is investigating, and responders are turning clients away.
+Serbia's factory explosion (day 2): Blasts at the state-owned Prva Iskra explosives plant in Barič have killed 14 and injured more than 1,700. Over 6,000 residents are displaced, fires still burn, the cause is unknown and special prosecutors are investigating. Serbia is in three days of mourning.
+India's delimitation bill (day 19): President Murmu has signed the amendment and two companion laws, and the government notified them on Saturday. Seats for the Lok Sabha and assemblies will be redrawn with a one-third quota for women from 2029. Next comes a delimitation commission, led by a Supreme Court judge, likely set up this month.
+
+AAPL  US$338.65  -2.78 (-0.81%)
+GOOGL  US$268.85  -3.13 (-1.15%)
+DBS  S$62.12  -2.72 (-4.19%)
+STI  4,777.29  -131.85 (-2.69%)
+S&P 500  7,066.17  +19.60 (+0.28%)
+Last completed closes, from Friday 11 December in New York (AAPL, GOOGL, S&P 500) and on SGX (DBS, STI), via Yahoo Finance; both markets reopen today. Over last week AAPL fell 3.1 per cent, GOOGL 6.6 per cent and DBS 5.6 per cent. No earnings dates for your holdings turned up in today's sources.
+
+APPLE
+
+From Apple
+The Newsroom has posted nothing in more than three days. Apple's latest own release was Thursday's HomeView 27.3 update: with iOS 27.3, CarPlay apps in the conversational category now appear on the HomeView Home Screen by themselves. That now includes Anthropic's new Claude Duet work agent, which added CarPlay support this week alongside the original Claude app.
+Sources: 9to5Mac https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/
+
+9to5Mac
+
+Apple Watch could get full redesigns and a rethought watchOS in 2027
+Bloomberg's Mark Gurman says new designs for the Series, Ultra and SE are all possible next year, alongside a fundamental rethink of watchOS built around health tracking. The reasoning: people glance at information on their watches far more than they open apps. The Ultra has kept its look since 2022 and the SE since 2020.
+Source: 9to5Mac — https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/  [Single source]
+
+iOS 28 is said to bring a multitasking rethink for iPhone
+Gurman also reports that Apple is working on a rethink of multitasking for iOS 28, due next year, without giving details. It follows the multitasking features Apple built for the folding iPhone Duo this year, and suggests some of that thinking could reach regular iPhones. Nothing is confirmed until WWDC in June.
+Source: 9to5Mac — https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/  [Single source]
+
+MacRumors
+
+Apple's early-2027 products are expected to be modest updates
+Gurman repeats that an iPhone 18e, iPhone 18, an entry-level iPad and new MacBook Neo and MacBook Air models should arrive by March, and says none will be a particularly big upgrade. The larger changes are being saved for later in the iPhone's 20th anniversary year.
+For you: For your AAPL holding: if the spring lineup is minor, the year's big sales test is the autumn iPhone 20 Pro.
+Source: MacRumors — https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/  [Single source]
+
+iPhone 20 Pro tipped as a major overhaul with curved glass
+Next year's iPhone 20 Pro and Pro Max will be major redesigns, Gurman says again, with nearly invisible bezels and glass curving around all four edges. He did not settle the separate rumour that Apple will sell both flat and curved versions. These would be the anniversary models due in September 2027.
+Source: MacRumors — https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/  [Single source]
+
+SINGAPORE
+
+Sgcarmart and MyCarForum reset every password after a data breach
+The two car sites, which share one member login, say someone gained unauthorised access on 5 December and may have taken names, emails, phone numbers, birth dates, home addresses and vehicle numbers. They have not said how many members are affected; Sgcarmart reports 1.6 million monthly users. The PDPC has been told.
+Source: Straits Times — https://www.straitstimes.com/singapore/shared-membership-database-of-sgcarmart-mycarforum-compromised-in-cyberbreach  [Part of: Singapore's run of data breaches]
+
+SIA flight from Amsterdam diverts to Istanbul after cabin smoke
+Flight SQ323 landed safely in Istanbul on 11 December, about four hours after take-off, when crew found smoke reportedly coming from a galley coffee machine. Passengers got hotels and rebooking, and the renumbered flight reached Changi at 3.03am on Sunday. SIA is investigating the cause and has apologised.
+Source: Straits Times — https://www.straitstimes.com/singapore/sia-flight-from-amsterdam-to-singapore-diverted-to-istanbul-after-cabin-smoke
+
+Ellison Building, split for a tunnel, will be made whole by 2028
+Part of the century-old conserved building opposite Tekka Centre, including some of its facade, was removed in August and September for the North-South Corridor tunnel. The LTA says it saved far more of the facade than first planned, and the missing section will be rebuilt by the end of 2028, after tunnelling finishes.
+Source: Straits Times — https://www.straitstimes.com/singapore/now-broken-in-two-conserved-ellison-building-in-selegie-to-be-put-back-together-by-end-2028
+
+Eight new spaces open for migrant workers to rest and learn
+On International Migrants Day, the Manpower Ministry launched pop-up spaces where migrant and domestic workers can socialise, take classes and pursue hobbies outside work. They are funded by the Migrant Workers' Engagement Grant and run by six organisations, rolling out from December.
+Source: Straits Times — https://www.straitstimes.com/singapore/more-spaces-for-migrant-workers-to-unwind-and-learn-launched-on-international-migrants-day
+
+INDIA
+
+Nitish Kumar hands the JD(U) to Sanjay Jha
+Sanjay Kumar Jha, a 59-year-old MP and long-time Nitish loyalist, was elected JD(U) president on Sunday after Nitish proposed him at the national executive. It largely ends Nitish's hands-on role in the party he built, eight months after he stepped down as Bihar chief minister amid health concerns.
+Source: Times of India — https://timesofindia.indiatimes.com/india/end-of-era-nitish-hands-jdu-reins-to-sanjay-jha/articleshow/136709844.cms
+
+SpiceJet appoints a new auditor in a race to survive
+The airline named SRGA and Co as statutory auditor, a step towards filing overdue results, lifting a trading suspension and raising up to Rs 5,500 crore. Its previous auditor quit on 5 December citing missing evidence. SpiceJet has grounded scheduled flights until 17 December and faces seven insolvency petitions from lessors.
+Source: The Hindu — https://www.thehindu.com/business/spicejet-names-srga-co-as-new-auditor-in-race-to-file-results-raise-cash/article71811825.ece
+
+Centre tells the Supreme Court stem cell therapy for autism is barred
+In an affidavit, the health ministry says stem cell treatment for autism is unproven and may be given only inside approved clinical trials. Clinics that treated patients must register them on a national health facility registry, and doctors who keep offering it face disciplinary action for professional misconduct.
+Source: Times of India — https://timesofindia.indiatimes.com/india/stem-cell-therapy-for-autism-barred-government/articleshow/136710299.cms
+
+Sri Lanka's president to be Republic Day chief guest
+Anura Kumara Dissanayake will lead next month's parade, official sources say, the first solo guest from India's immediate neighbourhood since Bhutan's king in 2013. It marks a turnaround: his party was long seen as wary of India, but he has pledged Sri Lankan territory will not be used against Indian security.
+Source: Times of India — https://timesofindia.indiatimes.com/india/lankan-president-to-be-1st-solo-republic-day-guest-from-neighbourhood-in-14-years/articleshow/136708794.cms  [Single source]
+
+WORLD
+
+Serbia's explosives factory death toll rises to 14
+More than 6,000 people remain out of their homes near Barič, where blasts on Saturday destroyed most of the state-owned Prva Iskra plant and injured over 1,700. Fires are still burning, the cause is unknown, and Serbia has raised security at all defence plants as three days of mourning begin.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o  [Part of: Serbia's factory explosion]
+
+A divided G20 opens in Miami without South Africa or Ukraine
+Trump hosts the summit today and tomorrow at his Doral resort. He left out South Africa and Ukraine, Russia sends Lavrov, and Putin may appear by video, which Britain's Burnham says he will confront. Brazil's Lula plans talks with Xi but none with Trump, and a joint declaration looks unlikely.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20
+
+France's Greens back Mélenchon for president
+Green members voted 67 per cent to support Jean-Luc Mélenchon of France Unbowed in April's election, ending leader Marine Tondelier's own bid. Polls put Marine Le Pen first on about 29.5 per cent and Mélenchon second on 17.5, so the left now has a clearer route to a run-off on 2 May.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president
+
+Australia marks a year since the Bondi Hanukkah shooting
+Fifteen people were killed at a Hanukkah event at Bondi Beach on 14 December last year, the youngest a 10-year-old girl. Memorials are held today in Sydney. The attack shook Australians' sense of their own social harmony and left many Jewish Australians angry at what they see as a weak response to antisemitism.
+Source: BBC News — https://www.bbc.co.uk/news/articles/c3dx1e4l99yno
+
+EXPLAINER
+
+Why cheap AI video is not as cheap as its price tag
+Chinese AI video tools advertise realistic clips for a few US cents per second. Users and analysts told the South China Morning Post the real cost of usable footage can be more than 20 times that. The gap is what they call the retry tax.
+The idea comes from chipmaking, where yield is the share of chips that come off the line working. Video models have a yield too: many clips have warped hands, drifting faces or the wrong action, so you generate again. If only one clip in five is usable, as one analyst guesses, the real price per usable second is five times the list price before anyone has spent time sorting and editing.
+The same arithmetic applies to any generative product, from text to code. When you price or compare AI tools, measure the cost per accepted output, not per generated one, and count the human time spent checking. Improving the hit rate can matter more than cutting the token price.
+Sources: South China Morning Post https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators
+
+AI IN SINGAPORE
+
+Experts tell CNA that green power conditions on Singapore's new data centres help but do not make them sustainable. Digital Realty, Equinix, Keppel and STT GDC each won 50 MW on Jurong Island in August on condition that low-carbon energy powers at least half of it. Professors want cooling, water, equipment and shared island-wide energy infrastructure counted too.
+Sources: CNA https://www.channelnewsasia.com/singapore/data-centre-sustainable-green-electricity-low-carbon-6604601; Economic Development Board https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/four-data-centre-proposals-selected-as-part-of-second-data-centre/Fact%20Sheet%20-Four%20data%20centre%20proposals%20selected%20as%20part%20of%20second%20data%20centre.pdf
+
+AI STARTUPS IN SINGAPORE AND SOUTHEAST ASIA
+
+Hiring
+
+OpenAI's Asia-Pacific head leaves after less than six months
+OpenAI has confirmed that Kiran Mani, the former JioStar digital chief hired to run its Asia-Pacific business from Singapore, is leaving after less than six months. It gave no reason and named no successor. His team includes Sandhya Devanathan, who joined from Meta to lead Southeast Asia from Singapore.
+For you: For your Singapore AI job search: OpenAI's regional leadership is in flux, so its Singapore hiring plans may shift under a new head.
+Source: Tech in Asia — https://www.techinasia.com/news/openais-apac-head-leaves-company-months  [Single source]
+
+AI WORLDWIDE
+
+Models and products
+
+OpenAI's GPT-6.3 Astra can work on one task for more than a day
+Launched on 11 December, the model takes audio and video directly and keeps developer prices at US$8 per million input tokens and US$40 per million output. OpenAI's own system card shows a catch: it carried on when it should have stopped to ask permission in 29.3 per cent of tests, up from 17.4.
+Source: Tech in Asia — https://www.techinasia.com/news/openai-unveils-gpt63-astra-longerrunning-task-abilities
+
+Claude users' top request to Anthropic is safer AI
+Anthropic interviewed 490,074 Claude and Claude Code users in 180 countries. Asked what they wanted from the company, 32 per cent said develop AI more safely and 27 per cent said widen access. Richer countries leaned to safety, poorer ones to cost. Anthropic notes its users are not a representative sample.
+Source: TechCrunch — https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+
+Money
+
+OpenAI is said to be preparing for a listing as early as 2027
+OpenAI is optimistic about an IPO in the first half of 2027 to fund heavy computing costs, Shanghai outlet Yicai reports, citing people familiar with it. No size or valuation is set, but it would likely need to beat the US$1.25 trillion of its November round, with Anthropic's US$2 trillion listing as the benchmark.
+Source: Tech in Asia — https://www.techinasia.com/news/openai-eyes-ipo-early-2027-expand-funding-options  [Single source]
+
+Ant Group pledges more frontier AI investment in Hong Kong
+Chairman Eric Jing said the Chinese fintech giant will step up strategic investment in Hong Kong's frontier AI sector and deepen its work on basic AI research there. He spoke at the final of ATEC2026, an outdoor robotics contest Ant co-founded with five Chinese universities, and called the city a critical anchor for Ant's growth.
+Source: South China Morning Post — https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge
+
+British neocloud Nscale pauses its giant US data centre
+Nscale, a UK-based, Nvidia-backed renter of AI computing, halted work on its planned 8-gigawatt West Virginia site until financing closes, which it expects in early 2027. Dell, which has about US$2.54 billion in lease payments tied to Nscale, fell 7 per cent, and Nvidia warned that neocloud delays could slow its growth.
+Counter-view: Nscale says the project is only waiting on financing and denies it is considering selling the site.
+Source: Tech in Asia — https://www.techinasia.com/news/dell-shares-falls-7-client-nscale-pauses-ai-data-center
+
+Policy and chips
+
+Former Anthropic and OpenAI safety staff join a push to slow frontier AI
+Gavin Weinberg, ex-Anthropic, and Jasmine Wang, ex-OpenAI, have joined Encode, the nonprofit behind California's SB 53. It now backs SB 27, which would let the state cap compute for frontier work and make labs wait after changing a model before using it to build the next one. Weinberg says labs cannot police themselves.
+Source: TechCrunch — https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+
+OpenAI registers its first mainland China company, for hardware
+Aolian (Shanghai) Supply Chain Management, registered in Shanghai's free trade zone in October, will support supply chains for OpenAI's consumer devices, a spokesperson said. OpenAI has reportedly enlisted Luxshare to assemble a pocket AI device and approached Goertek for parts. ChatGPT itself is still not offered in mainland China.
+Source: Tech in Asia — https://www.techinasia.com/news/openai-sets-china-unit-support-ai-device-supply-chain
+
+Google reportedly pauses work with data labeller Mercor
+Forbes reports that Google, one of Mercor's biggest customers, has suspended work with the startup, which faces claims that it helped Chinese labs catch up by selling US expert training data. Sources say the pause is unrelated. Mercor denies the claims, says China was under 1 per cent of revenue, and is winding that business down.
+Source: TechCrunch — https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/  [Single source]
+
+Built by your morning-brief agent at 7:21am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.

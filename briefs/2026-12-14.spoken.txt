@@ -1,0 +1,35 @@
+Good morning. This is your brief for Monday, 14 December 2026.
+
+Weather: Singapore 32 and 24 degrees with rain; Navi Mumbai 32 and 20 degrees with sun.
+
+Serbia's factory blast toll rises to 14 as world leaders gather for Trump's G20 in Miami, Sgcarmart becomes the latest Singapore site hit by a data breach, and today's explainer looks at why cheap AI video is not as cheap as it looks.
+
+Today, The G20 summit opens today at Trump's Doral resort in Miami, with PM Wong and PM Modi attending and Putin possibly joining by video link; iOS 27.3 is expected this week.
+
+On Singapore's run of data breaches: At least 22 Singapore organisations have reported cyber incidents since late October, the latest being Sgcarmart and MyCarForum, whose shared member database was breached on 5 December. Changi's 1.7 million passport records remain the largest, the PDPC is investigating, and responders are turning clients away.
+
+On Serbia's factory explosion: Blasts at the state-owned Prva Iskra explosives plant in Barič have killed 14 and injured more than 1,700. Over 6,000 residents are displaced, fires still burn, the cause is unknown and special prosecutors are investigating. Serbia is in three days of mourning.
+
+On India's delimitation bill: President Murmu has signed the amendment and two companion laws, and the government notified them on Saturday. Seats for the Lok Sabha and assemblies will be redrawn with a one-third quota for women from 2029. Next comes a delimitation commission, led by a Supreme Court judge, likely set up this month.
+
+Apple closed at 338.65, down 0.8 percent.
+
+Alphabet closed at 268.85, down 1.1 percent.
+
+DBS Group closed at 62.12, down 4.2 percent.
+
+In Apple: Apple Watch could get full redesigns and a rethought watchOS in 2027. iOS 28 is said to bring a multitasking rethink for iPhone. Apple's early-2027 products are expected to be modest updates.
+
+In Singapore: Sgcarmart and MyCarForum reset every password after a data breach. SIA flight from Amsterdam diverts to Istanbul after cabin smoke. Ellison Building, split for a tunnel, will be made whole by 2028.
+
+In India: Nitish Kumar hands the JD(U) to Sanjay Jha. SpiceJet appoints a new auditor in a race to survive. Centre tells the Supreme Court stem cell therapy for autism is barred.
+
+In World: Serbia's explosives factory death toll rises to 14. A divided G20 opens in Miami without South Africa or Ukraine. France's Greens back Mélenchon for president.
+
+Today's explainer, Why cheap AI video is not as cheap as its price tag. Chinese AI video tools advertise realistic clips for a few US cents per second. Users and analysts told the South China Morning Post the real cost of usable footage can be more than 20 times that. The gap is what they call the retry tax. The idea comes from chipmaking, where yield is the share of chips that come off the line working. Video models have a yield too: many clips have warped hands, drifting faces or the wrong action, so you generate again. If only one clip in five is usable, as one analyst guesses, the real price per usable second is five times the list price before anyone has spent time sorting and editing. The same arithmetic applies to any generative product, from text to code. When you price or compare AI tools, measure the cost per accepted output, not per generated one, and count the human time spent checking. Improving the hit rate can matter more than cutting the token price.
+
+In AI startups in Singapore and Southeast Asia: OpenAI's Asia-Pacific head leaves after less than six months.
+
+In AI worldwide: OpenAI's GPT-6.3 Astra can work on one task for more than a day. Claude users' top request to Anthropic is safer AI. OpenAI is said to be preparing for a listing as early as 2027.
+
+That's the brief. Links are in the email.

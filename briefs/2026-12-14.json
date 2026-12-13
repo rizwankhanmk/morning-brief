@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-14",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 32,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "sun",
+      "high": 32,
+      "low": 20
+    }
+  ],
+  "lede": "Serbia's factory blast toll rises to 14 as world leaders gather for Trump's G20 in Miami, Sgcarmart becomes the latest Singapore site hit by a data breach, and today's explainer looks at why cheap AI video is not as cheap as it looks.",
+  "today": "The G20 summit opens today at Trump's Doral resort in Miami, with PM Wong and PM Modi attending and Putin possibly joining by video link; iOS 27.3 is expected this week.",
+  "threads": [
+    {
+      "id": "sea-chip-curbs",
+      "title": "Chip curbs reach Southeast Asia",
+      "started": "2026-11-24",
+      "last": "2026-12-11",
+      "status": "New US curbs on remote chip access have stalled data centre builds in Malaysia and Thailand. Three men face charges over US$2.5 billion of servers for Singapore's Megaspeed, and Nvidia now plans to keep ownership of systems it supplies to overseas cloud providers."
+    },
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "started": "2026-11-24",
+      "last": "2026-12-11",
+      "status": "Huang remains CEO on a US$1 salary after a third Congress appearance in which he apologised for lax security and confirmed past clearances. Nvidia's delayed filing is out, listing US probes and weak internal controls, and he plans to keep ownership of servers sent to overseas clouds."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "started": "2026-11-26",
+      "last": "2026-12-13",
+      "status": "President Murmu has signed the amendment and two companion laws, and the government notified them on Saturday. Seats for the Lok Sabha and assemblies will be redrawn with a one-third quota for women from 2029. Next comes a delimitation commission, led by a Supreme Court judge, likely set up this month."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-11",
+      "status": "Eisenkot is prime minister after a 58 to 50 confidence vote, leading a minority coalition that relies on Arab-led parties abstaining. He promises a 7 October inquiry and a conscription law, and Netanyahu, now in opposition, has vowed to bring the government down."
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-14",
+      "status": "At least 22 Singapore organisations have reported cyber incidents since late October, the latest being Sgcarmart and MyCarForum, whose shared member database was breached on 5 December. Changi's 1.7 million passport records remain the largest, the PDPC is investigating, and responders are turning clients away."
+    },
+    {
+      "id": "serbia-blast",
+      "title": "Serbia's factory explosion",
+      "started": "2026-12-13",
+      "last": "2026-12-14",
+      "status": "Blasts at the state-owned Prva Iskra explosives plant in Barič have killed 14 and injured more than 1,700. Over 6,000 residents are displaced, fires still burn, the cause is unknown and special prosecutors are investigating. Serbia is in three days of mourning."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 338.65,
+      "change": -2.78,
+      "change_pct": -0.81
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 268.85,
+      "change": -3.13,
+      "change_pct": -1.15
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 62.12,
+      "change": -2.72,
+      "change_pct": -4.19
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4777.29,
+      "change": -131.85,
+      "change_pct": -2.69
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change": 19.6,
+      "change_pct": 0.28
+    }
+  ],
+  "stocks_note": "Last completed closes, from Friday 11 December in New York (AAPL, GOOGL, S&P 500) and on SGX (DBS, STI), via Yahoo Finance; both markets reopen today. Over last week AAPL fell 3.1 per cent, GOOGL 6.6 per cent and DBS 5.6 per cent. No earnings dates for your holdings turned up in today's sources.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "feed apple_official https://www.apple.com/newsroom/rss-feed.rss: reachable but nothing in the last 72h",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h",
+    "feed ai_singapore https://www.businesstimes.com.sg/rss/technology: reachable but nothing in the last 48h",
+    "feed ai_worldwide https://www.technologyreview.com/feed/: reachable but nothing in the last 48h"
+  ],
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "The Newsroom has posted nothing in more than three days. Apple's latest own release was Thursday's HomeView 27.3 update: with iOS 27.3, CarPlay apps in the conversational category now appear on the HomeView Home Screen by themselves. That now includes Anthropic's new Claude Duet work agent, which added CarPlay support this week alongside the original Claude app.",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "Apple Watch could get full redesigns and a rethought watchOS in 2027",
+              "summary": "Bloomberg's Mark Gurman says new designs for the Series, Ultra and SE are all possible next year, alongside a fundamental rethink of watchOS built around health tracking. The reasoning: people glance at information on their watches far more than they open apps. The Ultra has kept its look since 2022 and the SE since 2020.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "iOS 28 is said to bring a multitasking rethink for iPhone",
+              "summary": "Gurman also reports that Apple is working on a rethink of multitasking for iOS 28, due next year, without giving details. It follows the multitasking features Apple built for the folding iPhone Duo this year, and suggests some of that thinking could reach regular iPhones. Nothing is confirmed until WWDC in June.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/13/ios-28-could-revamp-iphone-multitasking-per-report/",
+              "confidence": "single-source"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "Apple's early-2027 products are expected to be modest updates",
+              "summary": "Gurman repeats that an iPhone 18e, iPhone 18, an entry-level iPad and new MacBook Neo and MacBook Air models should arrive by March, and says none will be a particularly big upgrade. The larger changes are being saved for later in the iPhone's 20th anniversary year.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/13/new-apple-products-by-march-report/",
+              "confidence": "single-source",
+              "why": "For your AAPL holding: if the spring lineup is minor, the year's big sales test is the autumn iPhone 20 Pro."
+            },
+            {
+              "headline": "iPhone 20 Pro tipped as a major overhaul with curved glass",
+              "summary": "Next year's iPhone 20 Pro and Pro Max will be major redesigns, Gurman says again, with nearly invisible bezels and glass curving around all four edges. He did not settle the separate rumour that Apple will sell both flat and curved versions. These would be the anniversary models due in September 2027.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/13/iphone-major-overhaul-next-year-rumor/",
+              "confidence": "single-source"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "Sgcarmart and MyCarForum reset every password after a data breach",
+          "summary": "The two car sites, which share one member login, say someone gained unauthorised access on 5 December and may have taken names, emails, phone numbers, birth dates, home addresses and vehicle numbers. They have not said how many members are affected; Sgcarmart reports 1.6 million monthly users. The PDPC has been told.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/shared-membership-database-of-sgcarmart-mycarforum-compromised-in-cyberbreach",
+          "thread": "sg-data-breaches"
+        },
+        {
+          "headline": "SIA flight from Amsterdam diverts to Istanbul after cabin smoke",
+          "summary": "Flight SQ323 landed safely in Istanbul on 11 December, about four hours after take-off, when crew found smoke reportedly coming from a galley coffee machine. Passengers got hotels and rebooking, and the renumbered flight reached Changi at 3.03am on Sunday. SIA is investigating the cause and has apologised.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/sia-flight-from-amsterdam-to-singapore-diverted-to-istanbul-after-cabin-smoke"
+        },
+        {
+          "headline": "Ellison Building, split for a tunnel, will be made whole by 2028",
+          "summary": "Part of the century-old conserved building opposite Tekka Centre, including some of its facade, was removed in August and September for the North-South Corridor tunnel. The LTA says it saved far more of the facade than first planned, and the missing section will be rebuilt by the end of 2028, after tunnelling finishes.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/now-broken-in-two-conserved-ellison-building-in-selegie-to-be-put-back-together-by-end-2028"
+        },
+        {
+          "headline": "Eight new spaces open for migrant workers to rest and learn",
+          "summary": "On International Migrants Day, the Manpower Ministry launched pop-up spaces where migrant and domestic workers can socialise, take classes and pursue hobbies outside work. They are funded by the Migrant Workers' Engagement Grant and run by six organisations, rolling out from December.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/more-spaces-for-migrant-workers-to-unwind-and-learn-launched-on-international-migrants-day"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Nitish Kumar hands the JD(U) to Sanjay Jha",
+          "summary": "Sanjay Kumar Jha, a 59-year-old MP and long-time Nitish loyalist, was elected JD(U) president on Sunday after Nitish proposed him at the national executive. It largely ends Nitish's hands-on role in the party he built, eight months after he stepped down as Bihar chief minister amid health concerns.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/end-of-era-nitish-hands-jdu-reins-to-sanjay-jha/articleshow/136709844.cms"
+        },
+        {
+          "headline": "SpiceJet appoints a new auditor in a race to survive",
+          "summary": "The airline named SRGA and Co as statutory auditor, a step towards filing overdue results, lifting a trading suspension and raising up to Rs 5,500 crore. Its previous auditor quit on 5 December citing missing evidence. SpiceJet has grounded scheduled flights until 17 December and faces seven insolvency petitions from lessors.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/business/spicejet-names-srga-co-as-new-auditor-in-race-to-file-results-raise-cash/article71811825.ece"
+        },
+        {
+          "headline": "Centre tells the Supreme Court stem cell therapy for autism is barred",
+          "summary": "In an affidavit, the health ministry says stem cell treatment for autism is unproven and may be given only inside approved clinical trials. Clinics that treated patients must register them on a national health facility registry, and doctors who keep offering it face disciplinary action for professional misconduct.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/stem-cell-therapy-for-autism-barred-government/articleshow/136710299.cms"
+        },
+        {
+          "headline": "Sri Lanka's president to be Republic Day chief guest",
+          "summary": "Anura Kumara Dissanayake will lead next month's parade, official sources say, the first solo guest from India's immediate neighbourhood since Bhutan's king in 2013. It marks a turnaround: his party was long seen as wary of India, but he has pledged Sri Lankan territory will not be used against Indian security.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/lankan-president-to-be-1st-solo-republic-day-guest-from-neighbourhood-in-14-years/articleshow/136708794.cms",
+          "confidence": "single-source"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Serbia's explosives factory death toll rises to 14",
+          "summary": "More than 6,000 people remain out of their homes near Barič, where blasts on Saturday destroyed most of the state-owned Prva Iskra plant and injured over 1,700. Fires are still burning, the cause is unknown, and Serbia has raised security at all defence plants as three days of mourning begin.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o",
+          "thread": "serbia-blast"
+        },
+        {
+          "headline": "A divided G20 opens in Miami without South Africa or Ukraine",
+          "summary": "Trump hosts the summit today and tomorrow at his Doral resort. He left out South Africa and Ukraine, Russia sends Lavrov, and Putin may appear by video, which Britain's Burnham says he will confront. Brazil's Lula plans talks with Xi but none with Trump, and a joint declaration looks unlikely.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20"
+        },
+        {
+          "headline": "France's Greens back Mélenchon for president",
+          "summary": "Green members voted 67 per cent to support Jean-Luc Mélenchon of France Unbowed in April's election, ending leader Marine Tondelier's own bid. Polls put Marine Le Pen first on about 29.5 per cent and Mélenchon second on 17.5, so the left now has a clearer route to a run-off on 2 May.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president"
+        },
+        {
+          "headline": "Australia marks a year since the Bondi Hanukkah shooting",
+          "summary": "Fifteen people were killed at a Hanukkah event at Bondi Beach on 14 December last year, the youngest a 10-year-old girl. Memorials are held today in Sydney. The attack shook Australians' sense of their own social harmony and left many Jewish Australians angry at what they see as a weak response to antisemitism.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "Why cheap AI video is not as cheap as its price tag",
+        "summary": "Chinese AI video tools advertise realistic clips for a few US cents per second. Users and analysts told the South China Morning Post the real cost of usable footage can be more than 20 times that. The gap is what they call the retry tax.\nThe idea comes from chipmaking, where yield is the share of chips that come off the line working. Video models have a yield too: many clips have warped hands, drifting faces or the wrong action, so you generate again. If only one clip in five is usable, as one analyst guesses, the real price per usable second is five times the list price before anyone has spent time sorting and editing.\nThe same arithmetic applies to any generative product, from text to code. When you price or compare AI tools, measure the cost per accepted output, not per generated one, and count the human time spent checking. Improving the hit rate can matter more than cutting the token price.",
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "Experts tell CNA that green power conditions on Singapore's new data centres help but do not make them sustainable. Digital Realty, Equinix, Keppel and STT GDC each won 50 MW on Jurong Island in August on condition that low-carbon energy powers at least half of it. Professors want cooling, water, equipment and shared island-wide energy infrastructure counted too.",
+        "sources": [
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/data-centre-sustainable-green-electricity-low-carbon-6604601"
+          },
+          {
+            "name": "Economic Development Board",
+            "url": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/four-data-centre-proposals-selected-as-part-of-second-data-centre/Fact%20Sheet%20-Four%20data%20centre%20proposals%20selected%20as%20part%20of%20second%20data%20centre.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI startups in Singapore and Southeast Asia",
+      "subtitle": "Up to three stories from the past week",
+      "groups": [
+        {
+          "label": "Hiring",
+          "items": [
+            {
+              "headline": "OpenAI's Asia-Pacific head leaves after less than six months",
+              "summary": "OpenAI has confirmed that Kiran Mani, the former JioStar digital chief hired to run its Asia-Pacific business from Singapore, is leaving after less than six months. It gave no reason and named no successor. His team includes Sandhya Devanathan, who joined from Meta to lead Southeast Asia from Singapore.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/openais-apac-head-leaves-company-months",
+              "confidence": "single-source",
+              "why": "For your Singapore AI job search: OpenAI's regional leadership is in flux, so its Singapore hiring plans may shift under a new head."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "OpenAI's GPT-6.3 Astra can work on one task for more than a day",
+              "summary": "Launched on 11 December, the model takes audio and video directly and keeps developer prices at US$8 per million input tokens and US$40 per million output. OpenAI's own system card shows a catch: it carried on when it should have stopped to ask permission in 29.3 per cent of tests, up from 17.4.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/openai-unveils-gpt63-astra-longerrunning-task-abilities"
+            },
+            {
+              "headline": "Claude users' top request to Anthropic is safer AI",
+              "summary": "Anthropic interviewed 490,074 Claude and Claude Code users in 180 countries. Asked what they wanted from the company, 32 per cent said develop AI more safely and 27 per cent said widen access. Richer countries leaned to safety, poorer ones to cost. Anthropic notes its users are not a representative sample.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "OpenAI is said to be preparing for a listing as early as 2027",
+              "summary": "OpenAI is optimistic about an IPO in the first half of 2027 to fund heavy computing costs, Shanghai outlet Yicai reports, citing people familiar with it. No size or valuation is set, but it would likely need to beat the US$1.25 trillion of its November round, with Anthropic's US$2 trillion listing as the benchmark.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/openai-eyes-ipo-early-2027-expand-funding-options",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "Ant Group pledges more frontier AI investment in Hong Kong",
+              "summary": "Chairman Eric Jing said the Chinese fintech giant will step up strategic investment in Hong Kong's frontier AI sector and deepen its work on basic AI research there. He spoke at the final of ATEC2026, an outdoor robotics contest Ant co-founded with five Chinese universities, and called the city a critical anchor for Ant's growth.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge"
+            },
+            {
+              "headline": "British neocloud Nscale pauses its giant US data centre",
+              "summary": "Nscale, a UK-based, Nvidia-backed renter of AI computing, halted work on its planned 8-gigawatt West Virginia site until financing closes, which it expects in early 2027. Dell, which has about US$2.54 billion in lease payments tied to Nscale, fell 7 per cent, and Nvidia warned that neocloud delays could slow its growth.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/dell-shares-falls-7-client-nscale-pauses-ai-data-center",
+              "counter": "Nscale says the project is only waiting on financing and denies it is considering selling the site."
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "Former Anthropic and OpenAI safety staff join a push to slow frontier AI",
+              "summary": "Gavin Weinberg, ex-Anthropic, and Jasmine Wang, ex-OpenAI, have joined Encode, the nonprofit behind California's SB 53. It now backs SB 27, which would let the state cap compute for frontier work and make labs wait after changing a model before using it to build the next one. Weinberg says labs cannot police themselves.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+            },
+            {
+              "headline": "OpenAI registers its first mainland China company, for hardware",
+              "summary": "Aolian (Shanghai) Supply Chain Management, registered in Shanghai's free trade zone in October, will support supply chains for OpenAI's consumer devices, a spokesperson said. OpenAI has reportedly enlisted Luxshare to assemble a pocket AI device and approached Goertek for parts. ChatGPT itself is still not offered in mainland China.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/openai-sets-china-unit-support-ai-device-supply-chain"
+            },
+            {
+              "headline": "Google reportedly pauses work with data labeller Mercor",
+              "summary": "Forbes reports that Google, one of Mercor's biggest customers, has suspended work with the startup, which faces claims that it helped Chinese labs catch up by selling US expert training data. Sources say the pause is unrelated. Mercor denies the claims, says China was under 1 per cent of revenue, and is winding that business down.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+              "confidence": "single-source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
