@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "threads": [
     {
       "id": "sea-chip-curbs",
@@ -208,8 +208,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-11",
-      "status": "Eisenkot is prime minister after a 58 to 50 confidence vote, leading a minority coalition that relies on Arab-led parties abstaining. He promises a 7 October inquiry and a conscription law, and Netanyahu, now in opposition, has vowed to bring the government down.",
+      "last": "2026-12-15",
+      "status": "Eisenkot leads a minority government that won a 58 to 50 confidence vote and depends on Arab-led parties abstaining. He has set up a 7 October inquiry, Morocco has named its first ambassador in response, and the EU is sounding out a reset while Netanyahu vows to bring him down.",
       "history": [
         {
           "date": "2026-12-06",
@@ -230,6 +230,10 @@
         {
           "date": "2026-12-11",
           "note": "Eisenkot wins the confidence vote 58 to 50 and is sworn in, ending Netanyahu's rule."
+        },
+        {
+          "date": "2026-12-15",
+          "note": "Morocco names its first ambassador to Israel; EU's Kallas heads to Israel for talks."
         }
       ]
     },
@@ -237,8 +241,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-14",
-      "status": "At least 22 Singapore organisations have reported cyber incidents since late October, the latest being Sgcarmart and MyCarForum, whose shared member database was breached on 5 December. Changi's 1.7 million passport records remain the largest, the PDPC is investigating, and responders are turning clients away.",
+      "last": "2026-12-15",
+      "status": "Singapore's string of breaches since late October now includes the government's own Parking.sg, where a login setup error exposed 47,800 parking sessions on 12 December, and a retired Koufu app. Changi's 1.7 million passport records remain the largest, and the PDPC is investigating.",
       "history": [
         {
           "date": "2026-12-10",
@@ -255,6 +259,10 @@
         {
           "date": "2026-12-14",
           "note": "Sgcarmart and MyCarForum reset all passwords after a 5 December breach of their shared member database."
+        },
+        {
+          "date": "2026-12-15",
+          "note": "Parking.sg says 47,800 parking session records were accessed; Koufu reports a breach of its old app."
         }
       ]
     },
@@ -272,6 +280,23 @@
         {
           "date": "2026-12-14",
           "note": "Death toll rises to 14; more than 6,000 displaced and security raised at defence plants."
+        }
+      ]
+    },
+    {
+      "id": "g20-miami",
+      "title": "Trump's G20 in Miami",
+      "started": "2026-12-14",
+      "last": "2026-12-15",
+      "status": "The two-day summit at Trump's Doral resort runs without South Africa or Ukraine. Putin told leaders by video that Russia did not invade Ukraine, India and the US concluded talks on an interim trade deal, and Burnham opened a push for a global AI safety pact.",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "note": "A divided summit opens in Miami without South Africa or Ukraine."
+        },
+        {
+          "date": "2026-12-15",
+          "note": "Putin addresses leaders by video; India and the US conclude interim deal talks; Burnham pitches an AI pact."
         }
       ]
     }

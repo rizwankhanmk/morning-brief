@@ -1,0 +1,157 @@
+MORNING BRIEF, Tuesday, 15 December 2026
+
+🌧️ Singapore: 31° / 25°
+☀️ Navi Mumbai: 33° / 19°
+
+World leaders take on Putin at Trump's G20 while India and the US wrap up talks on an interim trade deal, Apple ships its biggest Siri AI update yet, and Parking.sg joins Singapore's run of data breaches.
+Today: Day two of the G20 in Miami, where Burnham presses his AI safety pact and Dutch PM Rob Jetten lobbies Trump on chip curbs; Parking.sg has promised a full technical account of its breach within days.
+
+STILL DEVELOPING
+Israel's next government (day 10): Eisenkot leads a minority government that won a 58 to 50 confidence vote and depends on Arab-led parties abstaining. He has set up a 7 October inquiry, Morocco has named its first ambassador in response, and the EU is sounding out a reset while Netanyahu vows to bring him down.
+Singapore's run of data breaches (day 6): Singapore's string of breaches since late October now includes the government's own Parking.sg, where a login setup error exposed 47,800 parking sessions on 12 December, and a retired Koufu app. Changi's 1.7 million passport records remain the largest, and the PDPC is investigating.
+Trump's G20 in Miami (day 2): The two-day summit at Trump's Doral resort runs without South Africa or Ukraine. Putin told leaders by video that Russia did not invade Ukraine, India and the US concluded talks on an interim trade deal, and Burnham opened a push for a global AI safety pact.
+
+AAPL  US$332.67  -5.98 (-1.77%)
+GOOGL  US$266.59  -2.26 (-0.84%)
+DBS  S$62.41  +0.29 (+0.47%)
+STI  4,821.84  +44.55 (+0.93%)
+S&P 500  6,984.58  -81.59 (-1.15%)
+Closes from Monday 14 December: New York for AAPL, GOOGL and the S&P 500, SGX for DBS and the STI, via Yahoo Finance. DBS and the STI bounced after Friday's slide while US tech fell again. No earnings dates for your holdings turned up; Apple's Supreme Court hearing against Epic is on 11 January.
+
+APPLE
+
+From Apple
+Apple released the 27.3 updates across iPhone, iPad, Mac, Watch, Apple TV, HomePod and Vision Pro. Siri AI can now handle multi-step tasks in Mail, Photos, Calendar and Health, adds Traditional Chinese, Norwegian, Turkish and Vietnamese, and reaches HomePod mini 2. The updates also bring a redesigned Health app, vertical tabs in Safari and new iPhone Duo features.
+Sources: Apple Newsroom https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/
+
+9to5Mac
+
+Xcode 27.3 adds GitHub Copilot to its coding assistant
+Apple's latest Xcode lets developers plug GitHub Copilot into the built-in coding assistant, alongside ChatGPT, Claude, Codex and Gemini. Coding agents also get new skills and tools for editing String Catalogs, and translation work now uses fewer tokens. It is the last Xcode shipped as a .xip file before Apple moves to an encrypted archive format.
+Source: 9to5Mac — https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/
+
+Apple tells the Supreme Court its 27% link-out fee was never banned
+In its last brief before oral arguments on 11 January, Apple says the 2021 Epic injunction covered anti-steering rules, not commissions, so the contempt finding over its 27% fee on outside payment links should fall. If it wins, Apple says Epic would have to bring a fresh lawsuit to challenge the fee.
+For you: For your AAPL holding: a win would reopen a route to commission on US purchases made outside the App Store.
+Source: 9to5Mac — https://9to5mac.com/2026/12/14/in-scotus-reply-apple-argues-epic-injunction-never-barred-its-27-commission/
+
+MacRumors
+
+Apple holds back the Watch's always-listening Siri Recap
+Siri Recap and Live Rewind, tested in the watchOS 27.3 beta, are missing from the final release. Apple says it wants to act on feedback after privacy complaints about Recap summarising conversations all day, and at least one US state attorney general is examining consent laws. Both stay in beta with no new date.
+Source: MacRumors — https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/
+
+Apple says 500,000 apps now fit the iPhone Duo's screens
+The count of apps built for both of the foldable's displays rose from 400,000 earlier this month, Apple said alongside iOS 27.3. Many banking, shopping and smart home apps still lag behind. The update also adds unlocking with the front camera, Close to Lock and a double-tap Reachability shortcut.
+Source: MacRumors — https://www.macrumors.com/2026/12/14/500k-apps-optimized-iphone-duo/
+
+SINGAPORE
+
+Parking.sg breach exposed 47,800 parking sessions
+Open Government Products says an error setting up a third-party login on an officers' portal let someone pull licence plates, locations, times and fees for sessions on 12 December, plus one plate's full history. No names, NRIC numbers or card details were taken. It apologised and promises a full technical account soon.
+Source: Straits Times — https://www.straitstimes.com/singapore/over-47800-parking-sg-session-records-accessed-in-data-breach-personal-payment-details-safe  [Part of: Singapore's run of data breaches]
+
+Parliament's accounts committee wants audit fixes measured, not ticked off
+The Public Accounts Committee says finishing a remedial step is not proof a weakness is gone, and wants targets, timelines and a risk framework. It also flags AI and cyber risks and says agencies stay accountable for work handed to contractors. HDB will seek approval to write off S$970,000 in under-collected parking fees.
+Source: Straits Times — https://www.straitstimes.com/singapore/politics/spores-public-accounts-watchdog-calls-for-measurable-outcomes-when-addressing-audit-issues
+
+PM Wong asks the G20 to tell real distortions from honest differences
+Speaking in Miami, Lawrence Wong said countries should separate policies that distort competition from those that simply raise productivity, warning that new trade barriers could hurt growth everywhere. He also urged governments to prune regulations that have outlived their purpose. Singapore attends as a guest of the US presidency, not a member.
+Source: CNA — https://www.channelnewsasia.com/singapore/pm-wong-g20-summit-achieve-stronger-growth-6715431  [Part of: Trump's G20 in Miami]
+
+SIA keeps its Dubai flights grounded until late March
+Singapore Airlines has extended the suspension of SQ494 and SQ495 between Singapore and Dubai to 27 March 2027, from 28 February, citing the Middle East conflict that began with US and Israeli strikes on Iran in February. Affected passengers can claim a full refund on the unused part of their ticket.
+Source: Straits Times — https://www.straitstimes.com/singapore/sia-extends-singapore-dubai-flight-cancellations-to-march-27-2027
+
+INDIA
+
+India and the US conclude talks on an interim trade deal
+Piyush Goyal and Jamieson Greer signed a joint statement in Miami, watched by Modi and Trump, declaring substantial conclusion of an interim agreement, the first part of a wider pact launched in February 2025. Trump called it worth some US$500 billion; both sides still need domestic approval before formal signing.
+Counter-view: Hours earlier India's commerce secretary said nothing would be signed, and New Delhi describes the text as a statement on negotiations, not a finished deal.
+Source: The Hindu — https://www.thehindu.com/news/national/india-us-ink-historic-trade-deal-in-presence-of-pm-modi-president-trump/article71815682.ece  [Part of: Trump's G20 in Miami]
+
+Modi pitches three G20 initiatives for the Global South
+At the Miami plenary, Modi proposed a G20 exchange on deregulation, fairer and more transparent credit ratings, and faster, cheaper cross-border remittances. He cited 7.9% growth and the Gatishakti project portal, while Canada's Mark Carney publicly thanked him for the trade pact the two countries sealed on Saturday.
+Source: The Hindu — https://www.thehindu.com/news/national/modi-proposes-three-initiatives-to-propel-development-of-global-south/article71815526.ece
+
+Sitharaman meets the states ahead of the 2027-28 Budget
+The finance minister held her pre-Budget consultation with chief ministers and state finance ministers in Delhi, after earlier rounds with economists, farmers, industry and small businesses. She is expected to present her tenth straight Budget on 1 February, with jobs, demand and rising inflation on the agenda; the RBI sees 7.5% growth this year.
+Source: The Hindu — https://www.thehindu.com/news/national/nirmala-sitharaman-holds-pre-budget-consultation-with-states-and-uts/article71815551.ece
+
+Bengaluru's road deaths reach a five-year high of 999
+A transport ministry report ranks Bengaluru second only to Delhi among large cities, with 5,459 crashes in 2025, up 14.5%, and deaths up 11.7%. Speeding was linked to 904 of the deaths, about nine in ten. Two-wheelers were involved in 2,552 crashes, and 278 pedestrians were killed.
+Source: The Hindu — https://www.thehindu.com/news/national/karnataka/bengaluru-records-999-road-deaths-in-2025-over-speeding-linked-to-904-fatalities-report/article71814263.ece
+
+WORLD
+
+Putin tells the G20 by video that Russia did not invade Ukraine
+Addressing leaders at Trump's Doral resort, Putin questioned the legitimacy of Ukraine's government and attacked sanctions, while saying Russia is ready to work towards a settlement. Burnham had just condemned the illegal invasion and European leaders pushed back, though Trump said it takes two to tango. Russia has agreed to a Christmas ceasefire.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cwe9kepe14mdo  [Part of: Trump's G20 in Miami]
+
+Morocco names its first ambassador to Israel
+King Mohammed VI appointed Zineb Bentahila, upgrading Morocco's liaison office to a full embassy days after Gadi Eisenkot, whose parents were born in Morocco, became prime minister. The king urged an end to settlement building in the West Bank and East Jerusalem, and US envoy Jared Kushner welcomed the move.
+Source: BBC News — https://www.bbc.co.uk/news/articles/c820q7g14q55o  [Part of: Israel's next government]
+
+BP agrees to leave the North Sea after six decades
+BP will sell its four producing North Sea fields to UK rival Serica Energy for up to US$3.6 billion, closing by the end of 2027. Chief executive Meg O'Neill says the business no longer competes for capital. Critics blame the UK's windfall tax, and the basin still supports about 115,000 jobs.
+Source: The Guardian — https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy
+
+Gunmen kill 13 in Colombia's Cauca as attacks escalate
+Armed men opened fire on a meeting at a house in Yarumales, south of Cali, killing at least 13, President Abelardo de la Espriella said. Drone strikes killed six soldiers the day before. Armed groups appear to be hitting back at his offensive against them, and no group has claimed the attacks.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do
+
+EXPLAINER
+
+What Global Privacy Control is, and why Safari now sends it
+Global Privacy Control is a one-line signal a browser attaches to every page request, saying the person does not want their data sold or shared. With iOS 27.3 and macOS 27.3, Safari can send it to every site you visit once you switch it on in the advanced settings. It is off by default.
+The signal itself is just a request. What gives it force is law: in California it counts as a valid do-not-sell request under the state's consumer privacy act, so covered businesses must honour it, and other states have similar rules. Elsewhere it depends on each site. Apple warns some sites may behave differently or break, and some may drop their cookie pop-ups.
+The idea is a shift from consent per site to consent set once in the browser. For anyone building data products, it means your data pipeline should read the signal and act on it automatically, because a growing share of visitors will be sending it.
+Sources: MacRumors https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/
+
+AI IN SINGAPORE
+
+Amazon Web Services signed a memorandum with the Economic Development Board for 100MW of extra data centre capacity, granted under a scheme for strategically important projects rather than the open tenders. It follows Sea's 40MW Jurong Island plan last week. Both promise work on AI adoption and local talent, and AWS plans to invest more than $23 billion here by 2028.
+Sources: Straits Times https://www.straitstimes.com/tech/aws-looks-to-add-100mw-of-new-data-centre-capacity-in-singapore; CNA https://www.channelnewsasia.com/singapore/aws-expand-data-centre-capacity-ai-adoption-mou-6714666
+
+AI WORLDWIDE
+
+Models and products
+
+DeepSeek says its newest open model was trained on Huawei and Nvidia chips
+The Chinese lab disclosed on Monday that its latest open-weight model used advanced processors from both Huawei and Nvidia in training, and said for the first time that it is working on self-improving AI systems. The mix matters as Washington tightens controls on Nvidia hardware reaching China.
+Source: South China Morning Post — https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips  [Single source]
+
+OpenAI's Skydive lets ChatGPT run your Mac by voice
+The new feature in ChatGPT's desktop app joins voice and computer use at low latency, clicking up to 300 times a minute in its fastest mode. It is for paying Pro users and burns tokens fast: the US$100 plan covers about five hours a week. A new safety system watches the model's internal activations.
+Source: TechCrunch — https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/
+
+Google's Gemini agent can shop, call businesses and keep working
+A new Agent tab gives Gemini one continuous thread linked to Gmail, Calendar and Drive. It can research and order products, phone shops to check stock or book appointments, and carry on after the phone locks. It is rolling out in the US, Canada, Australia and South Korea, with more countries next year.
+Source: TechCrunch — https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+
+Money
+
+Perplexity raises at a US$35 billion valuation, with Nvidia in
+Chief executive Aravind Srinivas said the round, size undisclosed, had substantial Nvidia backing, up from a US$20 billion valuation in September 2025. Enterprise now brings 48% of revenue and includes 52 Fortune 100 companies, and 74% of the quadrillion-plus tokens processed this year were agent tasks.
+Source: TechCrunch — https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/  [Single source]
+
+Wall Street's first analyst notes on Anthropic are all buys
+With the post-IPO quiet period over, underwriters Morgan Stanley, Jefferies, Barclays and TD Cowen started coverage with buy ratings and targets of US$148 to US$175; Morgan Stanley made it a top pick on compute. Barclays warned slower enterprise adoption and data centre delays could hurt margins. Shares sit about 46% above the US$83 IPO price.
+Source: Business Times — https://www.businesstimes.com.sg/companies-markets/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo
+
+Kara raises US$8.2 million to cool AI chips with diamond
+The Y Combinator startup swaps the copper around chips for thin lab-grown diamond, which conducts heat about five times better, so hot spots spread out before air or liquid cooling clears them. Initialized Capital led the seed round, with Paul Graham among the angels. Its founders come from a family diamond business and a US national lab.
+Source: TechCrunch — https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
+
+Policy and chips
+
+Burnham starts a G20 push for a global AI safety pact
+The British prime minister wants to seal a set of international safeguards, nicknamed the Manchester Compact, when the UK hosts the G20 next year, and was due to meet Xi Jinping on Monday. He warned the world may be weeks or months from a dangerous AI incident. Trump sounded unsure whether guardrails are needed at all.
+Counter-view: Trump has argued that a global pact would weaken US competition with China and that his own powers are enough to regulate AI companies.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety  [Part of: Trump's G20 in Miami]
+
+Dutch leader heads to Trump aiming to soften a US chip-tool bill
+The Match Act would further restrict companies in allied countries, chiefly ASML, from selling and servicing chipmaking machines in China. Analysts say Dutch Prime Minister Rob Jetten now expects it to pass after the Nvidia scandal, so his G20 meeting with Trump will focus on limiting the damage to ASML and the Dutch economy.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-war/article/3377981/us-chip-bill-set-pass-dutch-leader-expected-shift-damage-control-g20
+
+Built by your morning-brief agent at 7:20am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.

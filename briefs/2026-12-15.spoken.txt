@@ -1,0 +1,33 @@
+Good morning. This is your brief for Tuesday, 15 December 2026.
+
+Weather: Singapore 31 and 25 degrees with rain; Navi Mumbai 33 and 19 degrees with sun.
+
+World leaders take on Putin at Trump's G20 while India and the US wrap up talks on an interim trade deal, Apple ships its biggest Siri AI update yet, and Parking.sg joins Singapore's run of data breaches.
+
+Today, Day two of the G20 in Miami, where Burnham presses his AI safety pact and Dutch PM Rob Jetten lobbies Trump on chip curbs; Parking.sg has promised a full technical account of its breach within days.
+
+On Israel's next government: Eisenkot leads a minority government that won a 58 to 50 confidence vote and depends on Arab-led parties abstaining. He has set up a 7 October inquiry, Morocco has named its first ambassador in response, and the EU is sounding out a reset while Netanyahu vows to bring him down.
+
+On Singapore's run of data breaches: Singapore's string of breaches since late October now includes the government's own Parking.sg, where a login setup error exposed 47,800 parking sessions on 12 December, and a retired Koufu app. Changi's 1.7 million passport records remain the largest, and the PDPC is investigating.
+
+On Trump's G20 in Miami: The two-day summit at Trump's Doral resort runs without South Africa or Ukraine. Putin told leaders by video that Russia did not invade Ukraine, India and the US concluded talks on an interim trade deal, and Burnham opened a push for a global AI safety pact.
+
+Apple closed at 332.67, down 1.8 percent.
+
+Alphabet closed at 266.59, down 0.8 percent.
+
+DBS Group closed at 62.41, up 0.5 percent.
+
+In Apple: Xcode 27.3 adds GitHub Copilot to its coding assistant. Apple tells the Supreme Court its 27% link-out fee was never banned. Apple holds back the Watch's always-listening Siri Recap.
+
+In Singapore: Parking.sg breach exposed 47,800 parking sessions. Parliament's accounts committee wants audit fixes measured, not ticked off. PM Wong asks the G20 to tell real distortions from honest differences.
+
+In India: India and the US conclude talks on an interim trade deal. Modi pitches three G20 initiatives for the Global South. Sitharaman meets the states ahead of the 2027-28 Budget.
+
+In World: Putin tells the G20 by video that Russia did not invade Ukraine. Morocco names its first ambassador to Israel. BP agrees to leave the North Sea after six decades.
+
+Today's explainer, What Global Privacy Control is, and why Safari now sends it. Global Privacy Control is a one-line signal a browser attaches to every page request, saying the person does not want their data sold or shared. With iOS 27.3 and macOS 27.3, Safari can send it to every site you visit once you switch it on in the advanced settings. It is off by default. The signal itself is just a request. What gives it force is law: in California it counts as a valid do-not-sell request under the state's consumer privacy act, so covered businesses must honour it, and other states have similar rules. Elsewhere it depends on each site. Apple warns some sites may behave differently or break, and some may drop their cookie pop-ups. The idea is a shift from consent per site to consent set once in the browser. For anyone building data products, it means your data pipeline should read the signal and act on it automatically, because a growing share of visitors will be sending it.
+
+In AI worldwide: DeepSeek says its newest open model was trained on Huawei and Nvidia chips. OpenAI's Skydive lets ChatGPT run your Mac by voice. Google's Gemini agent can shop, call businesses and keep working.
+
+That's the brief. Links are in the email.

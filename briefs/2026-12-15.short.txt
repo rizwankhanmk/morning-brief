@@ -1,0 +1,11 @@
+Morning Brief, Tue 15 Dec
+🌧️ Singapore 31/25 · ☀️ Navi Mumbai 33/19
+World leaders take on Putin at Trump's G20 while India and the US wrap up talks on an interim trade deal, Apple ships its biggest Siri AI update yet, and Parking.sg joins Singapore's run of data breaches.
+Today: Day two of the G20 in Miami, where Burnham presses his AI safety pact and Dutch PM Rob Jetten lobbies Trump on chip curbs; Parking.sg has promised a full technical account of its breach within days.
+AAPL 332.67 (-1.8%) · GOOGL 266.59 (-0.8%) · DBS 62.41 (+0.5%) · STI 4,821.84 (+0.9%) · S&P 500 6,984.58 (-1.1%)
+Top:
+- Xcode 27.3 adds GitHub Copilot to its coding assistant (Apple)
+- Parking.sg breach exposed 47,800 parking sessions (Singapore)
+- India and the US conclude talks on an interim trade deal (India)
+- Putin tells the G20 by video that Russia did not invade Ukraine (World)
+- DeepSeek says its newest open model was trained on Huawei and Nvidia chips (AI worldwide)
