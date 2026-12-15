@@ -1,69 +1,12 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "threads": [
-    {
-      "id": "sea-chip-curbs",
-      "title": "Chip curbs reach Southeast Asia",
-      "started": "2026-11-24",
-      "last": "2026-12-11",
-      "status": "New US curbs on remote chip access have stalled data centre builds in Malaysia and Thailand. Three men face charges over US$2.5 billion of servers for Singapore's Megaspeed, and Nvidia now plans to keep ownership of systems it supplies to overseas cloud providers.",
-      "history": [
-        {
-          "date": "2026-11-24",
-          "note": "US moves to blacklist Singapore's Megaspeed over Nvidia chip flows."
-        },
-        {
-          "date": "2026-11-25",
-          "note": "PM Wong says Singapore is working with Washington on chip export enforcement."
-        },
-        {
-          "date": "2026-11-27",
-          "note": "Nvidia pauses server shipments to Singapore, Malaysia, Thailand and Indonesia."
-        },
-        {
-          "date": "2026-11-28",
-          "note": "Singapore says reports of an Nvidia shipment halt are unconfirmed."
-        },
-        {
-          "date": "2026-12-01",
-          "note": "Gigabyte traces Blackwell servers found in Shanghai to a Malaysian buyer."
-        },
-        {
-          "date": "2026-12-02",
-          "note": "US official Helberg praises Singapore's cooperation and wants it to set the trusted AI data centre standard."
-        },
-        {
-          "date": "2026-12-03",
-          "note": "Chinese giants shift Nvidia budgets home; B300 servers hit US$3 million on China's grey market."
-        },
-        {
-          "date": "2026-12-04",
-          "note": "Nomura sees up to US$20 billion a year of Chinese chip spending moving home; RSIS says chip rules matter more than tariffs."
-        },
-        {
-          "date": "2026-12-06",
-          "note": "Wong and Anwar say curbs and tariffs make the Johor-Singapore zone more compelling; Anwar floats a joint strategy."
-        },
-        {
-          "date": "2026-12-09",
-          "note": "US charges three men with diverting US$2.5 billion of Nvidia servers to Megaspeed."
-        },
-        {
-          "date": "2026-12-10",
-          "note": "CNA finds charged man Shao Shuwei once ran Lettall Holding in Singapore; NDAA would tighten chip rules."
-        },
-        {
-          "date": "2026-12-11",
-          "note": "Data centre projects in Malaysia and Thailand pause; Huang proposes Nvidia keep ownership of overseas cloud systems."
-        }
-      ]
-    },
     {
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-11",
-      "status": "Huang remains CEO on a US$1 salary after a third Congress appearance in which he apologised for lax security and confirmed past clearances. Nvidia's delayed filing is out, listing US probes and weak internal controls, and he plans to keep ownership of servers sent to overseas clouds.",
+      "last": "2026-12-16",
+      "status": "Huang remains CEO on a US$1 salary after apologising to Congress for lax security. Nvidia's delayed filing lists US probes and weak controls, and it has now paused sales of four China chips it is still legally allowed to ship, a sharp turn from its old push for China sales.",
       "history": [
         {
           "date": "2026-11-24",
@@ -120,6 +63,10 @@
         {
           "date": "2026-12-11",
           "note": "Huang apologises to the House Intelligence Committee and confirms he once held security clearances."
+        },
+        {
+          "date": "2026-12-16",
+          "note": "Nvidia reportedly halts four AI chip models for China; Huang skips Trump's G20 dinner."
         }
       ]
     },
@@ -127,8 +74,8 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-13",
-      "status": "President Murmu has signed the amendment and two companion laws, and the government notified them on Saturday. Seats for the Lok Sabha and assemblies will be redrawn with a one-third quota for women from 2029. Next comes a delimitation commission, led by a Supreme Court judge, likely set up this month.",
+      "last": "2026-12-16",
+      "status": "The amendment and two companion laws are in force, redrawing Lok Sabha and assembly seats with a one-third quota for women from 2029. A delimitation commission is expected this month, and the Supreme Court will hear a challenge to the 50 per cent seat increase in early January.",
       "history": [
         {
           "date": "2026-11-26",
@@ -201,6 +148,10 @@
         {
           "date": "2026-12-13",
           "note": "President gives assent and the government notifies the three delimitation laws."
+        },
+        {
+          "date": "2026-12-16",
+          "note": "Supreme Court agrees to hear a challenge to the seat increase in the first week of January."
         }
       ]
     },
@@ -241,8 +192,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-15",
-      "status": "Singapore's string of breaches since late October now includes the government's own Parking.sg, where a login setup error exposed 47,800 parking sessions on 12 December, and a retired Koufu app. Changi's 1.7 million passport records remain the largest, and the PDPC is investigating.",
+      "last": "2026-12-16",
+      "status": "Singapore's string of breaches since late October includes the government's own Parking.sg, where two security lapses exposed 47,820 sessions and OGP has apologised, plus a retired Koufu app. Changi's 1.7 million passport records remain the largest, and the PDPC is investigating.",
       "history": [
         {
           "date": "2026-12-10",
@@ -263,6 +214,10 @@
         {
           "date": "2026-12-15",
           "note": "Parking.sg says 47,800 parking session records were accessed; Koufu reports a breach of its old app."
+        },
+        {
+          "date": "2026-12-16",
+          "note": "OGP apologises for Parking.sg and explains how two lapses let a hacker in for 20 minutes."
         }
       ]
     },
@@ -287,8 +242,8 @@
       "id": "g20-miami",
       "title": "Trump's G20 in Miami",
       "started": "2026-12-14",
-      "last": "2026-12-15",
-      "status": "The two-day summit at Trump's Doral resort runs without South Africa or Ukraine. Putin told leaders by video that Russia did not invade Ukraine, India and the US concluded talks on an interim trade deal, and Burnham opened a push for a global AI safety pact.",
+      "last": "2026-12-16",
+      "status": "The summit at Trump's Doral resort has ended with a 3,000-word declaration that never mentions Ukraine, after photos of Rubio and Vance chatting with Lavrov drew criticism. India and the US signed a joint statement on an interim trade deal, and Trump says he will discuss AI guardrails with Xi.",
       "history": [
         {
           "date": "2026-12-14",
@@ -297,6 +252,10 @@
         {
           "date": "2026-12-15",
           "note": "Putin addresses leaders by video; India and the US conclude interim deal talks; Burnham pitches an AI pact."
+        },
+        {
+          "date": "2026-12-16",
+          "note": "Declaration omits Ukraine after the Lavrov photo row; PM Wong urges faster use of AI."
         }
       ]
     }
@@ -365,6 +324,64 @@
         }
       ],
       "retired": "2026-12-10"
+    },
+    {
+      "id": "sea-chip-curbs",
+      "title": "Chip curbs reach Southeast Asia",
+      "started": "2026-11-24",
+      "last": "2026-12-11",
+      "status": "New US curbs on remote chip access have stalled data centre builds in Malaysia and Thailand. Three men face charges over US$2.5 billion of servers for Singapore's Megaspeed, and Nvidia now plans to keep ownership of systems it supplies to overseas cloud providers.",
+      "history": [
+        {
+          "date": "2026-11-24",
+          "note": "US moves to blacklist Singapore's Megaspeed over Nvidia chip flows."
+        },
+        {
+          "date": "2026-11-25",
+          "note": "PM Wong says Singapore is working with Washington on chip export enforcement."
+        },
+        {
+          "date": "2026-11-27",
+          "note": "Nvidia pauses server shipments to Singapore, Malaysia, Thailand and Indonesia."
+        },
+        {
+          "date": "2026-11-28",
+          "note": "Singapore says reports of an Nvidia shipment halt are unconfirmed."
+        },
+        {
+          "date": "2026-12-01",
+          "note": "Gigabyte traces Blackwell servers found in Shanghai to a Malaysian buyer."
+        },
+        {
+          "date": "2026-12-02",
+          "note": "US official Helberg praises Singapore's cooperation and wants it to set the trusted AI data centre standard."
+        },
+        {
+          "date": "2026-12-03",
+          "note": "Chinese giants shift Nvidia budgets home; B300 servers hit US$3 million on China's grey market."
+        },
+        {
+          "date": "2026-12-04",
+          "note": "Nomura sees up to US$20 billion a year of Chinese chip spending moving home; RSIS says chip rules matter more than tariffs."
+        },
+        {
+          "date": "2026-12-06",
+          "note": "Wong and Anwar say curbs and tariffs make the Johor-Singapore zone more compelling; Anwar floats a joint strategy."
+        },
+        {
+          "date": "2026-12-09",
+          "note": "US charges three men with diverting US$2.5 billion of Nvidia servers to Megaspeed."
+        },
+        {
+          "date": "2026-12-10",
+          "note": "CNA finds charged man Shao Shuwei once ran Lettall Holding in Singapore; NDAA would tighten chip rules."
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Data centre projects in Malaysia and Thailand pause; Huang proposes Nvidia keep ownership of overseas cloud systems."
+        }
+      ],
+      "retired": "2026-12-16"
     }
   ]
 }

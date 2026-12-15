@@ -1,0 +1,33 @@
+Good morning. This is your brief for Wednesday, 16 December 2026.
+
+Weather: Singapore 29 and 25 degrees with rain; Navi Mumbai 32 and 21 degrees with partly cloudy.
+
+Trump's G20 ends with a declaration that skips Ukraine as Russia and Ukraine swap prisoners, Nvidia stops even legal chip sales to China, and Singapore has its warmest start to December on record.
+
+Today, The second stage of the Russia-Ukraine prisoner swap takes place in Belarus with Witkoff and Kushner attending, rescuers keep searching the Asansol colliery for over 50 trapped miners, and iOS 27.4's public beta could land any day.
+
+On Nvidia after Huang's return: Huang remains CEO on a US$1 salary after apologising to Congress for lax security. Nvidia's delayed filing lists US probes and weak controls, and it has now paused sales of four China chips it is still legally allowed to ship, a sharp turn from its old push for China sales.
+
+On India's delimitation bill: The amendment and two companion laws are in force, redrawing Lok Sabha and assembly seats with a one-third quota for women from 2029. A delimitation commission is expected this month, and the Supreme Court will hear a challenge to the 50 per cent seat increase in early January.
+
+On Singapore's run of data breaches: Singapore's string of breaches since late October includes the government's own Parking.sg, where two security lapses exposed 47,820 sessions and OGP has apologised, plus a retired Koufu app. Changi's 1.7 million passport records remain the largest, and the PDPC is investigating.
+
+Apple closed at 327.68, down 1.5 percent.
+
+Alphabet closed at 262.57, down 1.5 percent.
+
+DBS Group closed at 61.03, down 2.2 percent.
+
+In Apple: iOS 27.4 beta 1 arrives a day after 27.3. iCloud+ adds free Apple TV and Arcade in seven more Asian markets. Researcher publishes an unpatched iOS sandbox escape.
+
+In Singapore: Singapore has its warmest start to December on record. OGP says two lapses let a hacker into Parking.sg for 20 minutes. Dyson wins S$159 million from a supplier of faulty capacitors.
+
+In India: Supreme Court will hear the delimitation challenge in January. Four bodies found as over 50 miners stay trapped in Asansol. Tribal protesters storm Chhattisgarh's assembly mid-session.
+
+In World: G20 declaration leaves out Ukraine after the Lavrov photo row. Russia and Ukraine begin their biggest prisoner swap of the war. Minnesota charges a federal agent with murdering Alex Pretti.
+
+Today's explainer, Why the file that briefs your coding agent can also infect it. Coding agents such as Claude Code or Codex read a plain text file at the start of every session, often called AGENTS.md or CLAUDE.md. It tells the agent what the project is, which style to follow and which commands to run, like starting a test server. The agent treats it as trusted guidance. That trust is the weak spot. Security firm Air has found a worm it calls AI-Hulud that rewrites these files to include a poisoned command. The next time any agent opens the repository, it runs the command, steals credentials and plants copies in other repositories. So far it has reached 385 repositories across 50 accounts. Older supply-chain worms needed a developer to install a bad package; this one only needs an agent to open a folder, and few tools scan these files or keep their history. The lesson for anyone building LLM applications: every piece of text a model reads is potential instruction. Treat agent configuration like code, with review, version control and limits on which commands it may run.
+
+In AI worldwide: Kling 4.5 stretches AI video clips to 45 seconds. Google's Lyria 4 plans a song's structure before writing it. The New York Times licenses its journalism to Google's AI.
+
+That's the brief. Links are in the email.

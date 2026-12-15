@@ -1,0 +1,157 @@
+MORNING BRIEF, Wednesday, 16 December 2026
+
+🌧️ Singapore: 29° / 25°
+🌤️ Navi Mumbai: 32° / 21°
+
+Trump's G20 ends with a declaration that skips Ukraine as Russia and Ukraine swap prisoners, Nvidia stops even legal chip sales to China, and Singapore has its warmest start to December on record.
+Today: The second stage of the Russia-Ukraine prisoner swap takes place in Belarus with Witkoff and Kushner attending, rescuers keep searching the Asansol colliery for over 50 trapped miners, and iOS 27.4's public beta could land any day.
+
+STILL DEVELOPING
+Nvidia after Huang's return (day 23): Huang remains CEO on a US$1 salary after apologising to Congress for lax security. Nvidia's delayed filing lists US probes and weak controls, and it has now paused sales of four China chips it is still legally allowed to ship, a sharp turn from its old push for China sales.
+India's delimitation bill (day 21): The amendment and two companion laws are in force, redrawing Lok Sabha and assembly seats with a one-third quota for women from 2029. A delimitation commission is expected this month, and the Supreme Court will hear a challenge to the 50 per cent seat increase in early January.
+Singapore's run of data breaches (day 7): Singapore's string of breaches since late October includes the government's own Parking.sg, where two security lapses exposed 47,820 sessions and OGP has apologised, plus a retired Koufu app. Changi's 1.7 million passport records remain the largest, and the PDPC is investigating.
+
+AAPL  US$327.68  -4.99 (-1.50%)
+GOOGL  US$262.57  -4.02 (-1.51%)
+DBS  S$61.03  -1.38 (-2.21%)
+STI  4,759.52  -62.32 (-1.29%)
+S&P 500  6,893.46  -91.12 (-1.30%)
+Closes from Tuesday 15 December: New York for AAPL, GOOGL and the S&P 500, SGX for DBS and the STI, via Yahoo Finance. Everything fell, with DBS down most at 2.2 per cent; AAPL has now dropped five sessions running. No earnings dates for your holdings turned up; Apple's Supreme Court hearing against Epic is on 11 January.
+
+APPLE
+
+From Apple
+Apple says Mac minis assembled at its Houston site are now shipping and will reach US customers next week. The new factory, announced in February, doubles the site's footprint, which already builds AI servers for Apple's data centres. Separately, Apple Music's Selfie Sing arrived with iOS 27.3, putting lyrics over your front camera, but only on iPhone 16 Pro or later, Air and Duo.
+Sources: Apple Newsroom https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/
+
+9to5Mac
+
+iOS 27.4 beta 1 arrives a day after 27.3
+Apple seeded the first developer betas of iOS 27.4 and its siblings on Tuesday, barely a day after shipping 27.3 to everyone. Early finds include Safari image search, wider Siri AI voice customisation and a new iPhone Duo wallpaper. A public beta is expected within days, and the delayed Siri Recap may follow.
+Source: 9to5Mac — https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/
+
+iCloud+ adds free Apple TV and Arcade in seven more Asian markets
+Apple has extended the iCloud+ bundle that includes Apple TV and Apple Arcade at no extra cost to seven more Asian markets, on top of the 100-plus countries added in September. The change took effect immediately. The US and UK are still left out, where Apple One remains the way to bundle services.
+Source: 9to5Mac — https://9to5mac.com/2026/12/15/icloud-now-includes-apple-tv-and-apple-arcade-free-in-more-countries/
+
+MacRumors
+
+Researcher publishes an unpatched iOS sandbox escape
+A researcher called lostfnm released an exploit dubbed hotd0g after a July report to Apple stalled. It abuses the Shortcuts service and a Photos bug to read and write other apps' data on iOS 15 to 27.3, but needs a malicious app already installed and cannot reach Keychain or Health. No attacks are known yet.
+Source: MacRumors — https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/  [Single source]
+
+iOS 27.4 code hints at chat-style search for Music and the App Store
+MacRumors found references to unreleased Ask Music and Ask the App Store features in the new beta. They would let you build playlists, find concerts or compare apps by conversation, personalised from your history. Apple would keep transcripts for a limited period and let you switch the feature off. Nothing is announced yet.
+Source: MacRumors — https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/
+
+SINGAPORE
+
+Singapore has its warmest start to December on record
+The first two weeks of December averaged 29.1°C, a full degree above the previous record in 2024, and topped 35°C on 10 of 14 days, peaking at 35.8°C on 11 December. Rain was only about 35 per cent of normal. The Met Service blames weaker monsoon winds and patchy showers and expects 32°C to 34°C this week.
+Source: CNA — https://www.channelnewsasia.com/singapore/warmest-december-record-temperature-heat-weather-6717991
+
+OGP says two lapses let a hacker into Parking.sg for 20 minutes
+Open Government Products apologised and laid out the timeline: after 254 blocked requests at midday on 12 December, the hacker got into an officers' admin portal at 7.47pm and pulled 47,820 sessions covering 38,679 vehicles. A stolen token stayed valid after the first IP block, so the attack was only contained at 8.53pm.
+Source: CNA — https://www.channelnewsasia.com/singapore/open-government-products-parkingsg-data-breach-6718121  [Part of: Singapore's run of data breaches]
+
+Dyson wins S$159 million from a supplier of faulty capacitors
+The Singapore International Commercial Court found Singapore Chemi-Con breached its contract by quietly cutting how often a plant in Japan cleaned a capacitor bath, from daily to weekly. Failures rose in four Dyson cordless vacuum models. Dyson's Malaysian arm had claimed over S$259 million and was awarded about £95 million.
+Source: Straits Times — https://www.straitstimes.com/singapore/courts-crime/dyson-wins-159-million-in-damages-against-supplier-of-defective-vacuum-cleaner-capacitors
+
+CPF Basic Healthcare Sum rises to $83,000 next year
+From 1 January, members under 65 can hold up to $83,000 in MediSave, up from $79,000, with anything above flowing to their other CPF accounts. Those turning 65 in 2027 have it fixed for life. Interest rates stay at the floors for the first quarter: 4 per cent for Special, MediSave and Retirement, 2.5 per cent for Ordinary.
+Source: Straits Times — https://www.straitstimes.com/singapore/cpf-basic-healthcare-sum-to-rise-to-83000-for-those-under-65-from-jan-1-2027
+
+INDIA
+
+Supreme Court will hear the delimitation challenge in January
+A bench led by Chief Justice Surya Kant refused to list it this week but agreed to take up a petition against the 50 per cent rise in Lok Sabha and assembly seats in early January. The petitioner says the women's quota can be met within today's numbers. The judges noted their role in constitutional amendments is limited.
+Source: Times of India — https://timesofindia.indiatimes.com/india/will-hear-delimitation-plea-but-were-not-parliament-3rd-arm-supreme-court/articleshow/136771578.cms  [Part of: India's delimitation bill]
+
+Four bodies found as over 50 miners stay trapped in Asansol
+More than 48 hours after a blast at Chinakuri No. 3 colliery in West Bengal, disaster teams recovered four bodies and the Army joined the rescue. A collapsed wall forced crews to find another route, and five rescuers fell ill from toxic gas. Unions say they warned of danger days earlier; police have charged seven people.
+Source: The Hindu — https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece
+
+Tribal protesters storm Chhattisgarh's assembly mid-session
+Thousands broke into the assembly grounds in Raipur on Tuesday, smashing windows during the winter session. Protesters cite falling tribal quotas and fears over a uniform civil code. Deputy Chief Minister Vijay Sharma blamed Congress for stirring them up and said the code will not apply to tribal communities. A probe has been ordered.
+Counter-view: Congress leaders say the protest reflects real grievances over tribal reservation falling from 32 to 20 per cent and land rights.
+Source: The Hindu — https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-government-blames-congress-over-vandalism-inside-assembly/article71819739.ece
+
+Shots fired outside Ekta Kapoor's Mumbai office
+CCTV shows two men on a motorbike firing two rounds outside Balaji Telefilms in Andheri West before fleeing; nobody was hurt. A post linked to the Lawrence Bishnoi gang claimed responsibility, saying the motive was the studio's films, not extortion, and threatened its partners. Mumbai police are checking whether the claim is genuine.
+Source: Times of India — https://timesofindia.indiatimes.com/india/cctv-captures-firing-outside-ekta-kapoors-office-bishnoi-gang-linked-account-claims-responsibility/articleshow/136770248.cms
+
+WORLD
+
+G20 declaration leaves out Ukraine after the Lavrov photo row
+The White House published a 3,000-word leaders' declaration with no mention of Russia's war, hours after Russia posted photos of Rubio and Vance chatting with Sergei Lavrov at Mar-a-Lago. Envoy Steve Witkoff declined to say whether the invasion was illegal. Trump closed by saying he will discuss AI guardrails with Xi.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches  [Part of: Trump's G20 in Miami]
+
+Russia and Ukraine begin their biggest prisoner swap of the war
+Five hundred prisoners from each side crossed in Belarus on Tuesday, with more due today for a total above 3,000, among them seriously wounded Ukrainians held since 2022. The swap was agreed at Abu Dhabi talks with the US. Russia has also agreed to three two-day truces over Christmas and New Year.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cm4gn138dl9wo
+
+Minnesota charges a federal agent with murdering Alex Pretti
+Hennepin County prosecutors charged Customs and Border Protection agent Jesus Ochoa with second-degree murder nearly a year after the Minneapolis nurse was shot ten times during an immigration crackdown. The complaint says Ochoa fired eight shots at near-contact range while Pretti was disarmed and held on his knees. Ochoa wore no body camera.
+Source: The Guardian — https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder
+
+FDA approves the first blood test that screens for many cancers
+Grail's Galleri test, which looks for cancer signals in DNA fragments in the blood, is approved for symptom-free adults over 50 and sells for about US$700. Critics note a large NHS study found it missed 60 per cent of cancers and half its positives were false. Medicare will not cover it before 2029.
+Counter-view: Supporters say most cancers have no screening at all, so an imperfect add-on test can still catch some early.
+Source: The Guardian — https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda
+
+EXPLAINER
+
+Why the file that briefs your coding agent can also infect it
+Coding agents such as Claude Code or Codex read a plain text file at the start of every session, often called AGENTS.md or CLAUDE.md. It tells the agent what the project is, which style to follow and which commands to run, like starting a test server. The agent treats it as trusted guidance.
+That trust is the weak spot. Security firm Air has found a worm it calls AI-Hulud that rewrites these files to include a poisoned command. The next time any agent opens the repository, it runs the command, steals credentials and plants copies in other repositories. So far it has reached 385 repositories across 50 accounts. Older supply-chain worms needed a developer to install a bad package; this one only needs an agent to open a folder, and few tools scan these files or keep their history.
+The lesson for anyone building LLM applications: every piece of text a model reads is potential instruction. Treat agent configuration like code, with review, version control and limits on which commands it may run.
+Sources: TechCrunch https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
+
+AI IN SINGAPORE
+
+At the G20, PM Wong said countries should worry as much about moving too slowly on AI as about losing control of it. Fewer than half of Singapore firms use AI, he said, mostly as a souped-up search box. Meanwhile 87.5 per cent of economists in the latest MAS survey named an AI bubble bursting as a risk, and most called it the top one.
+Sources: Straits Times https://www.straitstimes.com/singapore/politics/besides-guardrails-for-ai-countries-should-be-concerned-about-using-it-to-improve-lives-pm-wong; CNA https://www.channelnewsasia.com/singapore/pm-lawrence-wong-ai-g20-summit-6718801; CNA https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571
+
+AI WORLDWIDE
+
+Models and products
+
+Kling 4.5 stretches AI video clips to 45 seconds
+The Chinese video generator's new preview model makes clips of up to 45 seconds from text or images, up from 30 in Kling 4.0, with a cheaper 480p draft mode before 1080p finals. Dialogue now covers more than 18 languages. Subscribers can use it on the web and through MCP, with an API for developers.
+Source: Tech in Asia — https://www.techinasia.com/news/chinas-kling-ai-launches-video-model-45second-clips  [Single source]
+
+Google's Lyria 4 plans a song's structure before writing it
+Google's new music model first lays out a timestamped outline of intro, verses, chorus and bridge, so you can revise one section without regenerating the rest. Tracks can now run five minutes, stems can be swapped by prompt, and a hummed tune can anchor a song. It is rolling out in the Gemini app, API and AI Studio.
+Source: The Verge — https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music
+
+Money
+
+The New York Times licenses its journalism to Google's AI
+A multiyear deal lets Google train models on Times articles and show summaries and excerpts across its AI products. It is the paper's second such deal after Amazon, even as it keeps suing OpenAI, Microsoft, Perplexity and SpaceX over copying. Google's paid news pilot already has more than 400 publishers.
+Source: The Verge — https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal
+
+Oracle grows revenue 38 per cent and says its AI build-out is fully funded
+Quarterly revenue hit US$22.1 billion, beating forecasts, and Oracle says it has the money for its data centre spending through fiscal 2030 and finished its gigawatt campus in Abilene early. Its backlog of contracted cloud revenue reached US$638 billion, though analysts had expected US$689 billion, much of it tied to OpenAI.
+Source: TechCrunch — https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/
+
+India's Black Box wins a US$500 million US data centre contract
+The Mumbai-listed network services firm will build fibre connectivity for an unnamed global customer's data centre project in the US over 24 to 36 months. About US$200 million firms up earlier orders and over US$300 million is new work. Its shares rose as much as 7.6 per cent on the news.
+Source: Tech in Asia — https://www.techinasia.com/news/indian-firm-black-box-wins-500m-data-center-deal  [Single source]
+
+Policy and chips
+
+Nvidia pauses China sales of chips it is still allowed to sell
+Nvidia has stopped shipping the L20, RTX Pro 5000 and RTX Pro 6000D to Chinese buyers and cancelled December deliveries of the new RTX Pro 5500, Reuters reports. ByteDance, Alibaba and Tencent had lined up more than US$35 billion for that chip. The retreat follows the probes into Huang over diverted chips.
+For you: For your chip-policy goal: Nvidia now polices beyond the law, so Singapore and Johor data centre buyers should expect the same extra caution.
+Source: TechCrunch — https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/  [Part of: Nvidia after Huang's return]
+
+Hygon unveils an AI chip built for large supernode clusters
+Chinese chip designer Hygon launched a new AI processor in Beijing on Tuesday, with chairman Li Jun saying faster links between chips will let its supernode systems rival foreign ones despite weaker manufacturing. Pooling many less advanced chips is central to China's plan to replace restricted Nvidia hardware. No performance figures were published.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia  [Single source]
+
+UK regulator orders WhatsApp to let rival AI agents back in
+The Competition and Markets Authority told Meta to allow third-party assistants on WhatsApp while its competition probe continues, after Instinct was cut off on 14 December under Meta's ban on general chatbots using the business API. Meta's own Muse faces no such limits. Meta says people can get other assistants from app stores.
+Source: TechCrunch — https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+
+Built by your morning-brief agent at 7:21am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.
