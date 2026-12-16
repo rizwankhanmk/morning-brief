@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "threads": [
     {
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-16",
-      "status": "Huang remains CEO on a US$1 salary after apologising to Congress for lax security. Nvidia's delayed filing lists US probes and weak controls, and it has now paused sales of four China chips it is still legally allowed to ship, a sharp turn from its old push for China sales.",
+      "last": "2026-12-17",
+      "status": "Huang remains CEO on a US$1 salary after apologising to Congress. Nvidia has paused sales of four China chips, its shares are about half their peak, and attorneys general in New York and California are now examining what the board knew and whether investors were misled.",
       "history": [
         {
           "date": "2026-11-24",
@@ -67,6 +67,10 @@
         {
           "date": "2026-12-16",
           "note": "Nvidia reportedly halts four AI chip models for China; Huang skips Trump's G20 dinner."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "New York's attorney general is reported to be probing what Nvidia's board knew about Huang's affairs."
         }
       ]
     },
@@ -74,8 +78,8 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-16",
-      "status": "The amendment and two companion laws are in force, redrawing Lok Sabha and assembly seats with a one-third quota for women from 2029. A delimitation commission is expected this month, and the Supreme Court will hear a challenge to the 50 per cent seat increase in early January.",
+      "last": "2026-12-17",
+      "status": "The amendment and two companion laws are in force, redrawing seats with a one-third quota for women from 2029. A delimitation commission is expected this month and the Supreme Court hears a challenge in January. The cross-voting fallout is now splitting the Congress-RJD alliance in Bihar.",
       "history": [
         {
           "date": "2026-11-26",
@@ -152,6 +156,10 @@
         {
           "date": "2026-12-16",
           "note": "Supreme Court agrees to hear a challenge to the seat increase in the first week of January."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Bihar Congress leaders pass a resolution to end ties with the RJD over its MPs' cross-voting."
         }
       ]
     },
@@ -159,8 +167,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-15",
-      "status": "Eisenkot leads a minority government that won a 58 to 50 confidence vote and depends on Arab-led parties abstaining. He has set up a 7 October inquiry, Morocco has named its first ambassador in response, and the EU is sounding out a reset while Netanyahu vows to bring him down.",
+      "last": "2026-12-17",
+      "status": "Eisenkot leads a minority government that depends on Arab-led parties abstaining. Its first weeks have brought a 7 October inquiry and warmer ties with Morocco and the EU, but also approval of 3,028 settler homes and an Israeli shell that killed four UN peacekeepers in Syria.",
       "history": [
         {
           "date": "2026-12-06",
@@ -185,6 +193,10 @@
         {
           "date": "2026-12-15",
           "note": "Morocco names its first ambassador to Israel; EU's Kallas heads to Israel for talks."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Israeli artillery kills four Nepalese UN peacekeepers in Syria; the planning council approves 3,028 settler homes."
         }
       ]
     },
@@ -192,8 +204,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-16",
-      "status": "Singapore's string of breaches since late October includes the government's own Parking.sg, where two security lapses exposed 47,820 sessions and OGP has apologised, plus a retired Koufu app. Changi's 1.7 million passport records remain the largest, and the PDPC is investigating.",
+      "last": "2026-12-17",
+      "status": "Singapore's string of breaches since late October now includes Chan Brothers, where passport details of about 80,000 customers were exposed, and music retailer Swee Lee. Changi's 1.7 million passport records remain the largest. The CSA says monthly incidents have tripled since September, mostly opportunistic attacks.",
       "history": [
         {
           "date": "2026-12-10",
@@ -218,6 +230,10 @@
         {
           "date": "2026-12-16",
           "note": "OGP apologises for Parking.sg and explains how two lapses let a hacker in for 20 minutes."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Chan Brothers says about 80,000 customers' passport details were exposed; Swee Lee also reports a breach."
         }
       ]
     },
@@ -242,8 +258,8 @@
       "id": "g20-miami",
       "title": "Trump's G20 in Miami",
       "started": "2026-12-14",
-      "last": "2026-12-16",
-      "status": "The summit at Trump's Doral resort has ended with a 3,000-word declaration that never mentions Ukraine, after photos of Rubio and Vance chatting with Lavrov drew criticism. India and the US signed a joint statement on an interim trade deal, and Trump says he will discuss AI guardrails with Xi.",
+      "last": "2026-12-17",
+      "status": "The summit at Trump's Doral resort ended with a declaration that leaves out Ukraine and climate language. Brazil has refused to endorse it, so for the first time in years the text lacks full consensus. India and the US concluded an interim trade deal on the sidelines.",
       "history": [
         {
           "date": "2026-12-14",
@@ -256,6 +272,27 @@
         {
           "date": "2026-12-16",
           "note": "Declaration omits Ukraine after the Lavrov photo row; PM Wong urges faster use of AI."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Brazil declines to endorse the Doral Declaration; India's former sherpa says that breaks G20 tradition."
+        }
+      ]
+    },
+    {
+      "id": "asansol-mine",
+      "title": "Bengal's Chinakuri mine blast",
+      "started": "2026-12-16",
+      "last": "2026-12-17",
+      "status": "A methane blast on 13 December at Eastern Coalfields' Chinakuri colliery near Asansol has killed at least 18 miners, with about 60 believed underground at the time. The Army has joined rescuers, families are angry at the lack of information, and compensation has been announced.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "note": "Four bodies found as more than 50 miners remain trapped."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Death toll reaches 18 as the Army joins the rescue and families confront officials."
         }
       ]
     }

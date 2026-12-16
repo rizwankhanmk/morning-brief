@@ -1,0 +1,33 @@
+Good morning. This is your brief for Thursday, 17 December 2026.
+
+Weather: Singapore 30 and 25 degrees with rain; Navi Mumbai 32 and 20 degrees with partly cloudy.
+
+India and the EU finally sign their trade pact, an Israeli shell kills four UN peacekeepers in Syria, and Chan Brothers becomes the latest Singapore firm to leak passport data.
+
+Today, BTS opens its sold-out National Stadium run tonight, PM Wong wraps up his Ottawa visit with Mark Carney, and Andy Burnham unveils his 10-year Plan for Britain.
+
+On Nvidia after Huang's return: Huang remains CEO on a US$1 salary after apologising to Congress. Nvidia has paused sales of four China chips, its shares are about half their peak, and attorneys general in New York and California are now examining what the board knew and whether investors were misled.
+
+On India's delimitation bill: The amendment and two companion laws are in force, redrawing seats with a one-third quota for women from 2029. A delimitation commission is expected this month and the Supreme Court hears a challenge in January. The cross-voting fallout is now splitting the Congress-RJD alliance in Bihar.
+
+On Israel's next government: Eisenkot leads a minority government that depends on Arab-led parties abstaining. Its first weeks have brought a 7 October inquiry and warmer ties with Morocco and the EU, but also approval of 3,028 settler homes and an Israeli shell that killed four UN peacekeepers in Syria.
+
+Apple closed at 326.57, down 0.3 percent.
+
+Alphabet closed at 266.00, up 1.3 percent.
+
+DBS Group closed at 60.80, down 0.4 percent.
+
+In Apple: Epic says Apple held back hundreds of relevant documents in the link-out fight. Brazil signs a 5 per cent digital services tax that covers App Store commissions. Vision Pro appears to be selling out its last stock with no restock planned.
+
+In Singapore: Chan Brothers breach exposes passport details of about 80,000 customers. Singapore police tips help Meta remove 21,700 scam accounts. PM Wong makes the first Singapore leader's visit to Ottawa since 1995.
+
+In India: India and the EU sign their free trade agreement after two decades of talks. Chinakuri mine death toll reaches 18 as the Army joins the rescue. Bihar Congress moves to end its alliance with the RJD.
+
+In World: Israeli shell kills four Nepalese UN peacekeepers in southern Syria. The UN looks set to go leaderless when Guterres leaves. US Supreme Court will review Trump's US$83 million Carroll defamation verdict.
+
+Today's explainer, Why four US states say frontier AI is like storing explosives. Most injury law asks whether someone was careless. A centuries-old exception, called strict liability for abnormally dangerous activities, skips that question. If you blast rock with dynamite or store toxic waste, you pay for the harm it causes even if you took every precaution, because the activity itself carries a risk that care cannot remove. On Wednesday the attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire used that idea against ten AI developers, including OpenAI, Anthropic, Google and Meta and China's DeepSeek, Alibaba and Moonshot. Their twist is to ask a court to act before any harm happens, arguing the possible damage is so severe that waiting is not reasonable. They want development of the riskiest models paused until independent checks exist, and they add negligence, public nuisance and child privacy claims. Why it matters: it turns AI governance from a fight over new laws into a test of old ones. If judges accept the framing, safety teams, testing records and incident disclosures become legal evidence. The takeaway: for AI risk, courts may move before legislatures do.
+
+In AI worldwide: Google launches Titanium, a frontier model built for cyber defence. ByteDance ships Seedance 2.6 video and a new 3D model. Cyera raises US$1 billion to police what AI agents do with data.
+
+That's the brief. Links are in the email.

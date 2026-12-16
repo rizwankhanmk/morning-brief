@@ -1,0 +1,158 @@
+MORNING BRIEF, Thursday, 17 December 2026
+
+🌧️ Singapore: 30° / 25°
+🌤️ Navi Mumbai: 32° / 20°
+
+India and the EU finally sign their trade pact, an Israeli shell kills four UN peacekeepers in Syria, and Chan Brothers becomes the latest Singapore firm to leak passport data.
+Today: BTS opens its sold-out National Stadium run tonight, PM Wong wraps up his Ottawa visit with Mark Carney, and Andy Burnham unveils his 10-year Plan for Britain.
+
+STILL DEVELOPING
+Nvidia after Huang's return (day 24): Huang remains CEO on a US$1 salary after apologising to Congress. Nvidia has paused sales of four China chips, its shares are about half their peak, and attorneys general in New York and California are now examining what the board knew and whether investors were misled.
+India's delimitation bill (day 22): The amendment and two companion laws are in force, redrawing seats with a one-third quota for women from 2029. A delimitation commission is expected this month and the Supreme Court hears a challenge in January. The cross-voting fallout is now splitting the Congress-RJD alliance in Bihar.
+Israel's next government (day 12): Eisenkot leads a minority government that depends on Arab-led parties abstaining. Its first weeks have brought a 7 October inquiry and warmer ties with Morocco and the EU, but also approval of 3,028 settler homes and an Israeli shell that killed four UN peacekeepers in Syria.
+
+AAPL  US$326.57  -1.11 (-0.34%)
+GOOGL  US$266.00  +3.43 (+1.31%)
+DBS  S$60.80  -0.23 (-0.38%)
+STI  4,759.52  -62.32 (-1.29%)
+S&P 500  6,974.08  +80.62 (+1.17%)
+Latest completed closes via Yahoo Finance: New York, Wednesday 16 December (AAPL, GOOGL, S&P 500) and SGX, Wednesday 16 December (DBS). The STI figure is Tuesday 15 December's close, as Wednesday's had not posted. No earnings dates for your holdings turned up in today's sources.
+
+APPLE
+
+From Apple
+Apple and Micron announced about US$8.5 billion in commitments for memory used in Apple's own 5G modems, made at Micron's Virginia plant from 2028. It will be the first LPDDR5X memory produced in the US. Separately, seven Apple Home Collection accessories built with LG and Schneider Electric, including a smart lock, doorbell and thermostat, went on sale on Wednesday.
+Sources: Apple Newsroom https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
+
+9to5Mac
+
+Epic says Apple held back hundreds of relevant documents in the link-out fight
+A court-ordered sample let Epic check files Apple had labelled irrelevant. Epic says about 10 per cent of the matching documents were relevant, against Apple's claim of under 1 per cent, including App Store profit-and-loss statements and drafts of Apple's 5 to 15 per cent commission proposal.
+Counter-view: Apple argues the agreed search terms were so broad that most hits never mentioned link-outs at all.
+Source: 9to5Mac — https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/
+
+Brazil signs a 5 per cent digital services tax that covers App Store commissions
+Brazil's new CIDE-Digital tax takes effect on 1 April 2027 and applies to groups with at least 750 million euros in global revenue. For Apple it falls on the commission it earns on Brazilian App Store sales, not the full price, and firms employing many local workers can cut the rate by up to 75 per cent.
+Source: 9to5Mac — https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue/
+
+MacRumors
+
+Vision Pro appears to be selling out its last stock with no restock planned
+Bloomberg reports that most US Apple Stores no longer offer the US$3,699 headset for pickup, online orders show January or February delivery, and staff call it a dead product. The pattern mirrors the Mac Pro's quiet wind-down, though visionOS lives on for smart glasses expected as soon as 2027.
+Source: MacRumors — https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/  [Single source]
+
+Older Macs get fixes for more than 200 security flaws
+macOS Tahoe 26.7.4 and Sequoia 15.8.4 patch 205 and 211 vulnerabilities respectively, including an AirPlay bug that could grant root access. None is known to be exploited. The updates matter most for Intel Mac owners, since the current macOS Golden Gate no longer supports Intel chips.
+Source: MacRumors — https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/
+
+SINGAPORE
+
+Chan Brothers breach exposes passport details of about 80,000 customers
+A server run by a third-party provider for the travel agency's booking system was accessed on 10 December. Passport details, emails and phone numbers may be exposed, mostly of Singapore passport holders, but no card or bank data. The PDPC is investigating; music retailer Swee Lee reported a separate breach the same week.
+Source: Straits Times — https://www.straitstimes.com/singapore/chan-brothers-hit-by-data-breach-pdpc-probing-incident-which-potentially-exposed-customers-details  [Part of: Singapore's run of data breaches]
+
+Singapore police tips help Meta remove 21,700 scam accounts
+Meta took down more than 245,000 Facebook and Instagram accounts tied to Myanmar scam centres in a Bangkok-based operation with police from 13 places. Singapore intelligence flagged 21,700 of them. The effort also cut internet access to 40 scam compounds and froze about S$8.8 million in crypto.
+Source: Straits Times — https://www.straitstimes.com/singapore/meta-shuts-down-245000-suspected-scam-accounts-with-help-from-singapore-police-in-global-operation
+
+PM Wong makes the first Singapore leader's visit to Ottawa since 1995
+Lawrence Wong and Mark Carney are exchanging an economic partnership framework and a joint statement on supply chains, plus deals on sustainable finance and quantum technology. Canada's small modular reactors are a quiet subtext as Singapore weighs nuclear power. Wong goes on leave from 18 to 22 December.
+Source: Straits Times — https://www.straitstimes.com/singapore/politics/spore-canada-to-strengthen-economic-ties-during-pm-wong-visit-to-ottawa
+
+New private home sales rise 19 per cent in November without a single launch
+Developers sold 388 units, mostly outside the core central region, led by Thomson Reserve with 126 units at a median of about S$2,850 per square foot. For 2026 as a whole, more new homes are set to be sold than launched for the first time since 2022.
+Source: CNA — https://www.channelnewsasia.com/singapore/new-private-home-sales-rise-194-in-november-despite-no-new-launches-6719686
+
+INDIA
+
+India and the EU sign their free trade agreement after two decades of talks
+Signed in Brussels with Modi, Costa and von der Leyen present, the pact cuts tariffs on 99 per cent of Indian exports to the EU and over 97 per cent of EU goods going to India. Brussels expects up to four billion euros a year in tariff savings for its exporters.
+Source: The Hindu — https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece
+
+Chinakuri mine death toll reaches 18 as the Army joins the rescue
+Rescuers found 10 more bodies inside the Eastern Coalfields colliery near Asansol, where a suspected methane blast struck on Sunday. Families confronted the district magistrate over missing information. The state and Coal India will pay about 97 lakh rupees to each bereaved family, on top of the PM's relief fund.
+Source: The Hindu — https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece  [Part of: Bengal's Chinakuri mine blast]
+
+Bihar Congress moves to end its alliance with the RJD
+State Congress leaders passed a resolution to quit the partnership after three of the RJD's four MPs allegedly cross-voted for the delimitation amendment. The resolution now sits with the party's leadership. Tej Pratap Yadav publicly urged his brother Tejashwi to save the alliance through dialogue.
+Source: The Hindu — https://www.thehindu.com/news/national/bihar/not-to-be-disheartened-discouraged-resolve-all-differences-through-dialogue-tej-pratap-to-tejashwi-yadav/article71822659.ece  [Part of: India's delimitation bill]
+
+Brazil refuses to back the G20 declaration, breaking a long consensus habit
+Brazil objected to the dropped climate language, text it saw as endorsing US tariffs and South Africa's exclusion. India's former sherpa Amitabh Kant said that breaks G20 tradition and contrasted it with Delhi's 2023 consensus, while the foreign secretary cast Modi as the Global South's clearest voice.
+Source: Indian Express — https://indianexpress.com/article/india/modi-global-souths-clearest-voice-at-g20-says-misri-kant-flags-missing-consensus-11009181/  [Part of: Trump's G20 in Miami]
+
+WORLD
+
+Israeli shell kills four Nepalese UN peacekeepers in southern Syria
+The army says an artillery round fired in its self-declared security zone inadvertently hit a UN post, also wounding 10 staff. Prime Minister Eisenkot ordered an investigation. On the same day his government let the planning council approve 3,028 settler homes, its first settlement expansion.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria  [Part of: Israel's next government]
+
+The UN looks set to go leaderless when Guterres leaves
+No candidate won nine votes without a veto in Wednesday's Security Council straw poll. The UK still blocks the UAE's Lana Nusseibeh over Sudan, while the US and Russia oppose Costa Rica's Rebeca Grynspan. A caretaker would be the first since 1961.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures
+
+US Supreme Court will review Trump's US$83 million Carroll defamation verdict
+The justice department argues Trump was a federal employee when he called E Jean Carroll a liar in 2019, so the government, not he, should have been sued. The separate 2023 abuse verdict is final and paid. Trump's lawyers call both cases hoaxes.
+Source: BBC News — https://www.bbc.co.uk/news/articles/c52e8997z3zwo
+
+Australia urges calm as cyber-attacks disrupt supermarkets
+More than 30 Australian organisations and agencies have been hit by a wave of cyber-attacks in recent weeks, leaving some goods patchy in stores. The industry minister told people to shop normally and said Australia is not advising a UK-style stockpile of food and essentials.
+Source: The Guardian — https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb  [Single source]
+
+EXPLAINER
+
+Why four US states say frontier AI is like storing explosives
+Most injury law asks whether someone was careless. A centuries-old exception, called strict liability for abnormally dangerous activities, skips that question. If you blast rock with dynamite or store toxic waste, you pay for the harm it causes even if you took every precaution, because the activity itself carries a risk that care cannot remove.
+On Wednesday the attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire used that idea against ten AI developers, including OpenAI, Anthropic, Google and Meta and China's DeepSeek, Alibaba and Moonshot. Their twist is to ask a court to act before any harm happens, arguing the possible damage is so severe that waiting is not reasonable. They want development of the riskiest models paused until independent checks exist, and they add negligence, public nuisance and child privacy claims.
+Why it matters: it turns AI governance from a fight over new laws into a test of old ones. If judges accept the framing, safety teams, testing records and incident disclosures become legal evidence. The takeaway: for AI risk, courts may move before legislatures do.
+Sources: TechCrunch https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/; The Verge https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity
+
+AI IN SINGAPORE
+
+Singapore's Silicon Box is teaming up with Taiwan's UMC to scale panel-level chip packaging for AI from its Singapore plant, after shipping two billion units since 2023. Running AI here is getting dearer: Microsoft will raise Azure prices in Singapore by 8 per cent from 1 February. And analysts question whether Sea's planned 40MW Jurong Island data centre will find enough local demand.
+Sources: Business Times https://www.businesstimes.com.sg/startups-tech/technology/singapores-silicon-box-teams-taiwans-umc-advance-panel-level-packaging-solutions; Tech in Asia https://www.techinasia.com/news/microsoft-hike-azure-prices-17-europe-asia; Tech in Asia https://www.techinasia.com/can-singapore-keep-seas-gpus-busy
+
+AI WORLDWIDE
+
+Models and products
+
+Google launches Titanium, a frontier model built for cyber defence
+Titanium covers seven security jobs, from finding and exploiting bugs to reverse engineering malware, and goes only to vetted partners. Google says five research groups used it to find more than 100 zero-day flaws in 48 hours, and claims it beats OpenAI's and Anthropic's cyber models on several benchmarks.
+Source: TechCrunch — https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/
+
+ByteDance ships Seedance 2.6 video and a new 3D model
+Volcano Engine, ByteDance's cloud arm with nearly half of China's model-as-a-service market, released Seedance 2.6 in full and Flash versions, Seed3D 3.0 and Seed 2.2 turbo, and previewed a world model. It says Seedance 3.0 is coming soon, keeping pressure on Kling and Google in AI video.
+Source: Tech in Asia — https://www.techinasia.com/news/bytedance-debuts-seedance-26-ai-models
+
+Money
+
+Cyera raises US$1 billion to police what AI agents do with data
+The New York firm founded by Unit 8200 veterans is now valued at US$20 billion, up from US$12 billion in June. Its Omni platform decides in real time whether an agent may act on a piece of data. Cyberstarts led the round with Goldman Sachs, Sequoia and Blackstone.
+Source: TechCrunch — https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/
+
+China's AI investment quadruples and overtakes the EU
+Investment in China's AI and software sector reached US$34.6 billion in the first eight months of 2026, more than four times last year's pace and ahead of the EU's US$20.2 billion, according to an index built on S&P Global data. The US recorded US$662.2 billion over the same period.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital  [Single source]
+
+STMicroelectronics wins a multibillion-dollar AWS deal for data centre lasers
+The European chipmaker will supply indium phosphide lasers for optical links in Amazon's AI data centres, challenging Coherent and Lumentum. Amazon gets warrants for another 1.5 per cent stake worth about US$555 million, and ST will spend over US$250 million at its Tours plant in France.
+Source: Tech in Asia — https://www.techinasia.com/news/stmicroelectronics-inks-multibillion-aws-laser-chip-deal
+
+Policy and chips
+
+Google pays US$1 billion and lets schools switch AI off in Search
+Settling FTC claims that it rolled Gemini out to under-13s without parental consent, Google will let schools and parents use Search without AI Overviews or AI Mode. It is the largest children's privacy settlement on record, and reverses Google's November claim that AI could not be separated from Search.
+For you: For your GOOGL shares, the fine is small; the precedent that regulators can make AI optional in Search matters more.
+Source: TechCrunch — https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
+
+ByteDance bought US$4 billion of servers in Southeast Asia from Inspur-linked firms
+Reuters found the shipments, about 40 per cent of ByteDance's US$11 billion in regional server imports, came mainly in 2024 and 2025 from firms including Singapore-based Kaytus, ultimately controlled by blacklisted Inspur. ByteDance says it follows the law; analysts see possible enforcement gaps.
+For you: Another Singapore-registered company sits in a US chip-control story, the kind of exposure Singapore has been working with Washington to close.
+Counter-view: Analysts note the blacklist does not automatically cover Inspur affiliates and the data shows no proof of violations.
+Source: Tech in Asia — https://www.techinasia.com/news/bytedance-received-4b-servers-inspurlinked-firms
+
+New York's attorney general probes what Nvidia's board knew about Huang
+Letitia James opened an inquiry last month into what Nvidia's directors and executives knew of Jensen Huang's affairs, including with a Megaspeed executive US officials linked to Chinese intelligence. California has already subpoenaed Nvidia over whether investors were misled about China risks.
+Source: Al Jazeera — https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair  [Part of: Nvidia after Huang's return]
+
+Built by your morning-brief agent at 7:19am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.
