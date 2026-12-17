@@ -1,0 +1,35 @@
+Good morning. This is your brief for Friday, 18 December 2026.
+
+Weather: Singapore 32 and 24 degrees with rain; Navi Mumbai 33 and 20 degrees with partly cloudy.
+
+Washington turns its Nvidia questions on its own commerce secretary, who now wants smuggled chips to switch themselves off, Congress overrides Trump on the Epstein files, and Drinkies.sg joins Singapore's lengthening list of data breaches.
+
+Today, BTS continues its four-night run at the National Stadium, rescuers keep pushing toward 26 miners still trapped at Chinakuri, and India's Parliament readies six bills for Monday's winter session.
+
+On Nvidia after Huang's return: Huang remains CEO on a US$1 salary while New York's attorney general examines the board. Senators now want Nvidia's chairman and three directors to testify publicly in January, and Commerce Secretary Lutnick says a rule due within a month will force restricted chips to shut down in China.
+
+On Israel's next government: Eisenkot leads a minority government that depends on Arab-led parties abstaining. It has opened a 7 October inquiry and warmed ties with Morocco, the EU and Ukraine, but faces UN demands to leave Syria's buffer zone after an Israeli shell killed four Nepalese peacekeepers.
+
+On Singapore's run of data breaches: Singapore's run of breaches since late October now includes Drinkies.sg, where about 38,000 people may be affected, and Robinsons through its loyalty vendor Yotpo. Changi's 1.7 million passport records remain the largest. Many recent leaks came through third-party providers, and the PDPC is following up each one.
+
+Apple closed at 328.73, up 0.7 percent.
+
+Alphabet closed at 279.92, up 5.2 percent.
+
+DBS Group closed at 59.56, down 2.0 percent.
+
+In The week in five: Nvidia's scandal reached Washington's own rule-makers. Singapore's data breaches kept coming, often through vendors. India closed two trade deals in one week.
+
+In Apple: iOS 27.4 public beta adds photo search to Safari. iFixit gives the new iPad mini a 5 out of 10 for repairs. Apple opens Self Service Repair to customers in India.
+
+In Singapore: Drinkies.sg breach may affect about 38,000 people. Mastermind jailed for hijacking Singpass accounts through ICA's address service. NSF who deserted to fight for Ukraine gets three and a half years' jail.
+
+In India: Two Indian sailors missing after a tanker is attacked off Djibouti. Zelenskyy tells Modi that Russia is blocking India's Black Sea plan. Six bills listed for Parliament's winter session from 21 December.
+
+In World: Congress overrides Trump's veto on the Epstein files bill. Iran strikes at least eight tankers in a day, the most since the war began. Burnham's 10-year plan would abolish the House of Lords.
+
+Today's explainer, What it would take for a chip to switch itself off in China. Export controls usually work on paper. A licence says who may buy a chip, and officials audit buyers after the fact. Commerce Secretary Lutnick's plan moves enforcement into the chip: it, or the software running it, would need to know roughly where it is and stop working if it lands somewhere banned. A GPU has no GPS receiver, so the likely method is timing. The chip answers a cryptographic challenge from trusted servers, and because signals cannot travel faster than light, a quick reply proves it sits within a certain distance of that server. Add a licence that must be renewed online every few weeks, and a chip that goes quiet or answers too slowly can be shut off. Nvidia's Fleet Intelligence software already reports where cloud hardware sits, but leaves enforcement to auditors. Why it matters: the hard parts are false positives on hardware worth tens of thousands of dollars, relays that fake closeness, and foreign buyers wary of an off switch someone else holds. The takeaway: a kill switch swaps a paperwork problem for a trust problem, and data centre hubs like Singapore sit in the middle of it.
+
+In AI worldwide: Mistral releases two small open models aimed at Chinese rivals. Claude can now take on tasks and draft replies by voice. Viral clips claim OpenAI's new model can read lips and guess PINs.
+
+That's the brief. Links are in the email.

@@ -1,0 +1,411 @@
+{
+  "date": "2026-12-18",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 32,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "partly-cloudy",
+      "high": 33,
+      "low": 20
+    }
+  ],
+  "lede": "Washington turns its Nvidia questions on its own commerce secretary, who now wants smuggled chips to switch themselves off, Congress overrides Trump on the Epstein files, and Drinkies.sg joins Singapore's lengthening list of data breaches.",
+  "today": "BTS continues its four-night run at the National Stadium, rescuers keep pushing toward 26 miners still trapped at Chinakuri, and India's Parliament readies six bills for Monday's winter session.",
+  "threads": [
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "started": "2026-11-24",
+      "last": "2026-12-18",
+      "status": "Huang remains CEO on a US$1 salary while New York's attorney general examines the board. Senators now want Nvidia's chairman and three directors to testify publicly in January, and Commerce Secretary Lutnick says a rule due within a month will force restricted chips to shut down in China."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "started": "2026-11-26",
+      "last": "2026-12-17",
+      "status": "The amendment and two companion laws are in force, redrawing seats with a one-third quota for women from 2029. A delimitation commission is expected this month and the Supreme Court hears a challenge in January. The cross-voting fallout is now splitting the Congress-RJD alliance in Bihar."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-18",
+      "status": "Eisenkot leads a minority government that depends on Arab-led parties abstaining. It has opened a 7 October inquiry and warmed ties with Morocco, the EU and Ukraine, but faces UN demands to leave Syria's buffer zone after an Israeli shell killed four Nepalese peacekeepers."
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-18",
+      "status": "Singapore's run of breaches since late October now includes Drinkies.sg, where about 38,000 people may be affected, and Robinsons through its loyalty vendor Yotpo. Changi's 1.7 million passport records remain the largest. Many recent leaks came through third-party providers, and the PDPC is following up each one."
+    },
+    {
+      "id": "serbia-blast",
+      "title": "Serbia's factory explosion",
+      "started": "2026-12-13",
+      "last": "2026-12-14",
+      "status": "Blasts at the state-owned Prva Iskra explosives plant in Barič have killed 14 and injured more than 1,700. Over 6,000 residents are displaced, fires still burn, the cause is unknown and special prosecutors are investigating. Serbia is in three days of mourning."
+    },
+    {
+      "id": "g20-miami",
+      "title": "Trump's G20 in Miami",
+      "started": "2026-12-14",
+      "last": "2026-12-18",
+      "status": "The Miami summit ended with a declaration that omits Ukraine and climate language and lacks Brazil's endorsement. India's interim trade deal with the US, agreed on the sidelines, leaves about 30 per cent of its US exports facing an extra 17 per cent tariff, by New Delhi's count."
+    },
+    {
+      "id": "asansol-mine",
+      "title": "Bengal's Chinakuri mine blast",
+      "started": "2026-12-16",
+      "last": "2026-12-18",
+      "status": "The 13 December methane blast at Eastern Coalfields' Chinakuri colliery has killed 36 miners, with about 26 still missing behind 720 metres of gas-filled tunnel. Police want two directors of the private operator, and the coal ministry has ordered a safety audit of every mine in India."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 328.73,
+      "change": 2.16,
+      "change_pct": 0.66
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 279.92,
+      "change": 13.92,
+      "change_pct": 5.23
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 59.56,
+      "change": -1.24,
+      "change_pct": -2.04
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4687.85,
+      "change": -66.95,
+      "change_pct": -1.41
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7196.6,
+      "change": 222.52,
+      "change_pct": 3.19
+    }
+  ],
+  "stocks_note": "Latest completed closes via Yahoo Finance: New York, Thursday 17 December (AAPL, GOOGL, S&P 500) and SGX, Thursday 17 December (DBS, STI). Alphabet rose 5.2 per cent and the S&P 500 3.2 per cent; today's sources did not say why. No earnings dates for your holdings turned up.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h"
+  ],
+  "sections": [
+    {
+      "title": "The week in five",
+      "subtitle": "Fridays: the five stories that mattered this week",
+      "items": [
+        {
+          "headline": "Nvidia's scandal reached Washington's own rule-makers",
+          "summary": "Huang stays CEO on a US$1 salary, Nvidia has halted four China chip models and New York's attorney general is examining the board. On Thursday senators grilled Commerce Secretary Lutnick over delays in blacklisting Megaspeed and asked Nvidia's chairman and three directors to testify publicly in January, with subpoenas if they refuse.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "thread": "nvidia-huang"
+        },
+        {
+          "headline": "Singapore's data breaches kept coming, often through vendors",
+          "summary": "After Changi's 1.7 million passport records, Parking.sg, Koufu, Chan Brothers, Swee Lee, Drinkies.sg and now Robinsons have reported leaks, many through third-party providers such as Robinsons' loyalty vendor Yotpo. The PDPC is following up each case, and firms are warning customers to expect phishing that uses the stolen details.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/data-breach-at-robinsons-loyalty-vendor-yotpo-hits-customer-details-no-payment-data-affected",
+          "thread": "sg-data-breaches"
+        },
+        {
+          "headline": "India closed two trade deals in one week",
+          "summary": "India and the EU signed their free trade agreement in Brussels after two decades of talks, and India and the US settled an interim deal on the sidelines of the Miami G20. India's commerce secretary now says about 30 per cent of exports to the US will face the extra 17 per cent tariff, and more than half none.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/only-30-exports-to-face-17-additional-us-tariff-comm-secretary-rajesh-agrawal/articleshow/136833048.cms",
+          "thread": "g20-miami",
+          "confidence": "unverified"
+        },
+        {
+          "headline": "Eisenkot's first week brought diplomacy and a deadly mistake",
+          "summary": "Israel's new minority government opened a 7 October inquiry and warmed ties with Morocco and the EU. Then an Israeli shell killed four Nepalese UN peacekeepers in Syria; on Thursday the Security Council renewed the UNDOF mission as envoys demanded Israel leave the buffer zone, and Nepal asked for an independent investigation.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed",
+          "thread": "israel-eisenkot"
+        },
+        {
+          "headline": "Bengal's Chinakuri mine toll doubled as rescuers pushed on",
+          "summary": "The death toll at Eastern Coalfields' Chinakuri colliery has reached 36, with about 26 miners still missing after 98 hours and 720 metres of gas-filled tunnel left to clear. Police issued lookout notices for two directors of the private operator, and the coal minister ordered a safety audit of every mine in India.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+          "thread": "asansol-mine"
+        }
+      ]
+    },
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple and Micron signed agreements worth about US$8.5 billion for memory in Apple's own 5G modems, to be made at Micron's Virginia fab from 2028, the first LPDDR5X production in the US. Apple also put all the LG accessories in its Home Collection on sale, and will stream Friday night's MLS Cup final live on Apple TV in over 100 countries",
+        "source": "Apple Newsroom",
+        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "iOS 27.4 public beta adds photo search to Safari",
+              "summary": "Two days after the developer release, Apple opened the first iOS 27.4 public beta. The visible change is a camera button in Safari's address bar that searches Google with a photo you take or pick, and you can add a written question to it. More iPhones can also change how Siri's AI voice sounds.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more/"
+            },
+            {
+              "headline": "iFixit gives the new iPad mini a 5 out of 10 for repairs",
+              "summary": "iFixit's teardown of the A20 Pro iPad mini, launched last month, found standard Phillips screws, display adhesive that peels off cleanly and battery pull tabs, earning a score of 5 out of 10, respectable for an iPad. You still have to remove the screen to reach anything, and affordable spare parts remain scarce.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "Apple opens Self Service Repair to customers in India",
+              "summary": "People in India can now buy genuine Apple parts and tools through Servify to fix select iPhones, iPads, Macs and the Studio Display themselves, such as replacing a cracked screen or a worn battery. Independent repair shops there can also source components under Apple's Genuine Parts Distributor programme without a formal service agreement.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/17/apple-expands-self-service-repair-to-india/"
+            },
+            {
+              "headline": "iPhone XS Max and 6s Plus are now obsolete",
+              "summary": "Apple moved the iPhone XS Max and iPhone 6s Plus to its obsolete list, so Apple stores and authorised providers will no longer repair them or supply parts. Products become obsolete seven years after Apple last distributed them for sale; the smaller XS and 6s stay on the vintage list for now.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "Drinkies.sg breach may affect about 38,000 people",
+          "summary": "Asia Pacific Breweries says someone downloaded data from a cloud store linked to its beer delivery site, possibly including names, partial NRIC numbers, birth dates, addresses and order records, but no bank details or passwords. It spotted the intrusion on 4 December and has told the PDPC, which is seeking more information.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/drinkies-sg-data-breach-asia-pacific-breweries-6722421",
+          "thread": "sg-data-breaches"
+        },
+        {
+          "headline": "Mastermind jailed for hijacking Singpass accounts through ICA's address service",
+          "summary": "Ng Wei Chang, 31, got eight years and nine months for a syndicate that used proxy applications on ICA's online change-of-address service to take over 18 Singpass accounts. They opened companies and loans, drew out CPF money and cost victims over S$660,000. ICA has permanently disabled proxy applications.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/jail-for-mastermind-of-syndicate-that-exploited-loopholes-to-take-over-singpass-accounts"
+        },
+        {
+          "headline": "NSF who deserted to fight for Ukraine gets three and a half years' jail",
+          "summary": "Donovan Liaw, 24, left Singapore in 2022 during national service, signed a three-year contract with Ukraine's armed forces as a medic and fought on the front line until an injury. A military court convicted him of desertion and of abetting war against a country at peace with Singapore.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/nsf-who-went-awol-to-fight-in-russia-ukraine-war-jailed-for-3-years-and-6-months"
+        },
+        {
+          "headline": "MRT reliability holds near its record as the East-West Line passes 5 million train-km",
+          "summary": "The MRT network averaged 3.15 million train-km between delays of over five minutes in the 12 months to November, a third month above 3 million. The East-West Line jumped 50 per cent to 5.05 million, while a single track fault pulled the North-South Line down 20 per cent. No delay lasted over 30 minutes.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/mrt-rail-reliability-november-2026-lta-6722331"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Two Indian sailors missing after a tanker is attacked off Djibouti",
+          "summary": "The Dominica-flagged tanker MT Lilac caught fire after an attack off Djibouti on Wednesday, and two of the 12 Indians aboard are feared missing. The foreign ministry condemned the strike and called for free navigation in the region to be restored, while the Indian navy helps with search and rescue.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/2-indian-sailors-missing-after-attack-on-vessel-off-djibouti-coast/articleshow/136833045.cms"
+        },
+        {
+          "headline": "Zelenskyy tells Modi that Russia is blocking India's Black Sea plan",
+          "summary": "Meeting Modi in Brussels after the India-EU trade pact was signed, Zelenskyy said Russia was blocking an India-backed proposal for safe grain and energy shipping in the Black Sea, and that Modi had invited him to visit India. Modi's own readout mentioned progress in ties but not the invitation.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/zelenskyy-meets-pm-accuses-russia-of-blocking-indias-proposal-eu-stresses-indias-role-in-ending-war/articleshow/136832644.cms"
+        },
+        {
+          "headline": "Six bills listed for Parliament's winter session from 21 December",
+          "summary": "The government will bring six new bills in the session running 21 to 30 December, including three linked GST amendments carrying out the GST Council's October recommendations and an anti-doping amendment that aligns penalties with the revised World Anti-Doping Code. A bill extending special provisions for Delhi's laws is also listed.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/anti-doping-bill-among-6-listed-for-winter-session/articleshow/136833044.cms"
+        },
+        {
+          "headline": "Delhi and Dhaka revive plans for a visit by Tarique Rahman",
+          "summary": "India and Bangladesh are again exploring a visit by Prime Minister Tarique Rahman early next year, after a planned November trip fell through. Sheikh Hasina's presence in India and last week's lapse of the Ganga water treaty still strain ties, but Dhaka's foreign affairs minister noticeably softened his tone on Thursday.",
+          "source": "Indian Express",
+          "url": "https://indianexpress.com/article/india/bangladesh-prime-minister-tarique-rahman-visit-to-india-11010623/"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Congress overrides Trump's veto on the Epstein files bill",
+          "summary": "The House voted 415 to 5 and the Senate 98 to 1 to override Trump's veto of the Epstein Files Transparency Act II, the first override of his second term. The law lets victims, lawmakers and states sue the Justice Department over withheld or redacted files, and one survivor sued straight away.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+        },
+        {
+          "headline": "Iran strikes at least eight tankers in a day, the most since the war began",
+          "summary": "Maritime security sources told Reuters that Iran hit at least eight tankers in 24 hours, six carrying crude, in response to the US blockade of its oil. Ships were struck near Basra, off Fujairah and east of Saudi Arabia's Ras al-Khafji, where the Mulberry, run by a Singapore-based company, has three sailors missing.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+        },
+        {
+          "headline": "Burnham's 10-year plan would abolish the House of Lords",
+          "summary": "The British prime minister's 206-page plan would replace the Lords with an elected senate of the nations and regions, create a free national care service, cap long-distance peak rail fares and put £60 billion into council housing. Buckingham Palace, unusually, said it is discussing the practicalities with ministers.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace"
+        },
+        {
+          "headline": "More people left the US than arrived, for the first time since 1930",
+          "summary": "The Census Bureau says net international migration was minus 28,344 in the year to July, so births alone grew the population by 0.15 per cent to about 342.3 million. Seventeen states and Washington DC lost residents, the most since 1945. The White House presents lower immigration as a policy success.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "What it would take for a chip to switch itself off in China",
+        "summary": "Export controls usually work on paper. A licence says who may buy a chip, and officials audit buyers after the fact. Commerce Secretary Lutnick's plan moves enforcement into the chip: it, or the software running it, would need to know roughly where it is and stop working if it lands somewhere banned.\nA GPU has no GPS receiver, so the likely method is timing. The chip answers a cryptographic challenge from trusted servers, and because signals cannot travel faster than light, a quick reply proves it sits within a certain distance of that server. Add a licence that must be renewed online every few weeks, and a chip that goes quiet or answers too slowly can be shut off. Nvidia's Fleet Intelligence software already reports where cloud hardware sits, but leaves enforcement to auditors.\nWhy it matters: the hard parts are false positives on hardware worth tens of thousands of dollars, relays that fake closeness, and foreign buyers wary of an off switch someone else holds. The takeaway: a kill switch swaps a paperwork problem for a trust problem, and data centre hubs like Singapore sit in the middle of it.",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "LionsBot, the Singapore maker of cleaning robots used at Changi Airport, raised US$84.4 million from Germany's Freudenberg to build more machines and work on humanoids, with a US listing in view around end-2027. More than 50 robots will be trialled at Punggol Digital District from early 2027. And SpaceX has opened a Singapore office, listing 23 roles including AI engineering.",
+        "sources": [
+          {
+            "name": "Business Times",
+            "url": "https://www.businesstimes.com.sg/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push"
+          },
+          {
+            "name": "Tech in Asia",
+            "url": "https://www.techinasia.com/news/singapore-to-test-50-plus-robots-in-punggol-from-2027"
+          },
+          {
+            "name": "Vulcan Post",
+            "url": "https://vulcanpost.com/914721/spacex-singapore-job-postings/"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "Mistral releases two small open models aimed at Chinese rivals",
+              "summary": "France's Mistral launched Mistral Nano and Flash 5, open-weight models trained with Nvidia. It says Flash 5 matches DeepSeek's V4.1 Flash at 422 billion parameters, seven times smaller than Moonshot's Kimi K3.1, and that Nano runs on a single H100 and rivals Claude Haiku 5.5. The comparisons are Mistral's and Artificial Analysis's.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+            },
+            {
+              "headline": "Claude can now take on tasks and draft replies by voice",
+              "summary": "Anthropic's update lets voice mode start work such as drafting a document or updating a spreadsheet while you keep talking, adds dictation into other apps on Mac, Windows and Linux, and a Quick Write feature for replies. Dictation covers 60 languages and works on the free plan; live translation is in beta.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+            },
+            {
+              "headline": "Viral clips claim OpenAI's new model can read lips and guess PINs",
+              "summary": "Days after GPT-6.3 Astra's release, social media filled with clips of it supposedly lip-reading, rebuilding shredded documents and guessing passwords from video. The Verge's own tests gave mixed results: many clips are unverifiable and some were taken down, but some feats held up, pointing to real privacy risks.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "Anthropic in early talks to raise about US$17 billion for Nvidia chips",
+              "summary": "Bloomberg reports that Goldman Sachs, Apollo and Blackstone are discussing financing of about US$17 billion that Anthropic would use to buy Nvidia chips. The talks are at an early stage, and the size and structure could still change. Amazon and Google are already Anthropic's biggest backers.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/anthropic-early-talks-raise-17b-nvidia-chips",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "Databricks raises US$4 billion at a US$236 billion valuation",
+              "summary": "TPG led the round, with Clearlake, JP Morgan Asset Management and T. Rowe Price clients as co-leads. Databricks says its annualised revenue passed US$8 billion in the third quarter, growing over 70 per cent, and the money will fund Genie, its agent for enterprise work, and an open-sourced Unity Ontology layer.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/databricks-raises-4b-236b-valuation-tpgled"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "Lutnick says chips smuggled into China will have to shut themselves off",
+              "summary": "At a Senate Banking hearing over Nvidia chips reaching China, the US commerce secretary said a rule due within about a month would make chipmakers build location tracking into their software, so restricted chips stop working in China. Senators also pressed him on why Commerce delayed blacklisting Singapore's Megaspeed.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+              "thread": "nvidia-huang",
+              "why": "A location kill switch would make Singapore's data centres, already scrutinised over Megaspeed, an early test of how chips are tracked abroad.",
+              "counter": "TechCrunch notes that a false positive on a chip worth tens of thousands of dollars would be costly, and that tracking is a long way from reliable bricking."
+            },
+            {
+              "headline": "EU fines TikTok a record €1.91 billion over addictive design",
+              "summary": "The European Commission says TikTok breached the Digital Services Act by neglecting the harm of infinite scroll, autoplay and other features that encourage compulsive use, and by failing to assess risks to users' wellbeing. It is the largest penalty under the law so far, and TikTok says it will appeal.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design"
+            },
+            {
+              "headline": "China's Hygon pitches a new GPU for 10-trillion-parameter training",
+              "summary": "Hygon Information Technology unveiled its DCU-4G processor and is betting that compatibility with mainstream AI software will let Chinese labs train models toward 10 trillion parameters on home-grown chips. An executive said domestic training is already a fact, as US curbs, now including overseas cloud access, push developers off foreign hardware.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push",
+              "confidence": "single-source"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
