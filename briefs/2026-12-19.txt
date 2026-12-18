@@ -1,0 +1,127 @@
+MORNING BRIEF, Saturday, 19 December 2026
+
+🌧️ Singapore: 29° / 24°
+🌤️ Navi Mumbai: 34° / 20°
+
+MyRepublic joins Singapore's run of data breaches, Washington blacklists a Megaspeed unit while Lutnick says DeepSeek was spared for trade talks, and Eisenkot says Israeli troops will stay in Gaza for a very long time.
+Today: BTS plays its third night at the National Stadium, the BJP's national executive meets in Delhi to plan for five state elections, and Eastern Coalfields is due to update the Chinakuri toll.
+
+STILL DEVELOPING
+Nvidia after Huang's return (day 26): Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. Washington has now blacklisted Megaspeed's Indonesian unit, and Lutnick says Megaspeed's former executives face indictment soon.
+Israel's next government (day 14): Eisenkot leads a minority government that depends on Arab-led parties abstaining. He has warmed ties with Morocco, the EU and India, but says troops will stay in Gaza for a very long time until Hamas is dismantled, and faces UN demands to leave Syria's buffer zone.
+Singapore's run of data breaches (day 10): Singapore's run of breaches since late October now includes MyRepublic, whose customer support system exposed names, NRIC numbers and contacts, after Drinkies.sg and Robinsons. Changi's 1.7 million passport records remain the largest. Many leaks came through third-party systems, and the PDPC is following up each one.
+
+AAPL  US$337.76  +9.03 (+2.75%)
+GOOGL  US$282.49  +2.57 (+0.92%)
+DBS  S$59.30  -0.26 (-0.44%)
+STI  4,705.43  +17.58 (+0.38%)
+S&P 500  7,301.33  +104.73 (+1.46%)
+Latest completed closes via Yahoo Finance: New York, Friday 18 December (AAPL, GOOGL, S&P 500) and SGX, Friday 18 December (DBS, STI; the STI figure is the last traded level, as Yahoo had not posted a final close). Apple gained 2.7 per cent. No earnings dates for your holdings turned up.
+
+APPLE
+
+From Apple
+Apple's latest Newsroom post, published on 17 December, promoted Friday's MLS Cup final between Vancouver Whitecaps and New England Revolution, streamed live on Apple TV in more than 100 countries and regions. Apple said eight iPhone 18 Pro Max units would film extra angles alongside more than 30 broadcast cameras, and its Sports app carried live line-ups and play-by-play.
+Sources: Apple Newsroom https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/
+
+9to5Mac
+
+The new Health app in iOS 27.3 needs an iPhone 15 Pro or later
+Apple's redesigned Health app, with new Insights and Longevity tabs, educational videos and at-home movement checks, depends on Apple Intelligence. Owners of older iPhones, or anyone who has switched Apple Intelligence off, keep the old app after updating, and the new version launches in only some languages at first.
+Source: 9to5Mac — https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/
+
+MacRumors
+
+Judge cuts Apple's US$110 million patent bill to US$2
+A US judge has wiped out a 2025 jury award of about US$110 million to Spain's TOT Power Control over a 3G patent used in iPhone, iPad and Apple Watch chips. The infringement finding stands, but the judge said the damages rested on speculation about the patent's value, leaving Apple owing just US$2.
+Source: MacRumors — https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/
+
+SINGAPORE
+
+MyRepublic says customers' NRIC numbers were exposed in a breach
+Intruders reached MyRepublic's customer support system on 14 December and saw names, NRIC or FIN numbers, phone numbers and emails of past and present customers. Fewer than 20 people had uploaded documents leaked. No passwords or payment data were taken, and the telco told the PDPC on 17 December. It was also breached in 2021.
+Source: Straits Times — https://www.straitstimes.com/singapore/personal-info-of-some-myrepublic-customers-accessed-in-security-breach  [Part of: Singapore's run of data breaches]
+
+Instarem will close its consumer business and the Amaze card by 31 January
+Nium is shutting Instarem's consumer side, including the Amaze multi-currency travel card and remittances, weeks after a 2 December cyber incident froze the service. Nearly 30,000 customers have been refunded through PayNow so far. The app is now view-only, and business clients move to Nium's own SME platform without re-applying.
+Source: Straits Times — https://www.straitstimes.com/singapore/instarem-to-shutter-consumer-business-amaze-card-programme-by-end-jan-2027
+
+Tax experts say US firms' big Singapore savings do not prove profit shifting
+A US advocacy group says ten American multinationals, led by Micron at US$6 billion and Apple at US$2.7 billion, saved nearly US$11 billion in tax in Singapore. Officials and tax experts told CNA that real operations sit behind the numbers, and that Singapore's new 15 per cent top-up tax already applies to large groups.
+Counter-view: The advocacy group behind the list argues Singapore is now the top destination for shifted profits among major US companies.
+Source: CNA — https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341
+
+INDIA
+
+Chinakuri mine toll reaches 42 as families are offered ₹99 lakh each
+Rescuers have now found 42 dead at the Chinakuri No. 3 colliery, with about 20 miners still feared trapped. Each family will get ₹99 lakh from Eastern Coalfields, Bengal and the Prime Minister's fund. Trinamool MPs say the private operator should have been barred from bidding because of an earlier debarment.
+Source: The Hindu — https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece  [Part of: Bengal's Chinakuri mine blast]
+
+Draft rules would keep 13 to 15 year olds away from AI chatbots
+India's child rights commission has proposed barring children aged 13 to 15 from AI chatbots and companions on social and gaming platforms, with safeguards for 16 and 17 year olds, including no romantic role-play. Infinite scroll and autoplay would be off by default. Comments close on 20 January, and MeitY decides whether to make it binding.
+Source: Times of India — https://timesofindia.indiatimes.com/india/curbs-proposed-on-use-of-ai-chatbots-by-children-its-up-to-meity-to-take-call/articleshow/136862893.cms
+
+Supreme Court says no full toll on broken or unfinished highways
+The Supreme Court ruled that charging full tolls on highways that are unfinished, broken or poorly kept breaches drivers' rights, because no service is being given. It upheld a 20 per cent toll at two Jammu plazas until the Lakhanpur to Udhampur road is complete, and told NHAI to put welfare before revenue.
+Source: Times of India — https://timesofindia.indiatimes.com/india/no-toll-can-be-collected-if-road-is-unfinished-broken-supreme-court/articleshow/136862894.cms
+
+WORLD
+
+UN gives Lebanon's peacekeepers a year to wind down
+The Security Council adopted a French resolution letting UNIFIL keep doing some work, such as de-mining, during a phased one-year withdrawal after its mandate ends on 31 December. About 7,500 troops from 45 countries are deployed. Lebanon wanted a longer stay, fearing a security vacuum, while the US and Israel opposed one.
+Source: BBC News — https://www.bbc.co.uk/news/articles/c65y1yde4ke1o
+
+Eisenkot says Israeli troops will stay in Gaza for a very long time
+Touring the Gaza border, Israel's new prime minister said the war's goal of dismantling Hamas and Islamic Jihad has not been met, so the deployment will not end soon. He wants Hamas's capabilities destroyed within 18 months and said foreign forces will not do it. An Israeli strike killed two children in Gaza City on Friday.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot  [Part of: Israel's next government]
+
+Mangione is sentenced to more than 35 years for killing a health insurance chief
+A New York federal judge sentenced Luigi Mangione to 35 years and five supervised years for stalking and killing UnitedHealthcare's Brian Thompson in 2024. Prosecutors and the family wanted life; his lawyers asked for 25 years. Mangione apologised but repeated that US healthcare needs reform. A state murder trial is still pending.
+Source: BBC News — https://www.bbc.co.uk/news/articles/ck1l00re22gyo
+
+EXPLAINER
+
+What annualised recurring revenue measures, and what it hides
+Annualised recurring revenue, or ARR, takes what a business earns from repeat customers over a short recent period and scales it up to a year. If customers paid 2.5 billion yuan in subscription and usage fees last month, ARR is roughly 30 billion yuan. It was built for software subscriptions, where a contract signed this month will very likely be paid again next month, so multiplying is a fair guess at the year ahead.
+Alibaba said this week that ARR from its AI models and services has passed 30 billion yuan, about US$4.47 billion, hitting its target for the financial year three months early. Much of the jump came after it launched HappyWan, a video model that makes 45-second clips; daily revenue from its video models reportedly rose 250 per cent within a week. That is the catch. AI revenue is often usage rather than contracts: people pay per clip or per token, and a burst of curiosity after a launch can fade. Scaling a launch-week spike to twelve months flatters the number.
+The same habit shows up at the top of the market. Analysts at JPMorgan and Wells Fargo now project that Anthropic could earn more than US$1 trillion a year by 2031, assuming it keeps pouring money into compute. Forecasts like that start from today's run rate and stack growth assumptions on top, so any wobble in the base gets multiplied too.
+ARR is still useful. It is quick, it shows direction, and it lets you compare companies of different ages. The questions to ask are which period it was measured over, how much is contracted rather than pay-as-you-go, and how many customers are still paying three months later.
+The takeaway for an AI product role: when someone quotes ARR, ask for retention next to it. A smaller number that customers keep paying is worth more than a big one built on a single good week.
+Sources: South China Morning Post https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target; TechCrunch https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+
+AI IN SINGAPORE
+
+In Ottawa, PM Lawrence Wong said Singapore will use its 2027 ASEAN chairmanship to build a regional "AI Commons", including models that handle Southeast Asian languages, and that Singapore and Canada will swap lessons on using AI in public services. Separately, China's WeRide said its first factory-built right-hand-drive robotaxi will be deployed first in Singapore and Hong Kong.
+Sources: CNA https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516; Straits Times https://www.straitstimes.com/singapore/politics/spore-canada-keen-to-use-tech-and-ai-to-improve-public-services-will-share-lessons; Tech in Asia https://www.techinasia.com/news/chinas-weride-rolls-out-right-hand-drive-robotaxi-for-sg-hk
+
+AI WORLDWIDE
+
+Models and products
+
+ChatGPT's voice mode can now see through your camera
+OpenAI's GPT-Live-1.2 lets ChatGPT voice users show it live video or share their screen and get answers about what it sees, such as a menu or a part. It is the default for paid plans, a lighter Quip version serves free users, and 15 new voices include Indian English and Mandarin. Developers get it by API.
+Source: TechCrunch — https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+
+Anthropic offers grants to test thousands of Claude's biology ideas
+Anthropic says thousands of Claude agents combing public genomics data produced tens of thousands of possible biology findings, published as Claude Conjectures. Scientists can apply for up to US$120,000 in cash plus US$100,000 in credits per conjecture, from a pool of up to US$100 million. Anthropic reports early lab support for four.
+Counter-view: Anthropic itself says some conjectures will prove false and others may already be known to scientists.
+Source: The Verge — https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
+
+Money
+
+Chinese memory chipmaker Rayson jumps 44 per cent in Hong Kong debut
+Rayson Hi-Tech, which makes embedded memory, raised HK$1.01 billion (US$129 million) and closed its first day at HK$313, up 43.6 per cent on the offer price after touching a 53 per cent gain. The retail tranche was 713 times oversubscribed, a sign of how hot China's domestic chip names remain.
+Source: South China Morning Post — https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million
+
+Policy and chips
+
+Lutnick says trade talks stopped Washington blacklisting DeepSeek and CXMT
+Commerce Secretary Howard Lutnick told senators that an inter-agency panel recommended adding DeepSeek and memory maker CXMT to the Entity List, but the trade team under Scott Bessent and Jamieson Greer blocked it while negotiating with Beijing. Banking committee chair Tim Scott called his testimony a blame game and wants more hearings.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist  [Single source]
+
+US blacklists Megaspeed's Indonesian arm among 47 new entities
+Washington added 47 entities to its Entity List, including Megaspeed International Indonesia, a unit of the Singapore cloud firm, over the risk it supplies advanced computing to users of concern. Megaspeed itself was listed last month, and Lutnick says he expects indictments soon against former executives Alice Huang and Kang Wei.
+For you: A Singapore firm's overseas arm is now blacklisted, keeping Singapore's role in chip diversion under US scrutiny just as PM Wong stresses trust.
+Source: Al Jazeera — https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary  [Part of: Nvidia after Huang's return]
+
+Built by your morning-brief agent at 7:18am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.

@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "threads": [
     {
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-18",
-      "status": "Huang remains CEO on a US$1 salary while New York's attorney general examines the board. Senators now want Nvidia's chairman and three directors to testify publicly in January, and Commerce Secretary Lutnick says a rule due within a month will force restricted chips to shut down in China.",
+      "last": "2026-12-19",
+      "status": "Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. Washington has now blacklisted Megaspeed's Indonesian unit, and Lutnick says Megaspeed's former executives face indictment soon.",
       "history": [
         {
           "date": "2026-11-24",
@@ -75,6 +75,10 @@
         {
           "date": "2026-12-18",
           "note": "Lutnick grilled by senators and floats a rule to brick smuggled chips; Nvidia's board asked to testify in January."
+        },
+        {
+          "date": "2026-12-19",
+          "note": "US blacklists Megaspeed's Indonesian unit; Lutnick expects indictments of two former Megaspeed executives."
         }
       ]
     },
@@ -171,8 +175,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-18",
-      "status": "Eisenkot leads a minority government that depends on Arab-led parties abstaining. It has opened a 7 October inquiry and warmed ties with Morocco, the EU and Ukraine, but faces UN demands to leave Syria's buffer zone after an Israeli shell killed four Nepalese peacekeepers.",
+      "last": "2026-12-19",
+      "status": "Eisenkot leads a minority government that depends on Arab-led parties abstaining. He has warmed ties with Morocco, the EU and India, but says troops will stay in Gaza for a very long time until Hamas is dismantled, and faces UN demands to leave Syria's buffer zone.",
       "history": [
         {
           "date": "2026-12-06",
@@ -205,6 +209,10 @@
         {
           "date": "2026-12-18",
           "note": "Security Council renews UNDOF as envoys demand an Israeli withdrawal from southern Syria."
+        },
+        {
+          "date": "2026-12-19",
+          "note": "Eisenkot says troops will stay in Gaza for a very long time; first call with Modi backs FTA talks."
         }
       ]
     },
@@ -212,8 +220,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-18",
-      "status": "Singapore's run of breaches since late October now includes Drinkies.sg, where about 38,000 people may be affected, and Robinsons through its loyalty vendor Yotpo. Changi's 1.7 million passport records remain the largest. Many recent leaks came through third-party providers, and the PDPC is following up each one.",
+      "last": "2026-12-19",
+      "status": "Singapore's run of breaches since late October now includes MyRepublic, whose customer support system exposed names, NRIC numbers and contacts, after Drinkies.sg and Robinsons. Changi's 1.7 million passport records remain the largest. Many leaks came through third-party systems, and the PDPC is following up each one.",
       "history": [
         {
           "date": "2026-12-10",
@@ -246,23 +254,10 @@
         {
           "date": "2026-12-18",
           "note": "Drinkies.sg says about 38,000 people may be affected; Robinsons' loyalty vendor Yotpo is breached."
-        }
-      ]
-    },
-    {
-      "id": "serbia-blast",
-      "title": "Serbia's factory explosion",
-      "started": "2026-12-13",
-      "last": "2026-12-14",
-      "status": "Blasts at the state-owned Prva Iskra explosives plant in Barič have killed 14 and injured more than 1,700. Over 6,000 residents are displaced, fires still burn, the cause is unknown and special prosecutors are investigating. Serbia is in three days of mourning.",
-      "history": [
-        {
-          "date": "2026-12-13",
-          "note": "Explosions destroy the Prva Iskra factory near Belgrade, killing 11 and injuring over 1,700."
         },
         {
-          "date": "2026-12-14",
-          "note": "Death toll rises to 14; more than 6,000 displaced and security raised at defence plants."
+          "date": "2026-12-19",
+          "note": "MyRepublic says a 14 December intrusion exposed customers' NRIC numbers and contact details."
         }
       ]
     },
@@ -299,8 +294,8 @@
       "id": "asansol-mine",
       "title": "Bengal's Chinakuri mine blast",
       "started": "2026-12-16",
-      "last": "2026-12-18",
-      "status": "The 13 December methane blast at Eastern Coalfields' Chinakuri colliery has killed 36 miners, with about 26 still missing behind 720 metres of gas-filled tunnel. Police want two directors of the private operator, and the coal ministry has ordered a safety audit of every mine in India.",
+      "last": "2026-12-19",
+      "status": "The 13 December methane blast at Eastern Coalfields' Chinakuri colliery has killed 42 miners, with about 20 still feared trapped. Families get ₹99 lakh each, and opposition MPs question why the private operator won the contract despite a debarment. A national mine safety audit is under way.",
       "history": [
         {
           "date": "2026-12-16",
@@ -313,6 +308,10 @@
         {
           "date": "2026-12-18",
           "note": "Death toll reaches 36; lookout notices issued for the operator's directors and a national mine safety audit ordered."
+        },
+        {
+          "date": "2026-12-19",
+          "note": "Death toll reaches 42; compensation set at ₹99 lakh per family and the operator's contract questioned."
         }
       ]
     }
@@ -439,6 +438,24 @@
         }
       ],
       "retired": "2026-12-16"
+    },
+    {
+      "id": "serbia-blast",
+      "title": "Serbia's factory explosion",
+      "started": "2026-12-13",
+      "last": "2026-12-14",
+      "status": "Blasts at the state-owned Prva Iskra explosives plant in Barič have killed 14 and injured more than 1,700. Over 6,000 residents are displaced, fires still burn, the cause is unknown and special prosecutors are investigating. Serbia is in three days of mourning.",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "note": "Explosions destroy the Prva Iskra factory near Belgrade, killing 11 and injuring over 1,700."
+        },
+        {
+          "date": "2026-12-14",
+          "note": "Death toll rises to 14; more than 6,000 displaced and security raised at defence plants."
+        }
+      ],
+      "retired": "2026-12-19"
     }
   ]
 }

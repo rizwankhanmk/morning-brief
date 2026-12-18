@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-19",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 29,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "partly-cloudy",
+      "high": 34,
+      "low": 20
+    }
+  ],
+  "lede": "MyRepublic joins Singapore's run of data breaches, Washington blacklists a Megaspeed unit while Lutnick says DeepSeek was spared for trade talks, and Eisenkot says Israeli troops will stay in Gaza for a very long time.",
+  "today": "BTS plays its third night at the National Stadium, the BJP's national executive meets in Delhi to plan for five state elections, and Eastern Coalfields is due to update the Chinakuri toll.",
+  "threads": [
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "started": "2026-11-24",
+      "last": "2026-12-19",
+      "status": "Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. Washington has now blacklisted Megaspeed's Indonesian unit, and Lutnick says Megaspeed's former executives face indictment soon."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "started": "2026-11-26",
+      "last": "2026-12-17",
+      "status": "The amendment and two companion laws are in force, redrawing seats with a one-third quota for women from 2029. A delimitation commission is expected this month and the Supreme Court hears a challenge in January. The cross-voting fallout is now splitting the Congress-RJD alliance in Bihar."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-19",
+      "status": "Eisenkot leads a minority government that depends on Arab-led parties abstaining. He has warmed ties with Morocco, the EU and India, but says troops will stay in Gaza for a very long time until Hamas is dismantled, and faces UN demands to leave Syria's buffer zone."
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-19",
+      "status": "Singapore's run of breaches since late October now includes MyRepublic, whose customer support system exposed names, NRIC numbers and contacts, after Drinkies.sg and Robinsons. Changi's 1.7 million passport records remain the largest. Many leaks came through third-party systems, and the PDPC is following up each one."
+    },
+    {
+      "id": "g20-miami",
+      "title": "Trump's G20 in Miami",
+      "started": "2026-12-14",
+      "last": "2026-12-18",
+      "status": "The Miami summit ended with a declaration that omits Ukraine and climate language and lacks Brazil's endorsement. India's interim trade deal with the US, agreed on the sidelines, leaves about 30 per cent of its US exports facing an extra 17 per cent tariff, by New Delhi's count."
+    },
+    {
+      "id": "asansol-mine",
+      "title": "Bengal's Chinakuri mine blast",
+      "started": "2026-12-16",
+      "last": "2026-12-19",
+      "status": "The 13 December methane blast at Eastern Coalfields' Chinakuri colliery has killed 42 miners, with about 20 still feared trapped. Families get ₹99 lakh each, and opposition MPs question why the private operator won the contract despite a debarment. A national mine safety audit is under way."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 337.76,
+      "change": 9.03,
+      "change_pct": 2.75
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 282.49,
+      "change": 2.57,
+      "change_pct": 0.92
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 59.3,
+      "change": -0.26,
+      "change_pct": -0.44
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4705.43,
+      "change": 17.58,
+      "change_pct": 0.38
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7301.33,
+      "change": 104.73,
+      "change_pct": 1.46
+    }
+  ],
+  "stocks_note": "Latest completed closes via Yahoo Finance: New York, Friday 18 December (AAPL, GOOGL, S&P 500) and SGX, Friday 18 December (DBS, STI; the STI figure is the last traded level, as Yahoo had not posted a final close). Apple gained 2.7 per cent. No earnings dates for your holdings turned up.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h"
+  ],
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's latest Newsroom post, published on 17 December, promoted Friday's MLS Cup final between Vancouver Whitecaps and New England Revolution, streamed live on Apple TV in more than 100 countries and regions. Apple said eight iPhone 18 Pro Max units would film extra angles alongside more than 30 broadcast cameras, and its Sports app carried live line-ups and play-by-play.",
+        "source": "Apple Newsroom",
+        "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "The new Health app in iOS 27.3 needs an iPhone 15 Pro or later",
+              "summary": "Apple's redesigned Health app, with new Insights and Longevity tabs, educational videos and at-home movement checks, depends on Apple Intelligence. Owners of older iPhones, or anyone who has switched Apple Intelligence off, keep the old app after updating, and the new version launches in only some languages at first.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "Judge cuts Apple's US$110 million patent bill to US$2",
+              "summary": "A US judge has wiped out a 2025 jury award of about US$110 million to Spain's TOT Power Control over a 3G patent used in iPhone, iPad and Apple Watch chips. The infringement finding stands, but the judge said the damages rested on speculation about the patent's value, leaving Apple owing just US$2.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "MyRepublic says customers' NRIC numbers were exposed in a breach",
+          "summary": "Intruders reached MyRepublic's customer support system on 14 December and saw names, NRIC or FIN numbers, phone numbers and emails of past and present customers. Fewer than 20 people had uploaded documents leaked. No passwords or payment data were taken, and the telco told the PDPC on 17 December. It was also breached in 2021.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/personal-info-of-some-myrepublic-customers-accessed-in-security-breach",
+          "thread": "sg-data-breaches"
+        },
+        {
+          "headline": "Instarem will close its consumer business and the Amaze card by 31 January",
+          "summary": "Nium is shutting Instarem's consumer side, including the Amaze multi-currency travel card and remittances, weeks after a 2 December cyber incident froze the service. Nearly 30,000 customers have been refunded through PayNow so far. The app is now view-only, and business clients move to Nium's own SME platform without re-applying.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/instarem-to-shutter-consumer-business-amaze-card-programme-by-end-jan-2027"
+        },
+        {
+          "headline": "Tax experts say US firms' big Singapore savings do not prove profit shifting",
+          "summary": "A US advocacy group says ten American multinationals, led by Micron at US$6 billion and Apple at US$2.7 billion, saved nearly US$11 billion in tax in Singapore. Officials and tax experts told CNA that real operations sit behind the numbers, and that Singapore's new 15 per cent top-up tax already applies to large groups.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/us-companies-tax-savings-profit-shifting-6723341",
+          "counter": "The advocacy group behind the list argues Singapore is now the top destination for shifted profits among major US companies."
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Chinakuri mine toll reaches 42 as families are offered ₹99 lakh each",
+          "summary": "Rescuers have now found 42 dead at the Chinakuri No. 3 colliery, with about 20 miners still feared trapped. Each family will get ₹99 lakh from Eastern Coalfields, Bengal and the Prime Minister's fund. Trinamool MPs say the private operator should have been barred from bidding because of an earlier debarment.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+          "thread": "asansol-mine"
+        },
+        {
+          "headline": "Draft rules would keep 13 to 15 year olds away from AI chatbots",
+          "summary": "India's child rights commission has proposed barring children aged 13 to 15 from AI chatbots and companions on social and gaming platforms, with safeguards for 16 and 17 year olds, including no romantic role-play. Infinite scroll and autoplay would be off by default. Comments close on 20 January, and MeitY decides whether to make it binding.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/curbs-proposed-on-use-of-ai-chatbots-by-children-its-up-to-meity-to-take-call/articleshow/136862893.cms"
+        },
+        {
+          "headline": "Supreme Court says no full toll on broken or unfinished highways",
+          "summary": "The Supreme Court ruled that charging full tolls on highways that are unfinished, broken or poorly kept breaches drivers' rights, because no service is being given. It upheld a 20 per cent toll at two Jammu plazas until the Lakhanpur to Udhampur road is complete, and told NHAI to put welfare before revenue.",
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/no-toll-can-be-collected-if-road-is-unfinished-broken-supreme-court/articleshow/136862894.cms"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "UN gives Lebanon's peacekeepers a year to wind down",
+          "summary": "The Security Council adopted a French resolution letting UNIFIL keep doing some work, such as de-mining, during a phased one-year withdrawal after its mandate ends on 31 December. About 7,500 troops from 45 countries are deployed. Lebanon wanted a longer stay, fearing a security vacuum, while the US and Israel opposed one.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o"
+        },
+        {
+          "headline": "Eisenkot says Israeli troops will stay in Gaza for a very long time",
+          "summary": "Touring the Gaza border, Israel's new prime minister said the war's goal of dismantling Hamas and Islamic Jihad has not been met, so the deployment will not end soon. He wants Hamas's capabilities destroyed within 18 months and said foreign forces will not do it. An Israeli strike killed two children in Gaza City on Friday.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
+          "thread": "israel-eisenkot"
+        },
+        {
+          "headline": "Mangione is sentenced to more than 35 years for killing a health insurance chief",
+          "summary": "A New York federal judge sentenced Luigi Mangione to 35 years and five supervised years for stalking and killing UnitedHealthcare's Brian Thompson in 2024. Prosecutors and the family wanted life; his lawyers asked for 25 years. Mangione apologised but repeated that US healthcare needs reform. A state murder trial is still pending.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "What annualised recurring revenue measures, and what it hides",
+        "summary": "Annualised recurring revenue, or ARR, takes what a business earns from repeat customers over a short recent period and scales it up to a year. If customers paid 2.5 billion yuan in subscription and usage fees last month, ARR is roughly 30 billion yuan. It was built for software subscriptions, where a contract signed this month will very likely be paid again next month, so multiplying is a fair guess at the year ahead.\nAlibaba said this week that ARR from its AI models and services has passed 30 billion yuan, about US$4.47 billion, hitting its target for the financial year three months early. Much of the jump came after it launched HappyWan, a video model that makes 45-second clips; daily revenue from its video models reportedly rose 250 per cent within a week. That is the catch. AI revenue is often usage rather than contracts: people pay per clip or per token, and a burst of curiosity after a launch can fade. Scaling a launch-week spike to twelve months flatters the number.\nThe same habit shows up at the top of the market. Analysts at JPMorgan and Wells Fargo now project that Anthropic could earn more than US$1 trillion a year by 2031, assuming it keeps pouring money into compute. Forecasts like that start from today's run rate and stack growth assumptions on top, so any wobble in the base gets multiplied too.\nARR is still useful. It is quick, it shows direction, and it lets you compare companies of different ages. The questions to ask are which period it was measured over, how much is contracted rather than pay-as-you-go, and how many customers are still paying three months later.\nThe takeaway for an AI product role: when someone quotes ARR, ask for retention next to it. A smaller number that customers keep paying is worth more than a big one built on a single good week.",
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "In Ottawa, PM Lawrence Wong said Singapore will use its 2027 ASEAN chairmanship to build a regional \"AI Commons\", including models that handle Southeast Asian languages, and that Singapore and Canada will swap lessons on using AI in public services. Separately, China's WeRide said its first factory-built right-hand-drive robotaxi will be deployed first in Singapore and Hong Kong.",
+        "sources": [
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516"
+          },
+          {
+            "name": "Straits Times",
+            "url": "https://www.straitstimes.com/singapore/politics/spore-canada-keen-to-use-tech-and-ai-to-improve-public-services-will-share-lessons"
+          },
+          {
+            "name": "Tech in Asia",
+            "url": "https://www.techinasia.com/news/chinas-weride-rolls-out-right-hand-drive-robotaxi-for-sg-hk"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "ChatGPT's voice mode can now see through your camera",
+              "summary": "OpenAI's GPT-Live-1.2 lets ChatGPT voice users show it live video or share their screen and get answers about what it sees, such as a menu or a part. It is the default for paid plans, a lighter Quip version serves free users, and 15 new voices include Indian English and Mandarin. Developers get it by API.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+            },
+            {
+              "headline": "Anthropic offers grants to test thousands of Claude's biology ideas",
+              "summary": "Anthropic says thousands of Claude agents combing public genomics data produced tens of thousands of possible biology findings, published as Claude Conjectures. Scientists can apply for up to US$120,000 in cash plus US$100,000 in credits per conjecture, from a pool of up to US$100 million. Anthropic reports early lab support for four.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+              "counter": "Anthropic itself says some conjectures will prove false and others may already be known to scientists."
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "Chinese memory chipmaker Rayson jumps 44 per cent in Hong Kong debut",
+              "summary": "Rayson Hi-Tech, which makes embedded memory, raised HK$1.01 billion (US$129 million) and closed its first day at HK$313, up 43.6 per cent on the offer price after touching a 53 per cent gain. The retail tranche was 713 times oversubscribed, a sign of how hot China's domestic chip names remain.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/business/banking-finance/article/3378556/chinese-chipmaker-rayson-soars-52-hong-kong-debut-after-raising-us129-million"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "Lutnick says trade talks stopped Washington blacklisting DeepSeek and CXMT",
+              "summary": "Commerce Secretary Howard Lutnick told senators that an inter-agency panel recommended adding DeepSeek and memory maker CXMT to the Entity List, but the trade team under Scott Bessent and Jamieson Greer blocked it while negotiating with Beijing. Banking committee chair Tim Scott called his testimony a blame game and wants more hearings.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3378577/rift-erupts-washington-over-decision-spare-chinas-deepseek-cxmt-blacklist",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "US blacklists Megaspeed's Indonesian arm among 47 new entities",
+              "summary": "Washington added 47 entities to its Entity List, including Megaspeed International Indonesia, a unit of the Singapore cloud firm, over the risk it supplies advanced computing to users of concern. Megaspeed itself was listed last month, and Lutnick says he expects indictments soon against former executives Alice Huang and Kang Wei.",
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
+              "thread": "nvidia-huang",
+              "why": "A Singapore firm's overseas arm is now blacklisted, keeping Singapore's role in chip diversion under US scrutiny just as PM Wong stresses trust."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

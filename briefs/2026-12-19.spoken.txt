@@ -1,0 +1,33 @@
+Good morning. This is your brief for Saturday, 19 December 2026.
+
+Weather: Singapore 29 and 24 degrees with rain; Navi Mumbai 34 and 20 degrees with partly cloudy.
+
+MyRepublic joins Singapore's run of data breaches, Washington blacklists a Megaspeed unit while Lutnick says DeepSeek was spared for trade talks, and Eisenkot says Israeli troops will stay in Gaza for a very long time.
+
+Today, BTS plays its third night at the National Stadium, the BJP's national executive meets in Delhi to plan for five state elections, and Eastern Coalfields is due to update the Chinakuri toll.
+
+On Nvidia after Huang's return: Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. Washington has now blacklisted Megaspeed's Indonesian unit, and Lutnick says Megaspeed's former executives face indictment soon.
+
+On Israel's next government: Eisenkot leads a minority government that depends on Arab-led parties abstaining. He has warmed ties with Morocco, the EU and India, but says troops will stay in Gaza for a very long time until Hamas is dismantled, and faces UN demands to leave Syria's buffer zone.
+
+On Singapore's run of data breaches: Singapore's run of breaches since late October now includes MyRepublic, whose customer support system exposed names, NRIC numbers and contacts, after Drinkies.sg and Robinsons. Changi's 1.7 million passport records remain the largest. Many leaks came through third-party systems, and the PDPC is following up each one.
+
+Apple closed at 337.76, up 2.8 percent.
+
+Alphabet closed at 282.49, up 0.9 percent.
+
+DBS Group closed at 59.30, down 0.4 percent.
+
+In Apple: The new Health app in iOS 27.3 needs an iPhone 15 Pro or later. Judge cuts Apple's US$110 million patent bill to US$2.
+
+In Singapore: MyRepublic says customers' NRIC numbers were exposed in a breach. Instarem will close its consumer business and the Amaze card by 31 January. Tax experts say US firms' big Singapore savings do not prove profit shifting.
+
+In India: Chinakuri mine toll reaches 42 as families are offered ₹99 lakh each. Draft rules would keep 13 to 15 year olds away from AI chatbots. Supreme Court says no full toll on broken or unfinished highways.
+
+In World: UN gives Lebanon's peacekeepers a year to wind down. Eisenkot says Israeli troops will stay in Gaza for a very long time. Mangione is sentenced to more than 35 years for killing a health insurance chief.
+
+Today's explainer, What annualised recurring revenue measures, and what it hides. Annualised recurring revenue, or ARR, takes what a business earns from repeat customers over a short recent period and scales it up to a year. If customers paid 2.5 billion yuan in subscription and usage fees last month, ARR is roughly 30 billion yuan. It was built for software subscriptions, where a contract signed this month will very likely be paid again next month, so multiplying is a fair guess at the year ahead. Alibaba said this week that ARR from its AI models and services has passed 30 billion yuan, about US$4.47 billion, hitting its target for the financial year three months early. Much of the jump came after it launched HappyWan, a video model that makes 45-second clips; daily revenue from its video models reportedly rose 250 per cent within a week. That is the catch. AI revenue is often usage rather than contracts: people pay per clip or per token, and a burst of curiosity after a launch can fade. Scaling a launch-week spike to twelve months flatters the number. The same habit shows up at the top of the market. Analysts at JPMorgan and Wells Fargo now project that Anthropic could earn more than US$1 trillion a year by 2031, assuming it keeps pouring money into compute. Forecasts like that start from today's run rate and stack growth assumptions on top, so any wobble in the base gets multiplied too. ARR is still useful. It is quick, it shows direction, and it lets you compare companies of different ages. The questions to ask are which period it was measured over, how much is contracted rather than pay-as-you-go, and how many customers are still paying three months later. The takeaway for an AI product role: when someone quotes ARR, ask for retention next to it. A smaller number that customers keep paying is worth more than a big one built on a single good week.
+
+In AI worldwide: ChatGPT's voice mode can now see through your camera. Anthropic offers grants to test thousands of Claude's biology ideas. Chinese memory chipmaker Rayson jumps 44 per cent in Hong Kong debut.
+
+That's the brief. Links are in the email.
