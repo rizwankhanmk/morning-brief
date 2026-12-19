@@ -1,0 +1,142 @@
+MORNING BRIEF, Sunday, 20 December 2026
+
+🌧️ Singapore: 29° / 24°
+🌤️ Navi Mumbai: 34° / 22°
+
+Seedly and MoneyMax join Singapore's run of data breaches, the RSAF's first F-35B rolls out in Texas, and Netanyahu's supporters clash with police in Tel Aviv as Anthropic heads into the Nasdaq-100 tomorrow.
+Today: India's all-party meeting is held today before Parliament's Winter Session opens on Monday, the BJP's national executive ends its two-day meeting in Delhi, and BTS plays its third night at the National Stadium.
+
+STILL DEVELOPING
+Israel's next government (day 15): Eisenkot leads a minority government that depends on Arab-led parties, and Netanyahu is now calling for street protests to bring it down; six police were hurt in Tel Aviv. Eisenkot urges calm, says troops will stay in Gaza for a long time and faces UN demands to leave Syria's buffer zone.
+Singapore's run of data breaches (day 11): Singapore's run of breaches since late October now includes Seedly, where some users' bank account details and transactions were taken, and pawnbroker MoneyMax. Changi's 1.7 million passport records remain the largest. Many leaks came through third-party systems such as Yotpo, and the PDPC is following up each one.
+Bengal's Chinakuri mine blast (day 5): The 13 December blast at the Chinakuri colliery has killed 42 miners; eight located bodies are still underground as flooding slows recovery. Six people are under arrest, including a director of the private operator, and another director is sought. Families get ₹99 lakh each, and a national mine safety audit is under way.
+
+AAPL  US$337.76  +9.03 (+2.75%)
+GOOGL  US$282.49  +2.57 (+0.92%)
+DBS  S$59.30  -0.26 (-0.44%)
+STI  4,705.43  +17.58 (+0.38%)
+S&P 500  7,301.33  +104.73 (+1.46%)
+Latest completed closes, read from Yahoo Finance: New York, Friday 18 December (AAPL, GOOGL, S&P 500) and SGX, Friday 18 December (DBS, STI). Markets were shut over the weekend, so these match yesterday's figures. No earnings dates for your holdings fall in the coming week.
+
+THE WEEK AHEAD
+
+Anthropic joins the Nasdaq-100 on Monday
+Anthropic's shares rose 12 per cent on 18 December, lifting its market value above US$2 trillion for the first time, and it is due to enter the Nasdaq-100 on 21 December. Funds that track the index will have to buy the stock, which traders expect to support it this week.
+Source: Tech in Asia — https://www.techinasia.com/news/anthropic-tops-2t-market-nasdaq100-entry
+
+India's Parliament opens its Winter Session on Monday
+The session starts on 21 December after an all-party meeting today. The Congress wants a debate on the Special Intensive Revision of voter rolls, now sharpened by the FIR against Sonia Gandhi, while the BJP has used its national executive to set out plans for five state elections early next year.
+Source: Indian Express — https://indianexpress.com/article/india/bjp-nitin-nabin-narendra-modi-amit-shah-congress-opposition-parliament-winter-session-stage-all-party-meet-today-sir-11013178/
+
+Long Causeway queues expected from Thursday
+ICA expects heavy traffic at Woodlands and Tuas from 24 December to 4 January, when Christmas, New Year and the school holidays overlap. In the first week of the holidays more than 3.8 million people crossed and cars waited up to three hours. ICA suggests early mornings, late evenings and MyICA QR codes.
+Source: Straits Times — https://www.straitstimes.com/singapore/heavy-traffic-expected-at-woodlands-tuas-checkpoints-during-upcoming-festive-holidays
+
+BTS ends its Singapore run on Tuesday
+BTS plays the National Stadium tonight and again on 22 December, its first Singapore shows as a full group in seven years. Police say at least five fans lost tickets, worth S$5,000 or more in all, to fake buyers who asked them to share screens on video calls and then took over their Ticketmaster accounts.
+Source: CNA — https://www.channelnewsasia.com/singapore/bts-concert-ticket-scam-ticketmaster-6726546
+
+APPLE
+
+From Apple
+Apple's Newsroom has posted nothing since its 17 December MLS Cup note, so the clearest word from Apple is in court. On 18 December it asked a judge to dismiss all 12 of OpenAI's counterclaims without leave to amend, calling them threadbare and citing OpenAI's own winning arguments against xAI. A hearing is set for 25 February.
+Sources: 9to5Mac https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/
+
+9to5Mac
+
+Apple's Siri team is hiring to build agents that run on the iPhone
+A new Cupertino listing for a machine learning research engineer in Siri agent modelling says Apple is building the next generation of agents for a billion users. The role covers training language models to complete tasks and making them fast enough to run on the device itself. No feature or date is named.
+Source: 9to5Mac — https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/
+
+MacRumors
+
+iFixit finds the OLED iPad mini easier to fix, with a slightly smaller battery
+iFixit's teardown of the new OLED iPad mini found standard Phillips screws throughout, battery pull tabs and less glue, earning a repairability score of 5 out of 10, up from 3 for the last model. The battery shrinks to 18.89Wh from 19.19Wh, and the screen still runs at 60Hz.
+Source: MacRumors — https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/
+
+SINGAPORE
+
+Seedly and MoneyMax join Singapore's list of breached firms
+Personal finance platform Seedly found unauthorised access on 15 December: names, emails and phone numbers were taken, plus bank account details and transactions for some users of an expense tracker it closed a year ago. Pawnbroker MoneyMax is checking its servers, and Beyond The Vines was hit through the vendor Yotpo.
+Source: CNA — https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886  [Part of: Singapore's run of data breaches]
+
+Singapore's first F-35B rolls out in Texas
+Lockheed Martin unveiled the RSAF's first F-35B in Fort Worth on 19 December. It will be based in Fort Smith, Arkansas, where aircrew training begins in 2027. Singapore has ordered 20 jets: 12 F-35Bs, the next eight due in 2028, and eight F-35As for Tengah around 2030, costing about US$4.06 billion.
+Source: Straits Times — https://www.straitstimes.com/singapore/spores-first-f-35b-jet-unveiled-at-ceremony-in-texas-will-be-based-in-arkansas
+
+Record supply of two-room flats may not shorten singles' odds
+HDB will launch a record 7,400 two-room flexi flats in 2027, nearly four in ten of 20,000 BTO units. Analysts expect demand to stay high: the singles' median application rate rose from 7.8 in June to 8.8 in November after their income ceiling went up to $8,000, and two-room resale prices are up about 60 per cent since 2020.
+Source: Straits Times — https://www.straitstimes.com/singapore/housing/application-rates-for-two-room-flexi-flats-may-not-ease-in-short-run-despite-record-supply-analysts
+
+INDIA
+
+Army divers join the Chinakuri search as a mine director surrenders
+The toll at the Chinakuri No. 3 mine stays at 42, with eight located bodies still underground as flooding slows recovery. Army divers and a pump are now in use. Abodh Thakur, a director of operator Innovative Mining Projects, surrendered in Asansol, taking arrests to six; another director is still being sought.
+Source: The Hindu — https://www.thehindu.com/news/national/west-bengal/army-divers-to-join-chinakuri-search-operation-toll-remains-at-42/article71835834.ece  [Part of: Bengal's Chinakuri mine blast]
+
+Delhi Police register an FIR against Sonia Gandhi over the 1980 voter roll
+A Delhi court ordered an investigation into claims that Sonia Gandhi's name was put on the electoral roll in 1980, about three years before she became a citizen, and police registered an FIR on Saturday. The BJP turned the Congress's vote theft charge back on it, while ally Uddhav Thackeray called it an old issue.
+Source: The Hindu — https://www.thehindu.com/news/national/sonia-gandhi-rahul-should-answer-on-her-vote-chori-bjp-on-court-ordering-fir/article71834977.ece
+
+Hackers take ₹92 crore from Bank of Maharashtra accounts
+Pune police say fraudsters exploited flaws in Bank of Maharashtra's online banking portal between 14 and 17 December, moving ₹88 crore from a state rural roads scheme account and ₹3.5 crore from the BCCI's. An FIR was filed on Saturday, and the bank says it expects no material impact on its operations.
+Source: The Hindu — https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece
+
+WORLD
+
+Netanyahu supporters clash with police in Tel Aviv
+Six police officers were hurt on Saturday as thousands of Netanyahu supporters rallied against Eisenkot's new government, some throwing rocks and setting fires on the Ayalon Highway. Netanyahu, by video, vowed to fight in the streets and called the coalition illegitimate for relying on Arab parties. Eisenkot urged calm.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government  [Part of: Israel's next government]
+
+Romania says Russian drones hit three cargo ships in its waters
+President Nicușor Dan says the drones that struck three cargo ships off Romania's coast on Friday were launched from Crimea, the most direct blame Bucharest has laid on Moscow. A Turkish captain is missing, 18 ships have been hit in the region recently, and an F-16 later shot down another drone. Russia denies targeting merchant ships.
+Source: BBC News — https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo
+
+El Niño rains kill at least 12 in Ecuador
+Flash floods killed nine people in San Vicente and three in Manta, both in Manabí province, as rescuers searched for survivors. Rains linked to a strong El Niño have killed at least 74 people since August and affected about 142,000, and Ecuador declared a 90-day nationwide emergency on 13 December.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino
+
+EXPLAINER
+
+Why encryption is being replaced before anyone can break it
+Most secure connections today, from banking apps to the padlock in your browser, rest on public-key maths such as RSA and elliptic curves like P-256. They are safe because ordinary computers would take far too long to solve the underlying problems.
+Two things threaten that. A large quantum computer could solve them quickly, and attackers can record encrypted traffic now and decrypt it later, once they can. So the switch has to happen years before the threat is real: data that must stay secret for a decade is already exposed.
+This week the pressure grew. After the US National Security Agency warned that AI advances could also weaken current cryptography, Microsoft pulled its target for hybrid encryption forward from 2029 to the end of 2027, and Google and Mozilla said their browsers will move away from P-256. Hybrid means running a classic algorithm and a post-quantum one together, so a connection stays safe unless both are broken. The hard part is less the maths than the inventory: finding every place an old algorithm hides in code, devices and vendor systems, which is why Microsoft promises discovery tools in early 2027.
+What to take from it: in any data strategy, encryption has a shelf life, and knowing where you use it is the first step.
+Sources: Tech in Asia https://www.techinasia.com/news/microsoft-speeds-postquantum-push-2027-nsa-alert
+
+AI IN SINGAPORE
+
+Singapore's Communicable Diseases Agency now forecasts Covid-19 and flu activity up to four weeks ahead by blending six models, including two time-series foundation models, into one ensemble, and may extend it to other diseases. The creative industry is warier: the makers of the AI-hybrid drama Crooks use AI for backdrops but say actors and scriptwriters must stay human.
+Sources: CNA https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431; Straits Times https://www.straitstimes.com/tech/where-to-draw-the-line-singapores-creative-industry-splits-over-generative-ai
+
+AI WORLDWIDE
+
+Models and products
+
+Google's Gemini Helium matches its top model on fewer tokens
+Google released Gemini Helium on 18 December for coding and high-volume work, priced at US$1.50 per million input tokens and US$7.50 per million output. Google says it matches Gemini Hydrogen's top intelligence score with more than 40 per cent fewer output tokens. It is rolling out in the API, the Gemini app and AI Mode.
+Source: Tech in Asia — https://www.techinasia.com/news/google-launches-gemini-helium-coding-highvolume-tasks
+
+Tsinghua researcher says OpenAI's model helped him attack encryption maths
+Zhang Kaiyi, a postdoctoral researcher at Tsinghua University, says he used GPT-6.3 Astra through OpenAI's Codex to devise a new method for the mathematics behind web and bitcoin encryption in about ten hours, with no quantum computer, before OpenAI banned his account. The claim has not been independently checked.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned  [Single source]
+
+Money
+
+Kakao and Naver shares drop over 7 per cent after launching AI assistants
+South Korea's two internet giants launched AI assistants on 15 and 16 December, and both stocks fell more than 7 per cent over those days. Analysts fear the assistants will cut the searches and ad clicks that fund both companies, the same squeeze Google flagged when it said AI Mode earns less than classic search.
+For you: Your GOOGL holding faces the same trade-off: Google says AI Mode's weaker ad monetisation has already slowed its search ad growth.
+Source: Tech in Asia — https://www.techinasia.com/news/kakao-naver-shares-fall-7-ai-assistant-ad-fears
+
+Micron falls 7.5 per cent on a softer demand warning
+Micron's shares dropped 7.5 per cent on 18 December after it warned that tighter data centre export rules, financing limits and weak phone and PC sales could weigh on demand. AI memory stays strong, and it still plans about US$24 billion of capital spending in the first half of fiscal 2027.
+Source: Tech in Asia — https://www.techinasia.com/news/micron-shares-drop-75-warns-softer-chip-demand
+
+Policy and chips
+
+Huawei tells suppliers it aims to ship 2 million AI chips in 2027
+Reuters reports, citing three people, that Huawei has given suppliers a target of more than 2 million AI chips next year as US limits on Nvidia open room in China. One source called it planning guidance. Memory is the bottleneck: Morgan Stanley thinks China's own HBM3E supply covers about 800,000 accelerators.
+Source: Tech in Asia — https://www.techinasia.com/news/huawei-targets-2-million-ai-chip-shipments-in-2027  [Single source]
+
+Built by your morning-brief agent at 7:20am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.

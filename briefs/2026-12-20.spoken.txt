@@ -1,0 +1,35 @@
+Good morning. This is your brief for Sunday, 20 December 2026.
+
+Weather: Singapore 29 and 24 degrees with rain; Navi Mumbai 34 and 22 degrees with partly cloudy.
+
+Seedly and MoneyMax join Singapore's run of data breaches, the RSAF's first F-35B rolls out in Texas, and Netanyahu's supporters clash with police in Tel Aviv as Anthropic heads into the Nasdaq-100 tomorrow.
+
+Today, India's all-party meeting is held today before Parliament's Winter Session opens on Monday, the BJP's national executive ends its two-day meeting in Delhi, and BTS plays its third night at the National Stadium.
+
+On Israel's next government: Eisenkot leads a minority government that depends on Arab-led parties, and Netanyahu is now calling for street protests to bring it down; six police were hurt in Tel Aviv. Eisenkot urges calm, says troops will stay in Gaza for a long time and faces UN demands to leave Syria's buffer zone.
+
+On Singapore's run of data breaches: Singapore's run of breaches since late October now includes Seedly, where some users' bank account details and transactions were taken, and pawnbroker MoneyMax. Changi's 1.7 million passport records remain the largest. Many leaks came through third-party systems such as Yotpo, and the PDPC is following up each one.
+
+On Bengal's Chinakuri mine blast: The 13 December blast at the Chinakuri colliery has killed 42 miners; eight located bodies are still underground as flooding slows recovery. Six people are under arrest, including a director of the private operator, and another director is sought. Families get ₹99 lakh each, and a national mine safety audit is under way.
+
+Apple closed at 337.76, up 2.8 percent.
+
+Alphabet closed at 282.49, up 0.9 percent.
+
+DBS Group closed at 59.30, down 0.4 percent.
+
+In The week ahead: Anthropic joins the Nasdaq-100 on Monday. India's Parliament opens its Winter Session on Monday. Long Causeway queues expected from Thursday.
+
+In Apple: Apple's Siri team is hiring to build agents that run on the iPhone. iFixit finds the OLED iPad mini easier to fix, with a slightly smaller battery.
+
+In Singapore: Seedly and MoneyMax join Singapore's list of breached firms. Singapore's first F-35B rolls out in Texas. Record supply of two-room flats may not shorten singles' odds.
+
+In India: Army divers join the Chinakuri search as a mine director surrenders. Delhi Police register an FIR against Sonia Gandhi over the 1980 voter roll. Hackers take ₹92 crore from Bank of Maharashtra accounts.
+
+In World: Netanyahu supporters clash with police in Tel Aviv. Romania says Russian drones hit three cargo ships in its waters. El Niño rains kill at least 12 in Ecuador.
+
+Today's explainer, Why encryption is being replaced before anyone can break it. Most secure connections today, from banking apps to the padlock in your browser, rest on public-key maths such as RSA and elliptic curves like P-256. They are safe because ordinary computers would take far too long to solve the underlying problems. Two things threaten that. A large quantum computer could solve them quickly, and attackers can record encrypted traffic now and decrypt it later, once they can. So the switch has to happen years before the threat is real: data that must stay secret for a decade is already exposed. This week the pressure grew. After the US National Security Agency warned that AI advances could also weaken current cryptography, Microsoft pulled its target for hybrid encryption forward from 2029 to the end of 2027, and Google and Mozilla said their browsers will move away from P-256. Hybrid means running a classic algorithm and a post-quantum one together, so a connection stays safe unless both are broken. The hard part is less the maths than the inventory: finding every place an old algorithm hides in code, devices and vendor systems, which is why Microsoft promises discovery tools in early 2027. What to take from it: in any data strategy, encryption has a shelf life, and knowing where you use it is the first step.
+
+In AI worldwide: Google's Gemini Helium matches its top model on fewer tokens. Tsinghua researcher says OpenAI's model helped him attack encryption maths. Kakao and Naver shares drop over 7 per cent after launching AI assistants.
+
+That's the brief. Links are in the email.

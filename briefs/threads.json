@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "threads": [
     {
       "id": "nvidia-huang",
@@ -175,8 +175,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-19",
-      "status": "Eisenkot leads a minority government that depends on Arab-led parties abstaining. He has warmed ties with Morocco, the EU and India, but says troops will stay in Gaza for a very long time until Hamas is dismantled, and faces UN demands to leave Syria's buffer zone.",
+      "last": "2026-12-20",
+      "status": "Eisenkot leads a minority government that depends on Arab-led parties, and Netanyahu is now calling for street protests to bring it down; six police were hurt in Tel Aviv. Eisenkot urges calm, says troops will stay in Gaza for a long time and faces UN demands to leave Syria's buffer zone.",
       "history": [
         {
           "date": "2026-12-06",
@@ -213,6 +213,10 @@
         {
           "date": "2026-12-19",
           "note": "Eisenkot says troops will stay in Gaza for a very long time; first call with Modi backs FTA talks."
+        },
+        {
+          "date": "2026-12-20",
+          "note": "Six police hurt as Netanyahu supporters protest the new government in Tel Aviv."
         }
       ]
     },
@@ -220,8 +224,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-19",
-      "status": "Singapore's run of breaches since late October now includes MyRepublic, whose customer support system exposed names, NRIC numbers and contacts, after Drinkies.sg and Robinsons. Changi's 1.7 million passport records remain the largest. Many leaks came through third-party systems, and the PDPC is following up each one.",
+      "last": "2026-12-20",
+      "status": "Singapore's run of breaches since late October now includes Seedly, where some users' bank account details and transactions were taken, and pawnbroker MoneyMax. Changi's 1.7 million passport records remain the largest. Many leaks came through third-party systems such as Yotpo, and the PDPC is following up each one.",
       "history": [
         {
           "date": "2026-12-10",
@@ -258,6 +262,10 @@
         {
           "date": "2026-12-19",
           "note": "MyRepublic says a 14 December intrusion exposed customers' NRIC numbers and contact details."
+        },
+        {
+          "date": "2026-12-20",
+          "note": "Seedly, MoneyMax and Beyond The Vines report breaches; Seedly's include some users' bank details."
         }
       ]
     },
@@ -294,8 +302,8 @@
       "id": "asansol-mine",
       "title": "Bengal's Chinakuri mine blast",
       "started": "2026-12-16",
-      "last": "2026-12-19",
-      "status": "The 13 December methane blast at Eastern Coalfields' Chinakuri colliery has killed 42 miners, with about 20 still feared trapped. Families get ₹99 lakh each, and opposition MPs question why the private operator won the contract despite a debarment. A national mine safety audit is under way.",
+      "last": "2026-12-20",
+      "status": "The 13 December blast at the Chinakuri colliery has killed 42 miners; eight located bodies are still underground as flooding slows recovery. Six people are under arrest, including a director of the private operator, and another director is sought. Families get ₹99 lakh each, and a national mine safety audit is under way.",
       "history": [
         {
           "date": "2026-12-16",
@@ -312,6 +320,10 @@
         {
           "date": "2026-12-19",
           "note": "Death toll reaches 42; compensation set at ₹99 lakh per family and the operator's contract questioned."
+        },
+        {
+          "date": "2026-12-20",
+          "note": "Army divers join the search; a director of the operator surrenders, taking arrests to six."
         }
       ]
     }
