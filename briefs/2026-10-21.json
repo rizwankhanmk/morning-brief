@@ -16,6 +16,12 @@
   ],
   "lede": "Singapore is dealing with haze and showers while the government puts S$45 million behind factory AI, Jio's record IPO opens for bidding in India, and Anthropic's compute and policy moves keep making news ahead of its November listing.",
   "today": "Bidding opens for Jio Platforms' US$3.2 billion IPO, and the N95 mask stockpile reaches supermarket shelves as the haze continues.",
+  "number": {
+    "value": "US$3.2 billion",
+    "label": "Jio Platforms IPO",
+    "bar": 7,
+    "text": "the largest listing in India's history, bidding opens today"
+  },
   "threads": [
     {
       "id": "haze-2026",
@@ -32,6 +38,24 @@
       "status": "Anthropic is expected to list in November. This week brought its draft safety bill, reports of strained cloud partnerships, and a new Singapore office with nine local roles."
     }
   ],
+  "closed": [
+    {
+      "id": "manus-round",
+      "title": "Manus's mega-round",
+      "outcome": "Confirmed. The Singapore-based agent startup closed more than US$500 million led by Boyu Capital and IDG, the figure first reported two weeks ago, and says the money goes to compute and a bigger Singapore team. The rumoured Meta approach went nowhere.",
+      "url": "https://www.cnbc.com/2026/10/08/manus-fund-raise-meta-muse-tencent.html"
+    }
+  ],
+  "answer": {
+    "question": "Why is it so hard to pin the haze on specific companies?",
+    "text": "Because the law and the evidence live in different countries. Singapore's Transboundary Haze Pollution Act lets it act against a company whose land is burning, but proving whose land it is needs Indonesia's concession maps, and Jakarta has never released them in full. NEA works from satellite hotspots and public records, which show where fires are, not who holds the lease.\nThat is why this week's language is about pressing Indonesia rather than naming firms. The practical levers are commercial: banks and buyers can ask growers for maps as a condition of credit, and Singapore-listed plantation groups have been asked directly. If you want one number to watch, it is how many hotspots sit inside concessions that anyone will admit to owning.",
+    "sources": [
+      {
+        "name": "Straits Times",
+        "url": "https://www.straitstimes.com/singapore/environment/why-is-it-hard-for-singapore-to-pin-haze-fires-on-specific-companies"
+      }
+    ]
+  },
   "stocks": [
     {
       "ticker": "AAPL",
@@ -78,6 +102,45 @@
   "applied": [
     "more Singapore business, as you asked on Monday"
   ],
+  "issue": 1,
+  "signoff": "The masks are on the shelves and the Jio books are open; whatever the PSI says, the rest of today is yours.",
+  "try": {
+    "title": "Read Anthropic's draft AI bill and decide where you would set the line",
+    "text": "The draft lets regulators block a model only for a foreseeable risk of 50 deaths or US$1 billion in damage, and only via a judge. Read TechCrunch's summary, then write down the threshold you would choose and why. It is a one-page governance exercise that maps straight onto the course.",
+    "url": "https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/",
+    "source": "TechCrunch",
+    "kind": "reading"
+  },
+  "quiz": [
+    "How much did Category A COE premiums close at in this week's tender?",
+    "Which company did OpenAI buy to build out its life-sciences work?",
+    "How many customer records did SBI confirm had surfaced on the dark web?",
+    "What is the name of the inference engine DeepSeek open-sourced?",
+    "Which US envoy met Vladimir Putin in St Petersburg when Stephen Hubbard was freed?"
+  ],
+  "answers": [
+    {
+      "q": "Category A COE premium this week",
+      "a": "S$132,004, the second-highest on record."
+    },
+    {
+      "q": "OpenAI's life-sciences acquisition",
+      "a": "Orchestra Bio, folded into Rosalind."
+    },
+    {
+      "q": "SBI records on the dark web",
+      "a": "3,897, out of about 375,000 posted."
+    },
+    {
+      "q": "DeepSeek's open-sourced engine",
+      "a": "DeepInfer, under an Apache 2.0 licence."
+    },
+    {
+      "q": "The envoy in St Petersburg",
+      "a": "Steve Witkoff."
+    }
+  ],
+  "score": "You got 4 of 5. The SBI number caught most people.",
   "sections": [
     {
       "title": "The week in five",
@@ -241,7 +304,7 @@
           "url": "https://www.thehindu.com/news/cities/Delhi/delhi-police-seeks-3-day-custody-extension-of-cjp-leaders-das-ranka/article71607464.ece"
         },
         {
-          "headline": "Tamil Nadu on alert as a new Bay of Bengal system keeps heavy rain going until 26 October",
+          "headline": "Tamil Nadu on alert as a new Bay of Bengal system brings more heavy rain",
           "summary": "The regional weather centre expects intense rainfall to persist, with warnings issued to residents along the Palar river and a school holiday declared in Chennai. The state is also repairing rainwater harvesting structures ahead of the northeast monsoon.",
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-rains-live-updates-chennai-school-holiday-october-21-2026/article71606190.ece"

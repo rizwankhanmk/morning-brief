@@ -5,10 +5,18 @@ MORNING BRIEF, Wednesday, 21 October 2026
 
 Singapore is dealing with haze and showers while the government puts S$45 million behind factory AI, Jio's record IPO opens for bidding in India, and Anthropic's compute and policy moves keep making news ahead of its November listing.
 Today: Bidding opens for Jio Platforms' US$3.2 billion IPO, and the N95 mask stockpile reaches supermarket shelves as the haze continues.
+US$3.2 billion Jio Platforms IPO  ▇▇▇▇▇▇▇  the largest listing in India's history, bidding opens today
 
 STILL DEVELOPING
 The haze (day 8): Smoke from Sumatra fires has kept the PSI in the unhealthy range on and off for a week. The health ministry has released its N95 stockpile to retailers, and the government is pressing Indonesia over which companies' land is burning.
 Anthropic's listing (day 6): Anthropic is expected to list in November. This week brought its draft safety bill, reports of strained cloud partnerships, and a new Singapore office with nine local roles.
+
+WHATEVER HAPPENED TO
+Manus's mega-round: Confirmed. The Singapore-based agent startup closed more than US$500 million led by Boyu Capital and IDG, the figure first reported two weeks ago, and says the money goes to compute and a bigger Singapore team. The rumoured Meta approach went nowhere.
+
+YOU ASKED: Why is it so hard to pin the haze on specific companies?
+Because the law and the evidence live in different countries. Singapore's Transboundary Haze Pollution Act lets it act against a company whose land is burning, but proving whose land it is needs Indonesia's concession maps, and Jakarta has never released them in full. NEA works from satellite hotspots and public records, which show where fires are, not who holds the lease.
+That is why this week's language is about pressing Indonesia rather than naming firms. The practical levers are commercial: banks and buyers can ask growers for maps as a condition of credit, and Singapore-listed plantation groups have been asked directly. If you want one number to watch, it is how many hotspots sit inside concessions that anyone will admit to owning.
 
 AAPL  US$339.50  -3.44 (-1.00%)
 GOOGL  US$340.28  -3.90 (-1.13%)
@@ -112,7 +120,7 @@ Delhi Police seek a three-day custody extension for two CJP leaders
 Delhi Police asked a court on Wednesday for three more days of judicial custody for Saurav Das and Ashutosh Ranka, among 14 people detained on 13 October after allegedly entering Jantar Mantar a day after it was denotified as a protest site. The two had earlier withdrawn a High Court challenge to a two-day extension.
 Source: The Hindu — https://www.thehindu.com/news/cities/Delhi/delhi-police-seeks-3-day-custody-extension-of-cjp-leaders-das-ranka/article71607464.ece
 
-Tamil Nadu on alert as a new Bay of Bengal system keeps heavy rain going until 26 October
+Tamil Nadu on alert as a new Bay of Bengal system brings more heavy rain
 The regional weather centre expects intense rainfall to persist, with warnings issued to residents along the Palar river and a school holiday declared in Chennai. The state is also repairing rainwater harvesting structures ahead of the northeast monsoon.
 Source: The Hindu — https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-rains-live-updates-chennai-school-holiday-october-21-2026/article71606190.ece
 
@@ -203,4 +211,34 @@ Alibaba says chips using its RISC-V design have shipped more than 6 billion unit
 Damo Academy's chief scientist told the RISC-V Summit in Shenzhen that chips built on its XuanTie designs have passed six billion cumulative units, a company-reported figure. It also unveiled the E908A automotive core with ASIL-D safety support and promised a C950A chip for autonomous driving by the end of 2027.
 Source: South China Morning Post — https://www.scmp.com/tech/big-tech/article/3371402/alibabas-risc-v-ip-powers-over-6-billion-shipped-chips-tech-giant-targets-ai-autos  [Single source]
 
-Built by your morning-brief agent at 12:49am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.
+ONE THING TO TRY THIS WEEKEND
+
+Read Anthropic's draft AI bill and decide where you would set the line
+The draft lets regulators block a model only for a foreseeable risk of 50 deaths or US$1 billion in damage, and only via a judge. Read TechCrunch's summary, then write down the threshold you would choose and why. It is a one-page governance exercise that maps straight onto the course.
+https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/
+
+FRIDAY QUIZ
+
+1. How much did Category A COE premiums close at in this week's tender?
+2. Which company did OpenAI buy to build out its life-sciences work?
+3. How many customer records did SBI confirm had surfaced on the dark web?
+4. What is the name of the inference engine DeepSeek open-sourced?
+5. Which US envoy met Vladimir Putin in St Petersburg when Stephen Hubbard was freed?
+
+QUIZ ANSWERS
+You got 4 of 5. The SBI number caught most people.
+
+1. Category A COE premium this week
+   S$132,004, the second-highest on record.
+2. OpenAI's life-sciences acquisition
+   Orchestra Bio, folded into Rosalind.
+3. SBI records on the dark web
+   3,897, out of about 375,000 posted.
+4. DeepSeek's open-sourced engine
+   DeepInfer, under an Apache 2.0 licence.
+5. The envoy in St Petersburg
+   Steve Witkoff.
+
+The masks are on the shelves and the Jio books are open; whatever the PSI says, the rest of today is yours.
+
+Issue 1. Built by your morning-brief agent at 1:51am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.

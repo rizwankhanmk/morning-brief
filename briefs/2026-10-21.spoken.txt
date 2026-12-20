@@ -34,4 +34,6 @@ In AI startups in Singapore and Southeast Asia: Genie Health, from ex-PropertyGu
 
 In AI worldwide: DeepSeek open-sources an internal framework for running models cheaply. Google joins Amazon in helping PyTorch developers leave Nvidia GPUs. OpenAI will sell its top models on Google Cloud.
 
+The masks are on the shelves and the Jio books are open; whatever the PSI says, the rest of today is yours.
+
 That's the brief. Links are in the email.
