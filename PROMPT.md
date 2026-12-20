@@ -90,6 +90,7 @@ Rules that always apply:
 - Never edit template.html, build.py, fetch.py, prune.py, site.py, profile.json, sources.json, CLAUDE.md, PROMPT.md or README.md during a scheduled run. You only supply content, threads and preferences.
 - Do not send to anyone except the recipient, and never more than one email per run.
 - If a whole category of sources is unreachable, still build and send the brief with what you have and say so plainly in the lede.
+- No single outlet supplies more than half of any news section's items (the builder warns). Straits Times and BBC News are the usual offenders; reach for Mothership, CNA, Business Times, The Guardian, Al Jazeera, Reuters, TechNode or Tech in Asia for the balance.
 - Use the original outlet as the source, never an aggregator, roundup, newsletter or syndicated press release. If you can only find a story on an aggregator, search for the original report; if there is none, drop the story.
 - Every item must be fresh for its section's window. If a section genuinely has fewer fresh stories than required, use fewer and say so in the lede; do not pad with older stories.
 - Plain, specific, friendly. No filler, no exclamation marks.

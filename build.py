@@ -587,6 +587,26 @@ def check_links_and_sources(data):
                 seen_urls.setdefault(url, headline)
 
 
+BALANCE_EXEMPT = {"Apple", "Explainer", "AI in Singapore"}   # Apple's groups are outlets by design
+
+
+def check_balance(data):
+    """No single outlet may supply more than half of a news section's items."""
+    for section in data["sections"]:
+        title = section["title"]
+        if title in BALANCE_EXEMPT:
+            continue
+        items = all_items(section)
+        if len(items) < 3:
+            continue
+        counts = {}
+        for i in items:
+            counts[i["source"]] = counts.get(i["source"], 0) + 1
+        top, n = max(counts.items(), key=lambda kv: kv[1])
+        if n * 2 > len(items):
+            warn(f"{title}: {n} of {len(items)} items are from {top}; no outlet may supply more than half a section, swap at least {n - len(items) // 2} for another outlet")
+
+
 def check_previous(data, previous_path):
     try:
         prev = json.loads(pathlib.Path(previous_path).read_text(encoding="utf-8"))
@@ -640,6 +660,7 @@ def main(path: str, previous):
     check_shape(data)
     check_writing(data)
     check_links_and_sources(data)
+    check_balance(data)
     if previous:
         check_previous(data, previous)
     size = len(html_out.encode("utf-8"))

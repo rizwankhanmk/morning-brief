@@ -91,8 +91,8 @@ The Ministry of Health has opened up its stock of N95 or equivalent masks so ret
 Source: Mothership — https://mothership.sg/2026/10/moh-releases-n95-masks-stockpile-haze/  [Part of: The haze]
 
 COE premiums climb again in first tender after the system review was announced
-Category A closed at S$132,004 and Category B at S$131,901 in the first tender since the COE review was announced, leaving Category A just short of September's S$133,009 record. The Land Transport Authority says demand stays high ahead of a coming car exhibition, so buyers should not expect quick relief.
-Source: Straits Times — https://www.straitstimes.com/singapore/transport/cat-a-premium-rises-to-132004-in-first-tender-after-coe-review-announced-cat-b-climbs-to-131901
+Category A closed at S$132,004 and Category B at S$131,901 in Wednesday's tender, the fourth time this year the smaller-car category has cost more than the larger one and the second-highest Category A figure on record. The LTA points to steady demand ahead of a coming car exhibition, so buyers should not expect quick relief.
+Source: Mothership — https://mothership.sg/2026/10/coe-cat-a-higher/
 
 Singapore adds S$135 million for coastal protection and flood research
 The new money builds on the S$125 million used in 2023 to set up the Coastal Protection and Flood Management Research Programme. It extends work on defending a low-lying island against rising seas and heavier rain.
@@ -128,7 +128,7 @@ Source: BBC News — https://www.bbc.co.uk/news/articles/cq0me4g9p970o
 
 Musk confirms Tesla and SpaceX are weighing a merger
 On SpaceX's earnings call, Musk said both boards have set up special committees of independent directors, at shareholders' request, to study combining the two companies. He is excluded from the talks as a conflicted party, no terms have been agreed, and a Tesla deal would need a majority of all outstanding shares.
-Source: BBC News — https://www.bbc.co.uk/news/articles/cmlyl09xjke4o
+Source: TechCrunch — https://techcrunch.com/2026/10/20/spacex-and-tesla-boards-form-special-committees-to-review-merger/
 
 Iran's enriched uranium resurfaces as a sticking point in talks with the US
 Tehran insists enrichment is its right under the Non-Proliferation Treaty, while Washington wants a meaningful cut in capacity and part of the stockpile moved abroad. Iran calls the material a national asset but has not ruled out diluting it at home under monitors. The IAEA's last estimate was about 440 kg enriched to 60 percent.
@@ -203,4 +203,4 @@ Alibaba says chips using its RISC-V design have shipped more than 6 billion unit
 Damo Academy's chief scientist told the RISC-V Summit in Shenzhen that chips built on its XuanTie designs have passed six billion cumulative units, a company-reported figure. It also unveiled the E908A automotive core with ASIL-D safety support and promised a C950A chip for autonomous driving by the end of 2027.
 Source: South China Morning Post — https://www.scmp.com/tech/big-tech/article/3371402/alibabas-risc-v-ip-powers-over-6-billion-shipped-chips-tech-giant-targets-ai-autos  [Single source]
 
-Built by your morning-brief agent at 1:24pm Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.
+Built by your morning-brief agent at 12:49am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.
