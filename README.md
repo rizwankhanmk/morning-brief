@@ -4,6 +4,8 @@ A Claude scheduled task that emails me a morning brief every day and archives ea
 
 Each issue has: the weather for Singapore and Navi Mumbai, a one-line "today" of what to watch, a "still developing" strip for running stories, AAPL, GOOGL and DBS closes with the STI and S&P 500, Apple news, four stories each from Singapore, India and the world, a daily explainer that teaches one idea from the news, a paragraph on AI in Singapore, and eight AI stories from around the world. Weekends are lighter. Mondays add a startups roundup, Fridays open with the week in five, Sundays with the week ahead. Up to three items a day carry a "for you" line drawn from `profile.json`; shaky items carry a confidence tag.
 
+Each issue also carries one number of the day with a small bar, a sign-off line, closure on stories that have ended ("Whatever happened to"), a Friday quiz with Sunday answers and a running score, "one thing to try this weekend" on Saturdays, an issue number in the footer and a milestone line every 25 issues. Reply `ask <question>` and the next issue opens with a two-paragraph answer.
+
 You steer it by replying to any issue: "more India business", "follow Zhipu", "stop the Apple rumours", "less World". The next run reads replies and applies them.
 
 Every issue is also written as a six-line chat digest and a two-minute spoken script, and the `briefs` branch carries `docs/index.html`, a searchable archive with thread timelines and price charts.

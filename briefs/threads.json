@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "threads": [
     {
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-19",
-      "status": "Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. Washington has now blacklisted Megaspeed's Indonesian unit, and Lutnick says Megaspeed's former executives face indictment soon.",
+      "last": "2026-12-21",
+      "status": "Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. The Senate has now unanimously passed three chip export bills, including chip location tracking, and the House could vote on them this week.",
       "history": [
         {
           "date": "2026-11-24",
@@ -79,6 +79,10 @@
         {
           "date": "2026-12-19",
           "note": "US blacklists Megaspeed's Indonesian unit; Lutnick expects indictments of two former Megaspeed executives."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "Senate unanimously passes three chip export bills prompted by the Nvidia hearings."
         }
       ]
     },
@@ -86,8 +90,8 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-17",
-      "status": "The amendment and two companion laws are in force, redrawing seats with a one-third quota for women from 2029. A delimitation commission is expected this month and the Supreme Court hears a challenge in January. The cross-voting fallout is now splitting the Congress-RJD alliance in Bihar.",
+      "last": "2026-12-21",
+      "status": "The amendment and two companion laws are in force, redrawing seats with a one-third quota for women from 2029. The Supreme Court hears a challenge in January, and Karnataka's Congress government is moving a resolution saying the quota should not be tied to delimitation.",
       "history": [
         {
           "date": "2026-11-26",
@@ -168,6 +172,10 @@
         {
           "date": "2026-12-17",
           "note": "Bihar Congress leaders pass a resolution to end ties with the RJD over its MPs' cross-voting."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "Karnataka opens a special session to pass a resolution against delimitation."
         }
       ]
     },
@@ -175,8 +183,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-20",
-      "status": "Eisenkot leads a minority government that depends on Arab-led parties, and Netanyahu is now calling for street protests to bring it down; six police were hurt in Tel Aviv. Eisenkot urges calm, says troops will stay in Gaza for a long time and faces UN demands to leave Syria's buffer zone.",
+      "last": "2026-12-21",
+      "status": "Eisenkot leads a minority government that depends on Arab-led parties and says it will not yield to violent protests. Netanyahu keeps calling rallies to bring it down and claims the vote was stolen, while Security Minister Golan accuses him of inciting hatred against police.",
       "history": [
         {
           "date": "2026-12-06",
@@ -217,6 +225,10 @@
         {
           "date": "2026-12-20",
           "note": "Six police hurt as Netanyahu supporters protest the new government in Tel Aviv."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "Protests intensify; Security Minister Golan accuses Netanyahu of inciting hatred against police."
         }
       ]
     },
@@ -224,8 +236,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-20",
-      "status": "Singapore's run of breaches since late October now includes Seedly, where some users' bank account details and transactions were taken, and pawnbroker MoneyMax. Changi's 1.7 million passport records remain the largest. Many leaks came through third-party systems such as Yotpo, and the PDPC is following up each one.",
+      "last": "2026-12-21",
+      "status": "Singapore's run of breaches since late October now includes IKEA Singapore, whose review data leaked through Yotpo, the vendor behind the Robinsons and Beyond The Vines cases. Seedly's leak of some users' bank details and Changi's 1.7 million passport records remain the most serious. The PDPC and CSA are following up each one.",
       "history": [
         {
           "date": "2026-12-10",
@@ -266,6 +278,10 @@
         {
           "date": "2026-12-20",
           "note": "Seedly, MoneyMax and Beyond The Vines report breaches; Seedly's include some users' bank details."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "IKEA Singapore says customer review data leaked in the Yotpo breach."
         }
       ]
     },
@@ -302,8 +318,8 @@
       "id": "asansol-mine",
       "title": "Bengal's Chinakuri mine blast",
       "started": "2026-12-16",
-      "last": "2026-12-20",
-      "status": "The 13 December blast at the Chinakuri colliery has killed 42 miners; eight located bodies are still underground as flooding slows recovery. Six people are under arrest, including a director of the private operator, and another director is sought. Families get ₹99 lakh each, and a national mine safety audit is under way.",
+      "last": "2026-12-21",
+      "status": "The 13 December blast at the Chinakuri colliery has killed 50 by Al Jazeera's count, while West Bengal still puts the toll at 42 with eight more bodies located. Eight people are under arrest, and families have been told to prepare for the worst as rescuers near the last sections.",
       "history": [
         {
           "date": "2026-12-16",
@@ -324,6 +340,10 @@
         {
           "date": "2026-12-20",
           "note": "Army divers join the search; a director of the operator surrenders, taking arrests to six."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "Al Jazeera puts the toll at 50 while the state says 42; arrests reach eight."
         }
       ]
     }

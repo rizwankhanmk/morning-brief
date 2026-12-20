@@ -1,0 +1,170 @@
+MORNING BRIEF, Monday, 21 December 2026
+
+🌧️ Singapore: 31° / 24°
+🌤️ Navi Mumbai: 32° / 22°
+
+The US Senate answers the Nvidia affair with new chip export curbs, IKEA joins Singapore's lengthening list of breached firms, and India's Parliament returns as the Chinakuri mine toll reaches 50 by one count.
+Today: India's Parliament opens its Winter Session as Karnataka's legislature debates a resolution against delimitation, the US House may take up the Senate's chip export bills, Anthropic joins the Nasdaq-100, and US Siri settlement claims close.
+65 years the US defence bill had passed without fail  ▇▇▇▇▇▇▇  a streak running since 1961 that Sunday's 56 to 42 Senate vote may end
+
+STILL DEVELOPING
+Nvidia after Huang's return (day 28): Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. The Senate has now unanimously passed three chip export bills, including chip location tracking, and the House could vote on them this week.
+India's delimitation bill (day 26): The amendment and two companion laws are in force, redrawing seats with a one-third quota for women from 2029. The Supreme Court hears a challenge in January, and Karnataka's Congress government is moving a resolution saying the quota should not be tied to delimitation.
+Israel's next government (day 16): Eisenkot leads a minority government that depends on Arab-led parties and says it will not yield to violent protests. Netanyahu keeps calling rallies to bring it down and claims the vote was stolen, while Security Minister Golan accuses him of inciting hatred against police.
+
+AAPL  US$337.76  +9.03 (+2.75%)
+GOOGL  US$282.49  +2.57 (+0.92%)
+DBS  S$59.30  -0.26 (-0.44%)
+STI  4,705.43  +17.58 (+0.38%)
+S&P 500  7,301.33  +104.73 (+1.46%)
+Latest completed closes: New York, Friday 18 December (AAPL, GOOGL, S&P 500) and SGX, Friday 18 December (DBS, STI), as read from Yahoo Finance for Sunday's issue; no market has traded since, so they are unchanged. No earnings dates for your holdings fall this week.
+
+APPLE
+
+From Apple
+The Newsroom has posted nothing in the past three days. The clearest Apple commitment of the weekend came through Japan's Fair Trade Commission: in its first report under the Mobile Software Competition Act, it says Apple plans to let third-party smartwatches reply to iPhone notifications in Japan in 2027, along with proximity pairing and Wi-Fi sharing already opened in the EU.
+Sources: 9to5Mac https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/
+
+9to5Mac
+
+Claims close today in Apple's US$250 million Siri settlement
+US buyers of seven eligible iPhone models bought between June 2024 and March 2025 have until Monday, 21 December, US time, to file. The administrator estimates US$25 per phone, up to US$95, depending on how many claim. Apple admits no wrongdoing, and a final approval hearing is set for 24 February 2027.
+Source: 9to5Mac — https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/
+
+Apple turns OpenAI's win over xAI against it in a motion to dismiss
+Apple has asked the court to throw out all 12 of OpenAI's counterclaims, which accuse it of trade secret theft, pressuring suppliers and restricting staff. The filing borrows OpenAI's own successful argument against xAI: that claims pleaded on information and belief are too vague to stand. Apple's original suit over io Products continues.
+Source: 9to5Mac — https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/
+
+MacRumors
+
+King of Prussia Apple Store closes on 9 January for a renovation
+Apple will shut its store at the King of Prussia mall near Philadelphia at 9pm on Saturday, 9 January, for renovation work. The shop has been in its current space since 2012 and still carries the older store design. Apple has not yet given a reopening date.
+Source: MacRumors — https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/
+
+Shared app key left 37 million Govee smart home devices open to takeover
+Every Govee access token was signed with the same hard-coded key visible in its app, so researcher Sammy Azdoufal could sign in as anyone and control lights, kettles and water timers. He reported it rather than exploiting it; Govee shipped a partial fix in three days and says it found no sign of misuse.
+Source: MacRumors — https://www.macrumors.com/2026/12/18/govee-security-flaws/
+
+SINGAPORE
+
+IKEA Singapore review data leaks through Yotpo, the vendor behind two earlier breaches
+IKEA Singapore says it learned on 14 December that hackers had downloaded data from Yotpo, which runs its product reviews: first names, last initials, emails, reviews and order numbers. Payment details and passwords were not affected. Robinsons and Beyond The Vines reported breaches through the same vendor last week, and the CSA has sent remediation advice.
+Source: CNA — https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826  [Part of: Singapore's run of data breaches]
+
+Singapore names 13 nuclear experts, including former IAEA officials, before a 2027 UN review
+A second advisory panel of 13 independent experts and five companies, disclosed on GeBiz on 11 December, will help prepare for the IAEA's first-phase readiness review in 2027, which checks 19 areas such as safety, waste and emergency planning. Singapore has not decided whether to use nuclear power; the review tests whether it could.
+Source: Straits Times — https://www.straitstimes.com/singapore/environment/spore-appoints-more-experts-including-ex-directors-of-un-atomic-agency-before-2027-nuclear-review
+
+Home Team caught 460 drug parcels in 2025 among 1.7 million screened
+ICA and CNB say they intercepted 460 parcels of suspected drugs and paraphernalia last year, out of more than 1.7 million cleared at the Airmail Transit Centre and SingPost Centre. Cannabis gummies and vape pods are common finds, CNB warns that online orders are not anonymous, and two teenagers were arrested over a parcel this month.
+Source: Straits Times — https://www.straitstimes.com/singapore/courts-crime/more-than-460-drug-parcels-intercepted-in-2025-ica-cnb-warn-against-online-orders
+
+Macaque sightings fall after NParks culls about 600 since 2024
+Residents of Punggol and Clementi told CNA they see fewer macaques and suffer fewer home intrusions, though some would rather coexist. NParks has culled about 600 long-tailed macaques since 2024 and sterilised more than 300 since 2023, and still receives about 2,400 pieces of feedback a year. Wildlife groups question whether culling at this scale is sustainable.
+Source: CNA — https://www.channelnewsasia.com/singapore/macaques-hotspots-residents-monkeys-culling-sterilisation-6727931
+
+INDIA
+
+Karnataka opens a two-day session to pass a resolution against delimitation
+Chief Minister D.K. Shivakumar's Congress government will move a resolution saying women's reservation is historic but should not be tied to a delimitation that punishes states which slowed population growth. The national laws already have presidential assent, so the vote is symbolic, and the BJP is expected to question its purpose. Two Kannada identity bills are also listed.
+Source: The Hindu — https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece  [Part of: India's delimitation bill]
+
+Chinakuri mine toll reaches 50 as families are told to prepare for the worst
+Army divers joined the final push at the Chinakuri No 3 colliery, and officials told relatives of the roughly 60 trapped men to assume the missing have died and keep documents ready for compensation. If no one survives, it will be India's deadliest coal mine disaster since 1995. A Coal India subsidiary runs the mine with a private partner.
+Counter-view: West Bengal's chief minister still puts the toll at 42, with 35 bodies recovered and eight more located.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase  [Contested; Part of: Bengal's Chinakuri mine blast]
+
+Modi says trade deals opened markets worth ₹1,500 lakh crore in 30 countries
+Addressing the BJP national executive on the eve of Parliament's Winter Session, the prime minister said deals struck in the past ten days cover economies making up 45 per cent of world output, opening markets worth about ₹1,500 lakh crore. He accused the Congress of having stalled India's growth when it governed.
+Source: Indian Express — https://indianexpress.com/article/india/trade-pacts-opening-doors-to-opportunities-congress-stalled-india-growth-pm-modi-11014247/
+
+Delhi logged 147 laser strikes on aircraft in 2025, nearly 30 per cent of India's total
+Laser light shows at weddings near Indira Gandhi International Airport are sending beams into the path of landing aircraft. Delhi reported 147 incidents last year, up from 110 in 2023, out of 502 at 21 major airports. The beams can cause glare and flash blindness on approach, and the few complaints passed to police have led nowhere.
+Source: The Hindu — https://www.thehindu.com/news/cities/Delhi/laser-lit-weddings-put-pilots-vision-at-risk-near-delhis-igi-airport/article71838435.ece
+
+WORLD
+
+More than 150,000 Hezbollah supporters rally in Beirut as the disarmament stand-off deepens
+The group's supporters filled central Beirut in one of its largest recent rallies, and leader Naim Qassem demanded the expulsion of the US ambassador. Shots fired as crowds dispersed killed at least one person. The government has vowed to disarm Hezbollah, and more than 150 soldiers and police have been hurt in three weeks of protests.
+Counter-view: The Guardian, citing later reports, puts the death toll from the shooting at two.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o
+
+Ukrainian missile strikes halt all rail traffic on the Crimean Bridge
+Ukraine's General Staff says a multi-stage overnight attack scored more than 20 hits on the railway section, with Flamingo missiles striking where an arch meets the deck. Russia's installed Crimea chief counted more than 200 drones and missiles. Ukraine destroyed a road section and one arch last month; the bridge carries Russian fuel, troops and weapons south.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo
+
+US Senate blocks the US$1.15 trillion defence bill, four votes short
+The 56 to 42 procedural vote fell short of the 60 needed, the bill's fourth defeat in Congress this month. Democrats want binding limits on funding for the ten-month war with Iran. With no sessions left before Democrats take control on 3 January, a 65-year run of annual passage may end.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak
+
+Israel's security minister accuses Netanyahu of inciting hatred as protests grow
+Yair Golan says Netanyahu's campaign to bring down Gadi Eisenkot's new government is stoking hatred against police, as the ousted leader's supporters keep up their rallies. Netanyahu claims without evidence that the coalition backs terrorism and that Israel's Palestinian minority stole the vote; Palestinian citizens report a rise in attacks this past week.
+Source: The Guardian — https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates  [Part of: Israel's next government]
+
+EXPLAINER
+
+Why Anthropic will stop its next model helping with AI research
+Most AI safety rules are about what a model says to people: no weapons recipes, no help with hacking. Anthropic's new rule is different in kind. Its next Opus model will refuse to help with pretraining research, the first and most compute-hungry stage of building a large language model. Users will be told when work is blocked and offered an older model instead.
+The stated reason is compute multipliers, tricks that let a model reach the same ability with fewer chips. If an AI can find those tricks quickly, building a powerful model gets cheaper, export controls on chips matter less, and progress could outrun the people meant to oversee it. That is why the announcement mentions China catching up as well as safety.
+Critics call it pulling up the ladder; one engineer counted 291 of 374 online reactions against it, and Anthropic admits the blocks will misfire on some legitimate work. A lab asking its own model not to train its rivals is a new kind of non-compete.
+The takeaway for governance: limits on capability, not just content, are now a product decision.
+Sources: TechCrunch https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+
+AI IN SINGAPORE
+
+Heart specialists at the National Heart Centre Singapore and partners in China have launched SONATA-A, a multi-centre study testing whether AI can spot cardiac amyloidosis, a stiff-heart condition behind about one in ten heart failure cases, on routine ultrasound scans. Separately, police are investigating a suspected AI-generated image of cyclists protesting on Tanah Merah Coast Road after two cyclist deaths in November.
+Sources: Straits Times https://www.straitstimes.com/singapore/health/spore-china-heart-teams-unleash-ai-on-routine-heart-scans-to-tackle-a-silent-underdiagnosed-killer; CNA https://www.channelnewsasia.com/singapore/police-suspected-ai-generated-image-cyclists-protest-tanah-merah-coast-road-6727851
+
+AI STARTUPS IN SINGAPORE AND SOUTHEAST ASIA
+
+Funding
+
+LionsBot raises US$84.4 million to take its cleaning robots into physical AI
+The Singapore robot maker, founded in 2018 with more than 8,000 machines in over 40 countries, closed a Series B2 with Germany's Freudenberg Group joining. The money funds expansion beyond floor cleaning through Griffin Labs, its embodied AI unit building a toilet-cleaning robot and humanoids on its Griffin Alpha model. R&D sits in Singapore, Seoul and Suzhou.
+For you: Fresh capital and Singapore R&D make Griffin Labs a physical-AI employer worth adding to your post-graduation shortlist.
+Source: DealStreetAsia — https://www.dealstreetasia.com/stories/lionsbot-series-b2-round-504418
+
+AI WORLDWIDE
+
+Models and products
+
+OpenAI claims an AI-made proof of the Birch and Swinnerton-Dyer conjecture
+OpenAI scientist Dan Roberts says an unnamed internal model produced a 900-page manuscript and a Lean computer proof resolving the 60-year-old Millennium Prize problem about elliptic curves. Nobody has verified it yet, and the Clay Institute requires two years of scrutiny before paying US$1 million. It follows Anthropic's claimed Riemann result weeks ago.
+Source: The Verge — https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem  [Single source]
+
+Horizon Robotics unveils an L4 driving chip and opens its designs to carmakers
+The Beijing chip designer showed its Journey 7P for fully autonomous driving in Shenzhen on 18 December, with sales planned for 2027, and is expanding IP licensing so automakers can build chips on its designs at foundries of their choice. Its CEO said tighter foundry reviews since 19 November, driven by US controls, have squeezed supply.
+Source: Tech in Asia — https://www.techinasia.com/news/chinas-horizon-robotics-expands-chip-licensing-business
+
+Coding agents get virtual Macs to build and test iPhone apps in Grok Build
+SpaceX's renamed Cursor now runs its Cloud Agents on macOS in beta, each on a virtual Apple silicon Mac with Xcode and the iOS Simulator preinstalled. Agents attach screenshots and recordings to their pull requests, and developers can take over the Mac to try the app themselves. macOS costs nothing extra during the beta.
+Source: 9to5Mac — https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/
+
+Money
+
+Broadcom outgrew Nvidia in the third quarter on custom AI chips, TrendForce says
+The top ten fabless chip designers took in US$168.57 billion in the quarter. Nvidia still led with US$109.08 billion, but Broadcom's revenue of more than US$24.6 billion grew faster quarter on quarter and year on year, driven by custom accelerators and networking. TrendForce expects Google and Amazon chips to take 37 per cent of HBM in 2027.
+Source: Tech in Asia — https://www.techinasia.com/news/broadcom-outpaces-nvidias-q3-growth-custom-ai-chips-source
+
+Dreame scales back CES plans as questions grow over its finances
+The Chinese robot vacuum maker, which pushed into smartphones and cars a little over a year ago, faces scrutiny over financial difficulties after reports that it has pulled out of CES 2027. Dreame told the South China Morning Post it had adjusted its CES participation to fit its annual plans and would keep expanding its global presence.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3378760/chinese-robot-vacuum-maker-dreame-faces-financial-scrutiny-amid-reports-ces-withdrawal  [Single source]
+
+Policy and chips
+
+US Senate unanimously passes three chip export bills after the Nvidia hearings
+The package, drawn from the AI Overwatch, Chip Security and Match Acts that died with the defence bill, would bar top AI chips and chipmaking tools from China and Iran and make firms track where advanced chips end up. Allies worry about knock-on rules, and the House is racing to vote before Christmas.
+For you: Chip location tracking would reach Singapore's data centres and distributors, the hub Megaspeed made a test case for US enforcement.
+Source: South China Morning Post — https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal  [Part of: Nvidia after Huang's return]
+
+Taiwan will investigate the 10 firms the US blacklisted over chip smuggling
+Taiwan's economy ministry says it will visit the companies added to the US Entity List on Friday and check whether they broke local export rules; some staff were already indicted alongside an Nvidia manager. Those named include Flying Tiger Technology and Long Wins, while Skardin blamed a former employee and Accton says it complies.
+Source: Business Times — https://www.businesstimes.com.sg/startups-tech/technology/taiwan-probe-firms-sanctioned-us-over-chip-diversion
+
+FAA whistleblower says a hasty AI rollout is confusing air traffic controllers
+Controller Michael Rejent told Congress the SMART system's recommendations contradicted local experts several times this autumn, adding work and risk, though he accepts it could help. FAA head Bryan Bedford is reportedly pushing for AI to take over some duties, such as supervising high-altitude traffic, after last month's nationwide ground stop.
+Source: TechCrunch — https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
+
+Fifty-cent kopi is back at Kopitiam until the 31st, a fair price for a Monday when Parliament, the House and the Nasdaq all go back to work.
+
+Issue 58. Built by your morning-brief agent at 7:21am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.

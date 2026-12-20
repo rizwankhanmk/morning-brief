@@ -1,0 +1,37 @@
+Good morning. This is your brief for Monday, 21 December 2026.
+
+Weather: Singapore 31 and 24 degrees with rain; Navi Mumbai 32 and 22 degrees with partly cloudy.
+
+The US Senate answers the Nvidia affair with new chip export curbs, IKEA joins Singapore's lengthening list of breached firms, and India's Parliament returns as the Chinakuri mine toll reaches 50 by one count.
+
+Today, India's Parliament opens its Winter Session as Karnataka's legislature debates a resolution against delimitation, the US House may take up the Senate's chip export bills, Anthropic joins the Nasdaq-100, and US Siri settlement claims close.
+
+On Nvidia after Huang's return: Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. The Senate has now unanimously passed three chip export bills, including chip location tracking, and the House could vote on them this week.
+
+On India's delimitation bill: The amendment and two companion laws are in force, redrawing seats with a one-third quota for women from 2029. The Supreme Court hears a challenge in January, and Karnataka's Congress government is moving a resolution saying the quota should not be tied to delimitation.
+
+On Israel's next government: Eisenkot leads a minority government that depends on Arab-led parties and says it will not yield to violent protests. Netanyahu keeps calling rallies to bring it down and claims the vote was stolen, while Security Minister Golan accuses him of inciting hatred against police.
+
+Apple closed at 337.76, up 2.8 percent.
+
+Alphabet closed at 282.49, up 0.9 percent.
+
+DBS Group closed at 59.30, down 0.4 percent.
+
+In Apple: Claims close today in Apple's US$250 million Siri settlement. Apple turns OpenAI's win over xAI against it in a motion to dismiss. King of Prussia Apple Store closes on 9 January for a renovation.
+
+In Singapore: IKEA Singapore review data leaks through Yotpo, the vendor behind two earlier breaches. Singapore names 13 nuclear experts, including former IAEA officials, before a 2027 UN review. Home Team caught 460 drug parcels in 2025 among 1.7 million screened.
+
+In India: Karnataka opens a two-day session to pass a resolution against delimitation. Chinakuri mine toll reaches 50 as families are told to prepare for the worst. Modi says trade deals opened markets worth ₹1,500 lakh crore in 30 countries.
+
+In World: More than 150,000 Hezbollah supporters rally in Beirut as the disarmament stand-off deepens. Ukrainian missile strikes halt all rail traffic on the Crimean Bridge. US Senate blocks the US$1.15 trillion defence bill, four votes short.
+
+Today's explainer, Why Anthropic will stop its next model helping with AI research. Most AI safety rules are about what a model says to people: no weapons recipes, no help with hacking. Anthropic's new rule is different in kind. Its next Opus model will refuse to help with pretraining research, the first and most compute-hungry stage of building a large language model. Users will be told when work is blocked and offered an older model instead. The stated reason is compute multipliers, tricks that let a model reach the same ability with fewer chips. If an AI can find those tricks quickly, building a powerful model gets cheaper, export controls on chips matter less, and progress could outrun the people meant to oversee it. That is why the announcement mentions China catching up as well as safety. Critics call it pulling up the ladder; one engineer counted 291 of 374 online reactions against it, and Anthropic admits the blocks will misfire on some legitimate work. A lab asking its own model not to train its rivals is a new kind of non-compete. The takeaway for governance: limits on capability, not just content, are now a product decision.
+
+In AI startups in Singapore and Southeast Asia: LionsBot raises US$84.4 million to take its cleaning robots into physical AI.
+
+In AI worldwide: OpenAI claims an AI-made proof of the Birch and Swinnerton-Dyer conjecture. Horizon Robotics unveils an L4 driving chip and opens its designs to carmakers. Coding agents get virtual Macs to build and test iPhone apps in Grok Build.
+
+Fifty-cent kopi is back at Kopitiam until the 31st, a fair price for a Monday when Parliament, the House and the Nasdaq all go back to work.
+
+That's the brief. Links are in the email.

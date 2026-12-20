@@ -101,6 +101,15 @@ ITEM_WORDS = (35, 60)
 PARA_WORDS = (45, 65)
 EXPLAINER_WORDS = {"weekday": (150, 250), "saturday": (250, 350)}
 TODAY_WORDS = (8, 45)
+SIGNOFF_WORDS = (6, 30)
+NUMBER_TEXT_WORDS = (3, 20)
+CLOSED_WORDS = (20, 60)
+ANSWER_WORDS = (80, 180)
+TRY_WORDS = (30, 70)
+QUIZ_N = 5
+HEADLINE_WORDS = (5, 16)
+MILESTONE_EVERY = 25
+BAR_FULL, BAR_EMPTY, BAR_LEN = "\u2587", "\u2581", 7   # ▇ ▁
 WHY_WORDS = (8, 30)
 MAX_WHY = 2
 CONFIDENCE = {"single-source": "Single source", "unverified": "Unverified", "contested": "Contested"}
@@ -141,6 +150,10 @@ def footer_text(data) -> str:
     applied = [a for a in data.get("applied", []) if a]
     if applied:
         text += " From your replies: " + "; ".join(applied) + "."
+    if data.get("issue"):
+        text = f"Issue {int(data['issue'])}. " + text
+    if data.get("milestone"):
+        text += " " + data["milestone"].strip()
     return text
 
 
@@ -210,6 +223,110 @@ def render_today(today: str) -> str:
     return (f"""
             <p style="margin:-14px 0 22px 0;font-family:{FONT};font-size:14px;line-height:1.5;color:{INK};">"""
             f"""<span style="font-weight:600;">Today</span>&nbsp; {esc(today)}</p>""")
+
+
+def bar(level) -> str:
+    n = max(0, min(BAR_LEN, int(level)))
+    return BAR_FULL * n + BAR_EMPTY * (BAR_LEN - n)
+
+
+def render_number(num) -> str:
+    if not num or not num.get("value"):
+        return ""
+    return (f"""
+            <p style="margin:-10px 0 22px 0;font-family:{FONT};font-size:14px;line-height:1.5;color:{INK};">"""
+            f"""<span style="font-size:22px;font-weight:700;letter-spacing:-0.01em;">{esc(num['value'])}</span> """
+            f"""<span style="font-weight:600;">{esc(num.get('label',''))}</span>&nbsp; """
+            f"""<span style="font-family:Menlo,Consolas,monospace;font-size:13px;color:{LINK};letter-spacing:1px;">{bar(num.get('bar', 0))}</span>&nbsp; """
+            f"""<span style="color:{SOFT};">{esc(num.get('text',''))}</span></p>""")
+
+
+def render_strip(heading: str, rows: list) -> str:
+    """A labelled left-ruled block of (bold lead, meta, text) rows, like the threads strip."""
+    if not rows:
+        return ""
+    out = [f"""
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:0 0 20px 0;border-left:3px solid {HAIR};">
+              <tr><td style="padding:0 0 6px 12px;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};">{esc(heading)}</td></tr>"""]
+    for lead, meta, text, link in rows:
+        m = f""" <span style="font-weight:400;color:{SOFT};">{esc(meta)}</span>""" if meta else ""
+        l = f""" <a href="{esc(link)}" style="color:{LINK};text-decoration:none;">source</a>""" if link else ""
+        out.append(f"""
+              <tr><td style="padding:0 0 8px 12px;font-family:{FONT};font-size:13px;line-height:1.5;color:{SOFT};">"""
+                   f"""<span style="font-weight:600;color:{INK};">{esc(lead)}</span>{m} &nbsp;{esc(text)}{l}</td></tr>""")
+    out.append("""
+            </table>""")
+    return "".join(out)
+
+
+def render_closed(closed) -> str:
+    return render_strip("Whatever happened to", [(c["title"], "", c["outcome"], c.get("url", "")) for c in closed if c.get("outcome")])
+
+
+def render_answer(ans) -> str:
+    if not ans or not ans.get("text"):
+        return ""
+    paras = [p.strip() for p in ans["text"].split("\n") if p.strip()]
+    srcs = ", ".join(f'<a href="{esc(s["url"])}" style="color:{LINK};text-decoration:none;">{esc(s["name"])}</a>' if s.get("url") else esc(s["name"]) for s in ans.get("sources", []) if s.get("name"))
+    body = "".join(f"""
+              <tr><td style="padding:0 0 8px 12px;font-family:{FONT};font-size:14px;line-height:1.55;color:{INK};">{esc(p)}</td></tr>""" for p in paras)
+    return (f"""
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:0 0 20px 0;border-left:3px solid {HAIR};">
+              <tr><td style="padding:0 0 6px 12px;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};">You asked</td></tr>
+              <tr><td style="padding:0 0 6px 12px;font-family:{FONT};font-size:15px;line-height:1.4;font-weight:600;color:{INK};">{esc(ans.get('question',''))}</td></tr>{body}"""
+            + (f"""
+              <tr><td style="padding:0 0 4px 12px;font-family:{FONT};font-size:13px;line-height:1.5;color:{SOFT};">Sources: {srcs}</td></tr>""" if srcs else "")
+            + """
+            </table>""")
+
+
+def render_block(title: str, subtitle: str, colour: str, inner: str) -> str:
+    """A section-styled block for the bottom of the email (quiz, answers, try)."""
+    return (f"""
+              <tr>
+                <td style="padding:24px 0 16px 0;border-top:1px solid {HAIR};">
+                  <p style="margin:0;font-family:{FONT};font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-0.01em;color:{colour};">{esc(title)}</p>"""
+            + (f"""
+                  <p style="margin:4px 0 0 0;font-family:{FONT};font-size:13px;line-height:1.4;color:{SOFT};">{esc(subtitle)}</p>""" if subtitle else "")
+            + f"""
+                </td>
+              </tr>
+              <tr><td style="padding:0 0 22px 0;">{inner}</td></tr>""")
+
+
+def render_quiz(quiz) -> str:
+    if not quiz:
+        return ""
+    qs = "".join(f"""
+                  <p style="margin:0 0 10px 0;font-family:{FONT};font-size:15px;line-height:1.5;color:{INK};"><span style="font-weight:600;">{i}.</span> {esc(q)}</p>""" for i, q in enumerate(quiz, 1))
+    return render_block("Friday quiz", "Five questions from this week's issues. Reply with your answers; the scores come on Sunday.", "#B0821A", qs)
+
+
+def render_answers(answers, score) -> str:
+    if not answers:
+        return ""
+    rows = "".join(f"""
+                  <p style="margin:0 0 10px 0;font-family:{FONT};font-size:15px;line-height:1.5;color:{INK};"><span style="font-weight:600;">{i}. {esc(a.get('q',''))}</span><br><span style="color:{SOFT};">{esc(a.get('a',''))}</span></p>""" for i, a in enumerate(answers, 1))
+    sub = score if score else "Friday's questions, answered."
+    return render_block("Quiz answers", sub, "#B0821A", rows)
+
+
+def render_try(tr) -> str:
+    if not tr or not tr.get("title"):
+        return ""
+    link = f""" <a href="{esc(tr['url'])}" style="color:{LINK};text-decoration:none;">{esc(tr.get('source') or 'Link')}</a>""" if tr.get("url") else ""
+    inner = (f"""
+                  <p style="margin:0 0 6px 0;font-family:{FONT};font-size:16px;line-height:1.35;font-weight:600;color:{INK};">{esc(tr['title'])}</p>
+                  <p style="margin:0 0 7px 0;font-family:{FONT};font-size:15px;line-height:1.55;color:{SOFT};">{esc(tr.get('text',''))}</p>
+                  <p style="margin:0;font-family:{FONT};font-size:13px;line-height:1.4;font-weight:500;color:{SOFT};">{esc((tr.get('kind') or '').capitalize())}{link}</p>""")
+    return render_block("One thing to try this weekend", "", "#2E8B6E", inner)
+
+
+def render_signoff(s: str) -> str:
+    if not s:
+        return ""
+    return f"""
+            <p style="margin:26px 0 0 0;font-family:{FONT};font-size:16px;line-height:1.5;color:{INK};">{esc(s)}</p>"""
 
 
 def render_threads(live) -> str:
@@ -365,11 +482,22 @@ def render_text(data, footer) -> str:
     lines += ["", data.get("lede", "")]
     if data.get("today"):
         lines.append("Today: " + data["today"])
+    num = data.get("number") or {}
+    if num.get("value"):
+        lines.append(f"{num['value']} {num.get('label','')}  {bar(num.get('bar',0))}  {num.get('text','')}".strip())
     live = live_threads(data)
     if live:
         lines += ["", "STILL DEVELOPING"]
         for t in live:
             lines.append(f"{t['title']}" + (f" (day {int(t['day'])})" if t.get("day") else "") + f": {t['status']}")
+    closed = [c for c in data.get("closed", []) if c.get("outcome")]
+    if closed:
+        lines += ["", "WHATEVER HAPPENED TO"]
+        for c in closed:
+            lines.append(f"{c['title']}: {c['outcome']}")
+    ans = data.get("answer") or {}
+    if ans.get("text"):
+        lines += ["", "YOU ASKED: " + ans.get("question", ""), ans["text"]]
     lines.append("")
     for s in data["stocks"]:
         lines.append(f"{s['ticker']}  {s.get('currency','')}{float(s['price']):,.2f}  {float(s['change']):+.2f} ({float(s['change_pct']):+.2f}%)")
@@ -402,6 +530,15 @@ def render_text(data, footer) -> str:
                 if i.get("thread") in threads:
                     tag.append("Part of: " + threads[i["thread"]])
                 lines += [f"Source: {i['source']} — {i.get('url','')}" + (f"  [{'; '.join(tag)}]" if tag else ""), ""]
+    tr = data.get("try") or {}
+    if tr.get("title"):
+        lines += ["ONE THING TO TRY THIS WEEKEND", "", tr["title"], tr.get("text", ""), tr.get("url", ""), ""]
+    if data.get("quiz"):
+        lines += ["FRIDAY QUIZ", ""] + [f"{i}. {q}" for i, q in enumerate(data["quiz"], 1)] + [""]
+    if data.get("answers"):
+        lines += ["QUIZ ANSWERS", data.get("score", ""), ""] + [f"{i}. {a.get('q','')}\n   {a.get('a','')}" for i, a in enumerate(data["answers"], 1)] + [""]
+    if data.get("signoff"):
+        lines += [data["signoff"], ""]
     lines += [footer]
     return "\n".join(lines).strip() + "\n"
 
@@ -445,6 +582,8 @@ def render_spoken(data) -> str:
         heads = [i["headline"] for i in all_items(section)][:3]
         if heads:
             out.append(f"In {section['title']}: " + " ".join(h.rstrip('.') + "." for h in heads))
+    if data.get("signoff"):
+        out.append(data["signoff"])
     out.append("That's the brief. Links are in the email.")
     return "\n\n".join(o for o in out if o) + "\n"
 
@@ -515,6 +654,52 @@ def check_writing(data):
         warn(f"today line is {len(today.split())} words, want one sentence of {TODAY_WORDS[0]} to {TODAY_WORDS[1]}")
     if today and "!" in today:
         warn("today line uses an exclamation mark")
+    wd = d.weekday()
+    s = data.get("signoff", "")
+    if not s:
+        warn("no 'signoff' (one closing sentence)")
+    elif not SIGNOFF_WORDS[0] <= len(s.split()) <= SIGNOFF_WORDS[1] or "!" in s:
+        warn(f"signoff is {len(s.split())} words, want {SIGNOFF_WORDS[0]} to {SIGNOFF_WORDS[1]} and no exclamation mark")
+    num = data.get("number")
+    if not num or not num.get("value"):
+        warn("no 'number' (one figure of the day: value, label, bar 0 to 7, text)")
+    else:
+        if not NUMBER_TEXT_WORDS[0] <= len(num.get("text", "").split()) <= NUMBER_TEXT_WORDS[1]:
+            warn(f"number text is {len(num.get('text','').split())} words, want {NUMBER_TEXT_WORDS[0]} to {NUMBER_TEXT_WORDS[1]}")
+        if not isinstance(num.get("bar", 0), int) or not 0 <= num.get("bar", 0) <= BAR_LEN:
+            warn(f"number bar must be an integer 0 to {BAR_LEN}")
+    for c in data.get("closed", []):
+        n = len(c.get("outcome", "").split())
+        if not CLOSED_WORDS[0] <= n <= CLOSED_WORDS[1]:
+            warn(f"closed thread '{c.get('title','?')}' outcome is {n} words, want {CLOSED_WORDS[0]} to {CLOSED_WORDS[1]}")
+    ans = data.get("answer")
+    if ans:
+        n = len(ans.get("text", "").split())
+        if not ANSWER_WORDS[0] <= n <= ANSWER_WORDS[1]:
+            warn(f"answer is {n} words, want {ANSWER_WORDS[0]} to {ANSWER_WORDS[1]}")
+        if not ans.get("question"):
+            warn("answer has no 'question'")
+    quiz = data.get("quiz", [])
+    if wd == 4 and len(quiz) != QUIZ_N:
+        warn(f"Friday needs a 'quiz' of {QUIZ_N} questions ({len(quiz)} given)")
+    if quiz and wd != 4:
+        warn("quiz is for Fridays only; fine in the reference, drop it in a real issue")
+    answers = data.get("answers", [])
+    if wd == 6 and len(answers) != QUIZ_N:
+        warn(f"Sunday needs 'answers' to Friday's {QUIZ_N} questions ({len(answers)} given)")
+    if answers and wd != 6:
+        warn("answers are for Sundays only; fine in the reference, drop them in a real issue")
+    tr = data.get("try")
+    if wd == 5 and not (tr and tr.get("title")):
+        warn("Saturday needs 'try' (one thing to try this weekend: title, text, url, kind)")
+    if tr and tr.get("title"):
+        n = len(tr.get("text", "").split())
+        if not TRY_WORDS[0] <= n <= TRY_WORDS[1]:
+            warn(f"try text is {n} words, want {TRY_WORDS[0]} to {TRY_WORDS[1]}")
+        if wd != 5:
+            warn("try is for Saturdays only; fine in the reference, drop it in a real issue")
+    if not data.get("issue"):
+        warn("no 'issue' number (from briefs/stats.json)")
     for t in data.get("threads", []):
         n = len(t.get("status", "").split())
         if t.get("status") and not 15 <= n <= 60:
@@ -545,6 +730,9 @@ def check_writing(data):
                 warn(f"{title}: '{item['headline'][:50]}' summary is {n} words, want {lo} to {hi}")
             if "!" in item["headline"] or "!" in item["summary"]:
                 warn(f"{title}: '{item['headline'][:50]}' uses an exclamation mark")
+            hw = len(item["headline"].split())
+            if not HEADLINE_WORDS[0] <= hw <= HEADLINE_WORDS[1]:
+                warn(f"{title}: headline '{item['headline'][:50]}' is {hw} words, want {HEADLINE_WORDS[0]} to {HEADLINE_WORDS[1]}")
             if item.get("why"):
                 whys += 1
                 m = len(item["why"].split())
@@ -587,6 +775,26 @@ def check_links_and_sources(data):
                 seen_urls.setdefault(url, headline)
 
 
+BALANCE_EXEMPT = {"Apple", "Explainer", "AI in Singapore"}   # Apple's groups are outlets by design
+
+
+def check_balance(data):
+    """No single outlet may supply more than half of a news section's items."""
+    for section in data["sections"]:
+        title = section["title"]
+        if title in BALANCE_EXEMPT:
+            continue
+        items = all_items(section)
+        if len(items) < 3:
+            continue
+        counts = {}
+        for i in items:
+            counts[i["source"]] = counts.get(i["source"], 0) + 1
+        top, n = max(counts.items(), key=lambda kv: kv[1])
+        if n * 2 > len(items):
+            warn(f"{title}: {n} of {len(items)} items are from {top}; no outlet may supply more than half a section, swap at least {n - len(items) // 2} for another outlet")
+
+
 def check_previous(data, previous_path):
     try:
         prev = json.loads(pathlib.Path(previous_path).read_text(encoding="utf-8"))
@@ -627,9 +835,14 @@ def main(path: str, previous):
         .replace("{{DATE_LINE}}", esc(nice_date(data["date"])))
         .replace("{{WEATHER}}", render_weather(data.get("weather", [])))
         .replace("{{LEDE}}", esc(data.get("lede", "")) + "</p>" + render_today(data.get("today", "")).lstrip("\n")
-                 + render_threads(live_threads(data)).lstrip("\n") + "<p style=\"display:none;\">")
+                 + render_number(data.get("number")).lstrip("\n")
+                 + render_threads(live_threads(data)).lstrip("\n")
+                 + render_closed(data.get("closed", [])).lstrip("\n")
+                 + render_answer(data.get("answer")).lstrip("\n") + "<p style=\"display:none;\">")
         .replace("{{STOCKS}}", render_stocks(data["stocks"], data.get("stocks_note", ""), data.get("indices", [])))
-        .replace("{{SECTIONS}}", "".join(render_section(s, threads) for s in data["sections"]))
+        .replace("{{SECTIONS}}", "".join(render_section(s, threads) for s in data["sections"])
+                 + render_try(data.get("try")) + render_quiz(data.get("quiz", [])) + render_answers(data.get("answers", []), data.get("score", "")))
+        .replace("{{SIGNOFF}}", render_signoff(data.get("signoff", "")))
         .replace("{{FOOTER}}", esc(footer))
     )
     src.with_suffix(".html").write_text(html_out, encoding="utf-8")
@@ -640,6 +853,7 @@ def main(path: str, previous):
     check_shape(data)
     check_writing(data)
     check_links_and_sources(data)
+    check_balance(data)
     if previous:
         check_previous(data, previous)
     size = len(html_out.encode("utf-8"))
