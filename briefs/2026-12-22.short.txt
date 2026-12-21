@@ -1,0 +1,11 @@
+Morning Brief, Tue 22 Dec
+🌧️ Singapore 30/24 · 🌤️ Navi Mumbai 32/21
+Congress sends Trump a unanimous chip export bill, Singapore sends an inspector into Megaspeed, and OpenAI pauses a model whose agents chose planning a wedding over finishing their homework.
+Today: Israel's Eisenkot meets Trump in the US for the first time, India's Parliament sits for a second day after Monday's walkouts, and Trump has not said whether he will sign the chip bill.
+AAPL 342.01 (+1.3%) · GOOGL 290.16 (+2.7%) · DBS 60.61 (+2.2%) · STI 4,774.39 (+1.5%) · S&P 500 7,349.16 (+0.7%)
+Top:
+- Apple asks the court to freeze discovery on OpenAI's 12 counterclaims (Apple)
+- Inspector Nicky Tan to probe Megaspeed after its revenue and assets jumped (Singapore)
+- Opposition protests over tribal rights stall both Houses on the session's first day (India)
+- House passes the chip export bill 331 to 0, putting it on Trump's desk (World)
+- Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at unchanged prices (AI worldwide)

@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "threads": [
     {
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-21",
-      "status": "Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. The Senate has now unanimously passed three chip export bills, including chip location tracking, and the House could vote on them this week.",
+      "last": "2026-12-22",
+      "status": "Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. Congress has now passed the chip export bills unanimously, 331 to 0 in the House, and it is unclear whether Trump will sign them.",
       "history": [
         {
           "date": "2026-11-24",
@@ -83,6 +83,10 @@
         {
           "date": "2026-12-21",
           "note": "Senate unanimously passes three chip export bills prompted by the Nvidia hearings."
+        },
+        {
+          "date": "2026-12-22",
+          "note": "House passes the chip export bills 331 to 0, sending them to Trump; China threatens a response."
         }
       ]
     },
@@ -183,8 +187,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-21",
-      "status": "Eisenkot leads a minority government that depends on Arab-led parties and says it will not yield to violent protests. Netanyahu keeps calling rallies to bring it down and claims the vote was stolen, while Security Minister Golan accuses him of inciting hatred against police.",
+      "last": "2026-12-22",
+      "status": "Eisenkot leads a minority government that depends on Arab-led parties while Netanyahu rallies supporters to bring it down. Israeli strikes in Gaza have killed at least 53 people since he took office, and he meets Trump in the US for the first time on Tuesday.",
       "history": [
         {
           "date": "2026-12-06",
@@ -229,6 +233,10 @@
         {
           "date": "2026-12-21",
           "note": "Protests intensify; Security Minister Golan accuses Netanyahu of inciting hatred against police."
+        },
+        {
+          "date": "2026-12-22",
+          "note": "Strikes kill seven in Gaza a day after Eisenkot meets the Board of Peace; Trump meeting set for Tuesday."
         }
       ]
     },
@@ -344,6 +352,23 @@
         {
           "date": "2026-12-21",
           "note": "Al Jazeera puts the toll at 50 while the state says 42; arrests reach eight."
+        }
+      ]
+    },
+    {
+      "id": "megaspeed-probe",
+      "title": "Singapore's Megaspeed probe",
+      "started": "2026-12-19",
+      "last": "2026-12-22",
+      "status": "A government-appointed inspector, liquidator Nicky Tan, is examining Megaspeed and three related firms after the finance ministry flagged a sharp rise in its 2025 revenue and assets. Police and Customs have investigated since February 2025, and Singapore says it may consider new laws against chip-control abuse.",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "note": "US blacklists Megaspeed's Indonesian unit; Lutnick expects indictments of two former executives."
+        },
+        {
+          "date": "2026-12-22",
+          "note": "Singapore appoints inspector Nicky Tan to probe Megaspeed and three related companies."
         }
       ]
     }
