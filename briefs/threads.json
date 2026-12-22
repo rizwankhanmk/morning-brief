@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "threads": [
     {
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-22",
-      "status": "Huang remains CEO on a US$1 salary while New York's attorney general examines the board and senators want directors to testify in January. Congress has now passed the chip export bills unanimously, 331 to 0 in the House, and it is unclear whether Trump will sign them.",
+      "last": "2026-12-23",
+      "status": "S&P has cut Nvidia one notch to AA-, the first downgrade by a major agency, citing weak oversight, and Huang has apologised to staff in a year-end letter. The chip export bills await Trump's signature while Chinese buyers line up Intel chips instead.",
       "history": [
         {
           "date": "2026-11-24",
@@ -87,6 +87,10 @@
         {
           "date": "2026-12-22",
           "note": "House passes the chip export bills 331 to 0, sending them to Trump; China threatens a response."
+        },
+        {
+          "date": "2026-12-23",
+          "note": "S&P cuts Nvidia to AA-; Huang apologises to staff; Chinese giants pledge to buy 2 million Intel chips."
         }
       ]
     },
@@ -94,8 +98,8 @@
       "id": "india-delimitation",
       "title": "India's delimitation bill",
       "started": "2026-11-26",
-      "last": "2026-12-21",
-      "status": "The amendment and two companion laws are in force, redrawing seats with a one-third quota for women from 2029. The Supreme Court hears a challenge in January, and Karnataka's Congress government is moving a resolution saying the quota should not be tied to delimitation.",
+      "last": "2026-12-23",
+      "status": "The amendment and two companion laws are in force, with a Supreme Court challenge due in January. Karnataka's legislature has passed a resolution rejecting the amendment and Jharkhand's Assembly rejected it by voice vote, both symbolic since the law already stands.",
       "history": [
         {
           "date": "2026-11-26",
@@ -180,6 +184,10 @@
         {
           "date": "2026-12-21",
           "note": "Karnataka opens a special session to pass a resolution against delimitation."
+        },
+        {
+          "date": "2026-12-23",
+          "note": "Karnataka passes a resolution rejecting the amendment; Jharkhand's Assembly rejects it by voice vote."
         }
       ]
     },
@@ -187,8 +195,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-22",
-      "status": "Eisenkot leads a minority government that depends on Arab-led parties while Netanyahu rallies supporters to bring it down. Israeli strikes in Gaza have killed at least 53 people since he took office, and he meets Trump in the US for the first time on Tuesday.",
+      "last": "2026-12-23",
+      "status": "Eisenkot has met Trump at Mar-a-Lago, where Trump praised him and showed no sign of backing Netanyahu's protest campaign. Eisenkot wants to curb Iran's nuclear programme without a new war, while his minority government still leans on Arab-led parties.",
       "history": [
         {
           "date": "2026-12-06",
@@ -237,6 +245,10 @@
         {
           "date": "2026-12-22",
           "note": "Strikes kill seven in Gaza a day after Eisenkot meets the Board of Peace; Trump meeting set for Tuesday."
+        },
+        {
+          "date": "2026-12-23",
+          "note": "Eisenkot meets Trump at Mar-a-Lago; Trump praises him and keeps his distance from Netanyahu's protests."
         }
       ]
     },
@@ -294,35 +306,6 @@
       ]
     },
     {
-      "id": "g20-miami",
-      "title": "Trump's G20 in Miami",
-      "started": "2026-12-14",
-      "last": "2026-12-18",
-      "status": "The Miami summit ended with a declaration that omits Ukraine and climate language and lacks Brazil's endorsement. India's interim trade deal with the US, agreed on the sidelines, leaves about 30 per cent of its US exports facing an extra 17 per cent tariff, by New Delhi's count.",
-      "history": [
-        {
-          "date": "2026-12-14",
-          "note": "A divided summit opens in Miami without South Africa or Ukraine."
-        },
-        {
-          "date": "2026-12-15",
-          "note": "Putin addresses leaders by video; India and the US conclude interim deal talks; Burnham pitches an AI pact."
-        },
-        {
-          "date": "2026-12-16",
-          "note": "Declaration omits Ukraine after the Lavrov photo row; PM Wong urges faster use of AI."
-        },
-        {
-          "date": "2026-12-17",
-          "note": "Brazil declines to endorse the Doral Declaration; India's former sherpa says that breaks G20 tradition."
-        },
-        {
-          "date": "2026-12-18",
-          "note": "India's commerce secretary says about 30 per cent of exports to the US face the extra 17 per cent tariff."
-        }
-      ]
-    },
-    {
       "id": "asansol-mine",
       "title": "Bengal's Chinakuri mine blast",
       "started": "2026-12-16",
@@ -359,8 +342,8 @@
       "id": "megaspeed-probe",
       "title": "Singapore's Megaspeed probe",
       "started": "2026-12-19",
-      "last": "2026-12-22",
-      "status": "A government-appointed inspector, liquidator Nicky Tan, is examining Megaspeed and three related firms after the finance ministry flagged a sharp rise in its 2025 revenue and assets. Police and Customs have investigated since February 2025, and Singapore says it may consider new laws against chip-control abuse.",
+      "last": "2026-12-23",
+      "status": "Inspector Nicky Tan is examining Megaspeed and three related firms, including Aurica, one of 13 Singapore companies the US blacklisted on 18 December. Several of the 13 share addresses and officers with people already charged here over false declarations about where servers were going.",
       "history": [
         {
           "date": "2026-12-19",
@@ -369,6 +352,10 @@
         {
           "date": "2026-12-22",
           "note": "Singapore appoints inspector Nicky Tan to probe Megaspeed and three related companies."
+        },
+        {
+          "date": "2026-12-23",
+          "note": "Straits Times maps links among the 13 Singapore firms blacklisted on 18 December, including Aurica."
         }
       ]
     }
@@ -513,6 +500,36 @@
         }
       ],
       "retired": "2026-12-19"
+    },
+    {
+      "id": "g20-miami",
+      "title": "Trump's G20 in Miami",
+      "started": "2026-12-14",
+      "last": "2026-12-18",
+      "status": "The Miami summit ended with a declaration that omits Ukraine and climate language and lacks Brazil's endorsement. India's interim trade deal with the US, agreed on the sidelines, leaves about 30 per cent of its US exports facing an extra 17 per cent tariff, by New Delhi's count.",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "note": "A divided summit opens in Miami without South Africa or Ukraine."
+        },
+        {
+          "date": "2026-12-15",
+          "note": "Putin addresses leaders by video; India and the US conclude interim deal talks; Burnham pitches an AI pact."
+        },
+        {
+          "date": "2026-12-16",
+          "note": "Declaration omits Ukraine after the Lavrov photo row; PM Wong urges faster use of AI."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Brazil declines to endorse the Doral Declaration; India's former sherpa says that breaks G20 tradition."
+        },
+        {
+          "date": "2026-12-18",
+          "note": "India's commerce secretary says about 30 per cent of exports to the US face the extra 17 per cent tariff."
+        }
+      ],
+      "retired": "2026-12-23"
     }
   ]
 }

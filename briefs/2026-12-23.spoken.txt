@@ -1,0 +1,35 @@
+Good morning. This is your brief for Wednesday, 23 December 2026.
+
+Weather: Singapore 30 and 24 degrees with rain; Navi Mumbai 32 and 21 degrees with partly cloudy.
+
+Grab's fees climb for a third year, S&P becomes the first big agency to cut Nvidia's rating, and a Singapore judge was unmoved by an AI-enlarged photo of diamonds.
+
+Today, Trump has still not said whether he will sign the chip export bills, Modi campaigns in Hapur for the UP polls, and Orchard Road's Christmas Eve crowd controls begin tomorrow evening.
+
+On Nvidia after Huang's return: S&P has cut Nvidia one notch to AA-, the first downgrade by a major agency, citing weak oversight, and Huang has apologised to staff in a year-end letter. The chip export bills await Trump's signature while Chinese buyers line up Intel chips instead.
+
+On India's delimitation bill: The amendment and two companion laws are in force, with a Supreme Court challenge due in January. Karnataka's legislature has passed a resolution rejecting the amendment and Jharkhand's Assembly rejected it by voice vote, both symbolic since the law already stands.
+
+On Israel's next government: Eisenkot has met Trump at Mar-a-Lago, where Trump praised him and showed no sign of backing Netanyahu's protest campaign. Eisenkot wants to curb Iran's nuclear programme without a new war, while his minority government still leans on Arab-led parties.
+
+Apple closed at 341.54, down 0.1 percent.
+
+Alphabet closed at 289.92, down 0.1 percent.
+
+DBS Group closed at 60.50, down 0.2 percent.
+
+In Apple: Turning on Siri AI can cut some smart home gadgets off from Siri. Photos edited with Apple's AI now carry signed metadata you can check. iPhones still on iOS 26 miss a second week of security fixes.
+
+In Singapore: Grab rides and deliveries cost more from 1 January as fees rise again. Thirteen more Singapore firms land on the US chip blacklist, several linked to charged executives. RTS Link to Johor Bahru will cost S$9 one way, above earlier estimates.
+
+In India: Karnataka and Jharkhand legislatures reject the delimitation amendment, though it is already law. Cyberattack knocks the weather department's websites offline for nearly a week. IT ministry summons Meta after calling its glitch explanation for takedowns inadequate.
+
+In World: Trump welcomes Eisenkot at Mar-a-Lago and keeps his distance from Netanyahu. SpaceX catches both halves of Starship for the first time. Red Cross challenges a US$25 million sale of its headquarters to Trump's library foundation.
+
+Today's explainer, Why a Singapore company can stay quiet about a breach. After two months of breach announcements, a fair question is why some firms speak up in two days and others take years. The answer is that Singapore's Personal Data Protection Act asks for two kinds of notice, and neither is a public announcement. The first goes to the regulator. A breach affecting 500 or more people, or one likely to cause significant harm, must be reported to the PDPC once the firm has assessed it. The second goes to the people affected, but only where significant harm is likely, such as leaked financial or identity details. Telling everyone else is voluntary. That is why Koufu customers heard six months after a May breach, and why one law firm's 2023 incident surfaced only when the PDPC published its fine last month. Waiting has reasons: forensics, sealing the hole, working out who was hit. It also has costs, because people cannot change passwords or watch their accounts for a leak they do not know about. The takeaway for anyone building data products: the law sets a floor, and trust is decided above it. A breach plan that says who is told, when and by whom is cheaper to write before the incident than during it.
+
+In AI worldwide: DeepSeek's newest open model tops a hacking benchmark, breaching systems for 23 US cents. Moonshot rolls out Kimi K3.2 Flash with a million-token window and open weights to come. Meta lets Muse agents negotiate with each other to plan your week.
+
+Starship came home in one piece, both halves of it; may your year-end travel go at least half as smoothly.
+
+That's the brief. Links are in the email.

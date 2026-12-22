@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-23",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 30,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "partly-cloudy",
+      "high": 32,
+      "low": 21
+    }
+  ],
+  "lede": "Grab's fees climb for a third year, S&P becomes the first big agency to cut Nvidia's rating, and a Singapore judge was unmoved by an AI-enlarged photo of diamonds.",
+  "subject_tail": "Grab fees rise to S$1.40, and S&P cuts Nvidia to AA-",
+  "today": "Trump has still not said whether he will sign the chip export bills, Modi campaigns in Hapur for the UP polls, and Orchard Road's Christmas Eve crowd controls begin tomorrow evening.",
+  "number": {
+    "value": "S$1.40",
+    "label": "Grab's platform fee per ride from 1 January",
+    "bar": 7,
+    "text": "its highest yet and double the 70 cents riders paid until two years ago"
+  },
+  "quote": {
+    "text": "I deeply regret my personal failings and the pain they brought you.",
+    "who": "Jensen Huang, in a year-end letter to Nvidia staff",
+    "source": "South China Morning Post",
+    "url": "https://www.scmp.com/tech/article/3378951/nvidias-jensen-huang-stresses-us-national-security-importance-letter-staff"
+  },
+  "threads": [
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "started": "2026-11-24",
+      "last": "2026-12-23",
+      "status": "S&P has cut Nvidia one notch to AA-, the first downgrade by a major agency, citing weak oversight, and Huang has apologised to staff in a year-end letter. The chip export bills await Trump's signature while Chinese buyers line up Intel chips instead."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "started": "2026-11-26",
+      "last": "2026-12-23",
+      "status": "The amendment and two companion laws are in force, with a Supreme Court challenge due in January. Karnataka's legislature has passed a resolution rejecting the amendment and Jharkhand's Assembly rejected it by voice vote, both symbolic since the law already stands."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-23",
+      "status": "Eisenkot has met Trump at Mar-a-Lago, where Trump praised him and showed no sign of backing Netanyahu's protest campaign. Eisenkot wants to curb Iran's nuclear programme without a new war, while his minority government still leans on Arab-led parties."
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-21",
+      "status": "Singapore's run of breaches since late October now includes IKEA Singapore, whose review data leaked through Yotpo, the vendor behind the Robinsons and Beyond The Vines cases. Seedly's leak of some users' bank details and Changi's 1.7 million passport records remain the most serious. The PDPC and CSA are following up each one."
+    },
+    {
+      "id": "asansol-mine",
+      "title": "Bengal's Chinakuri mine blast",
+      "started": "2026-12-16",
+      "last": "2026-12-21",
+      "status": "The 13 December blast at the Chinakuri colliery has killed 50 by Al Jazeera's count, while West Bengal still puts the toll at 42 with eight more bodies located. Eight people are under arrest, and families have been told to prepare for the worst as rescuers near the last sections."
+    },
+    {
+      "id": "megaspeed-probe",
+      "title": "Singapore's Megaspeed probe",
+      "started": "2026-12-19",
+      "last": "2026-12-23",
+      "status": "Inspector Nicky Tan is examining Megaspeed and three related firms, including Aurica, one of 13 Singapore companies the US blacklisted on 18 December. Several of the 13 share addresses and officers with people already charged here over false declarations about where servers were going."
+    }
+  ],
+  "closed": [
+    {
+      "id": "g20-miami",
+      "title": "Trump's G20 in Miami",
+      "outcome": "It ended without a true consensus: the Doral Declaration dropped Ukraine and climate language and Brazil refused to endorse it. India left with an interim US trade deal that still leaves about 30 per cent of its US exports facing an extra 17 per cent tariff.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/only-30-exports-to-face-17-additional-us-tariff-comm-secretary-rajesh-agrawal/articleshow/136833048.cms"
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 341.54,
+      "change": -0.47,
+      "change_pct": -0.14
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 289.92,
+      "change": -0.24,
+      "change_pct": -0.08
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 60.5,
+      "change": -0.11,
+      "change_pct": -0.18
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4784.02,
+      "change": 9.63,
+      "change_pct": 0.2
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7318.07,
+      "change": -31.09,
+      "change_pct": -0.42
+    }
+  ],
+  "stocks_note": "Latest completed closes: New York, Tuesday 22 December (AAPL, GOOGL, S&P 500) and SGX, Tuesday 22 December (DBS, STI), read from Yahoo Finance after the usual feed was rate-limited. No earnings dates for the holdings turned up in today's sources.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "feed apple_official https://www.apple.com/newsroom/rss-feed.rss: reachable but nothing in the last 72h",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h"
+  ],
+  "issue": 60,
+  "signoff": "Starship came home in one piece, both halves of it; may your year-end travel go at least half as smoothly.",
+  "odd": {
+    "headline": "A woman crossed the Causeway 12 times as her twin, answering to her sister's name",
+    "text": "Arwen Ooi lost her passport, so she took her twin Eowyn's from their shared room and used it 12 times, travelling by private car to avoid biometric checks. She was caught only when narcotics officers stopped the car at Woodlands in April. She was jailed for about two years and three months.",
+    "source": "CNA",
+    "url": "https://www.channelnewsasia.com/singapore/woman-jailed-use-twin-sister-passport-6731551"
+  },
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Nothing new on the Newsroom since last week, but Apple has posted a South Korean regulator's corrective order at the top of its Korean App Store page, saying it imposed a payment method, delayed reviews and charged local developers more. It also announced Wio Bank as the first UAE issuer offering Apple Pay instalments, interest-free on plans started this month.",
+        "source": "MacRumors",
+        "url": "https://www.macrumors.com/2026/12/22/apple-app-store-violations-on-website/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "Turning on Siri AI can cut some smart home gadgets off from Siri",
+              "summary": "A new Apple support note warns that switching the Home app to Siri AI may leave some third-party accessories, built for the older assistant, without voice control. Apple does not name them. The fix is to switch any HomePod back to Siri Classic in Home settings, a week after Siri AI reached HomePod mini 2.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/"
+            },
+            {
+              "headline": "Photos edited with Apple's AI now carry signed metadata you can check",
+              "summary": "iOS 27.3 adds digitally signed metadata to images created or edited with Apple's AI tools, recording when and that AI was used, on top of the SynthID watermarks added in 27.2. Apple's checker web page reads a JPEG or HEIF file locally in the browser, so the image is never uploaded.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "iPhones still on iOS 26 miss a second week of security fixes",
+              "summary": "Apple's 21 December fixes reached iOS 27.3.1, iOS 18.7.13 for the oldest phones and iPadOS 26 for iPads that cannot upgrade, but not iPhones on iOS 26. Its last update there came on 9 November. Every iPhone that runs iOS 26 can run iOS 27, so Apple appears to expect owners to move.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/22/apple-appears-to-have-ended-ios-26-updates/"
+            },
+            {
+              "headline": "Apple's US$119 blood test flags a heart marker a reviewer's doctors never checked",
+              "summary": "MacRumors paid for the new lab test in the iOS 27.3 Health app, booked through Quest in the US. Four vials covered more than 50 biomarkers, results took a week, and the app flagged a high Lp(a) reading, a largely genetic cholesterol risk. The reviewer found the alerts alarming and the explanations hard to find.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "Grab rides and deliveries cost more from 1 January as fees rise again",
+          "summary": "Grab will raise its platform and partner fee to S$1.40 per ride, from S$1.20, and to 70 cents per delivery, from 60 cents. It says the money funds higher CPF contributions under the Platform Workers Act and partner welfare. It is the third year-end increase running; the 90-cent fuel surcharge stays until February.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/grab-to-increase-platform-and-partner-fees-from-jan-1"
+        },
+        {
+          "headline": "Thirteen more Singapore firms land on the US chip blacklist, several linked to charged executives",
+          "summary": "The US added 13 Singapore entities to its export blacklist on 18 December, joining Megaspeed and two others. Straits Times checks found clusters sharing addresses in Ang Mo Kio and Marina Bay and officers charged here in 2025 over false declarations. Aurica, one of them, is among four firms Singapore's inspector is examining.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/who-are-the-13-singapore-firms-hit-by-the-latest-us-trade-blacklist",
+          "thread": "megaspeed-probe",
+          "why": "Singapore now has 16 firms on the list, so the US-China chip squeeze you follow is landing on local companies, not just abroad."
+        },
+        {
+          "headline": "RTS Link to Johor Bahru will cost S$9 one way, above earlier estimates",
+          "summary": "The cross-border train will charge S$9 from Woodlands North and RM9 from Bukit Chagar, in the currency of departure. Malaysia's transport minister had suggested S$5 to S$7 in February. Service runs 6am to midnight from February 2027, with no booking needed; the 4km line was delayed from end-2026 for safety certification.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/asia/johor-bahru-singapore-rts-link-6731496"
+        },
+        {
+          "headline": "Flu stays elevated through the holidays as travel hotspots report early outbreaks",
+          "summary": "The Communicable Diseases Agency expects flu activity to remain high in the coming weeks as South Korea, the UK and the US face early seasons. Some clinics are stocking up on vaccines. National data shows some easing: the share of flu-like samples testing positive fell from 41 to 28 per cent in early December.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/flu-cases-elevated-season-early-overseas-countries-6731501"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Karnataka and Jharkhand legislatures reject the delimitation amendment, though it is already law",
+          "summary": "Karnataka's legislature passed a resolution welcoming the one-third quota for women but rejecting its link to delimitation, which it says penalises states that curbed population growth. Jharkhand's Assembly rejected the amendment by voice vote. The BJP called both moves meaningless because Parliament's law is already in force.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
+          "thread": "india-delimitation"
+        },
+        {
+          "headline": "Cyberattack knocks the weather department's websites offline for nearly a week",
+          "summary": "The India Meteorological Department says an attack disrupted mausam.gov.in and linked sites, its main public channel for forecasts. The landing page returned late on Monday but many links are still down; data collection was unaffected. It comes as El Niño and possible Bay of Bengal cyclones make forecasts especially important.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece"
+        },
+        {
+          "headline": "IT ministry summons Meta after calling its glitch explanation for takedowns inadequate",
+          "summary": "The electronics and IT ministry has summoned Meta officials to explain the removal and blocking of posts on Instagram and Facebook. Meta blamed a technical glitch and apologised. It is the second standoff this year, after Facebook briefly restricted a post by Prime Minister Modi in July and Meta promised extra checks.",
+          "source": "Indian Express",
+          "url": "https://indianexpress.com/article/india/india-government-meity-summons-meta-takedowns-blocking-instagram-facebook-posts-narendra-modi-11016572/"
+        },
+        {
+          "headline": "Projectiles hit three tankers in West Asia in one day; all 35 Indian crew safe",
+          "summary": "Shipping minister Sarbananda Sonowal said projectiles struck an LPG tanker in the Strait of Hormuz, a crude tanker at Iraq's Basrah anchorage and another off Sohar in Oman on 21 December. The ships carried 5, 28 and 2 Indian seafarers, all accounted for with no injuries. No one has claimed the attacks.",
+          "source": "Indian Express",
+          "url": "https://indianexpress.com/article/india/35-indian-seafarers-safe-projectiles-strike-tankers-strait-of-hormuz-iraq-gulf-of-oman-west-asia-sarbananda-sonowal-11016877/"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Trump welcomes Eisenkot at Mar-a-Lago and keeps his distance from Netanyahu",
+          "summary": "Trump called Israel's new prime minister a nice man and plenty tough as they met in Florida. Eisenkot put Iran's nuclear programme first, including seizing 440kg of enriched uranium, but says he is not seeking renewed war or regime change. Trump has not backed Netanyahu's campaign against the new government.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+          "thread": "israel-eisenkot"
+        },
+        {
+          "headline": "SpaceX catches both halves of Starship for the first time",
+          "summary": "After 14 orbits and a 22-hour flight, Starship's upper stage descended over the Texas coast and was caught by the launch tower's arms, following its Super Heavy booster. No rocket has been fully reused before. NASA needs Starship for Artemis docking practice next summer; last month's attempt caught the ship but lost the booster.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
+        },
+        {
+          "headline": "Red Cross challenges a US$25 million sale of its headquarters to Trump's library foundation",
+          "summary": "The administration agreed to sell the Red Cross's century-old Washington complex, assessed at US$111.8 million, to the Trump Presidential Library Foundation without open bidding. Red Cross chief Cliff Holtz says the charity was never consulted and a 1913 charter makes the site its permanent home. The GSA says it followed the law.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org"
+        },
+        {
+          "headline": "Russia and Ukraine target bridges before the first 48-hour Christmas ceasefire",
+          "summary": "A three-hour Russian attack killed six in Zaporizhzhia and cut power to about 60,000 homes, and Zelensky says Moscow wants to split the city by destroying its bridges. Ukrainian drones halted traffic on a bridge into Crimea. The first of three short ceasefires starts at 23:00 local time on Christmas Eve.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "Why a Singapore company can stay quiet about a breach",
+        "summary": "After two months of breach announcements, a fair question is why some firms speak up in two days and others take years. The answer is that Singapore's Personal Data Protection Act asks for two kinds of notice, and neither is a public announcement.\nThe first goes to the regulator. A breach affecting 500 or more people, or one likely to cause significant harm, must be reported to the PDPC once the firm has assessed it. The second goes to the people affected, but only where significant harm is likely, such as leaked financial or identity details. Telling everyone else is voluntary. That is why Koufu customers heard six months after a May breach, and why one law firm's 2023 incident surfaced only when the PDPC published its fine last month.\nWaiting has reasons: forensics, sealing the hole, working out who was hit. It also has costs, because people cannot change passwords or watch their accounts for a leak they do not know about.\nThe takeaway for anyone building data products: the law sets a floor, and trust is decided above it. A breach plan that says who is told, when and by whom is cheaper to write before the incident than during it.",
+        "sources": [
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/singapore-data-breach-public-disclosure-obligations-6729501"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "A district judge said she was disturbed that a diamond maker used generative AI to enlarge an illegible photo offered as proof of delivery; his lawyers withdrew it. Punggol Digital District becomes Singapore's first robot precinct in early 2027. And a Business Times review says Singapore-based AI firms now enter seven markets, on average, within a year of founding.",
+        "sources": [
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/court-disturbed-ai-enhance-photo-evidence-6731676"
+          },
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/robots-punggol-digital-district-food-delivery-cleaning-6731251"
+          },
+          {
+            "name": "Business Times",
+            "url": "https://www.businesstimes.com.sg/startups-tech/technology/promise-proof-what-2027-asks-south-east-asias-tech-ecosystem"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "DeepSeek's newest open model tops a hacking benchmark, breaching systems for 23 US cents",
+              "summary": "DeepSeek-V4.1-Flash-1214, released last week with open weights, scored 33.43 of 100 on cyber offence in tests by US start-up Thoughtful Lab, ahead of Alibaba's Qwen4 Max at 28.22. In simulated networks it compromised several systems for as little as 23 US cents, while some rival models refused to attack.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3378975/deepseeks-new-open-weight-ai-model-beats-rivals-able-hack-systems-23-us-cents",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "Moonshot rolls out Kimi K3.2 Flash with a million-token window and open weights to come",
+              "summary": "Beijing's Moonshot AI is putting Kimi K3.2 Flash into its chat app, Kimi Work and Kimi Code, with all users due to have it within a day. The model reads images and video and handles a one-million-token context. An API and the model weights are promised in the coming weeks; no prices were given.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/moonshot-rolls-kimi-k32-flash-ai-model"
+            },
+            {
+              "headline": "Meta lets Muse agents negotiate with each other to plan your week",
+              "summary": "Muse Network lets a person's Meta AI agent talk to the agents of family, friends and colleagues over an encrypted channel to sort out pickups, trips and parties. Users choose who to connect and what their Muse may share, and can watch the agents' conversation live. It is coming to WhatsApp too.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "S&P cuts Nvidia to AA-, the first major downgrade over the Huang affair",
+              "summary": "S&P Global lowered Nvidia's credit rating one notch, citing deficiencies in executive oversight, accountability and risk management exposed by the scandal around Jensen Huang. It had put the company on watch in November. Huang separately told staff in a year-end letter that he let them down.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
+              "thread": "nvidia-huang"
+            },
+            {
+              "headline": "ByteDance, Alibaba and Tencent pledge to buy 2 million Intel AI chips as Nvidia stumbles",
+              "summary": "Three people told Reuters that China's tech giants have committed to more than 2 million of Intel's Crescent Island inference chips, possibly worth over US$20 billion, though no firm orders are placed yet. Intel is pitching them as an alternative to Nvidia's RTX Pro 5500 as the smuggling scandal and export rules squeeze Nvidia.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+              "confidence": "single-source",
+              "thread": "nvidia-huang"
+            },
+            {
+              "headline": "Grammarly's owner pays up to US$3.5 million over AI advice signed with real experts' names",
+              "summary": "Superhuman will settle a class action by journalist Julia Angwin over Expert Review, which attached named writers and editors to AI feedback without consent. The plaintiffs' lawyer says the sum is over 4.5 times what the feature earned. For three years Superhuman must get consent and pay experts before using their names.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "Indian nonprofit asks the competition regulator to block Muse on WhatsApp",
+              "summary": "Together We Fight Society, whose 2021 complaint led to India's App Store probe, wants the CCI to bar Meta's Muse from WhatsApp in India unless rival AI assistants regain access. Meta launched Muse there last week, two days after cutting third-party AI agents off its Business API. WhatsApp has over 500 million Indian users.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+            },
+            {
+              "headline": "Anthropic says AI that improves itself could arrive as early as next summer",
+              "summary": "Anthropic expects systems able to substantially improve themselves without human help to emerge by mid-2027, according to Reuters as reported by Tech in Asia, and says such models could handle the most economically valuable work. It points to its updated Responsible Scaling Policy as the framework for managing them.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/anthropic-expects-selfimproving-ai-summer",
+              "confidence": "single-source",
+              "counter": "Company forecasts of rapid self-improvement have repeatedly run ahead of what outside researchers can verify."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

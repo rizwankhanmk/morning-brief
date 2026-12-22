@@ -1,8 +1,8 @@
 {
-  "issues": 59,
+  "issues": 60,
   "first": "2026-10-22",
-  "stories": 824,
-  "explainers": 27,
-  "threads_closed": 4,
+  "stories": 848,
+  "explainers": 28,
+  "threads_closed": 5,
   "_note": "stories and explainers counted from the issues still in the archive when stats began (older ones were pruned)"
 }

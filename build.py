@@ -110,6 +110,26 @@ QUIZ_N = 5
 HEADLINE_WORDS = (5, 16)
 MILESTONE_EVERY = 25
 BAR_FULL, BAR_EMPTY, BAR_LEN = "\u2587", "\u2581", 7   # ▇ ▁
+SPARK = "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"          # ▁▂▃▄▅▆▇
+SPARK_DAYS = 7
+SUBJECT_WORDS = (4, 12)
+QUOTE_WORDS = (5, 35)
+ODD_WORDS = (30, 60)
+CALL_CLAIM_WORDS = (6, 30)
+CORRECTION_WORDS = (8, 60)
+PROFILE_PATH = ROOT / "profile.json"
+PROFILE = json.loads(PROFILE_PATH.read_text(encoding="utf-8")) if PROFILE_PATH.exists() else {}
+
+
+def exam_week(d: date):
+    """The label of the exam week (from profile.json 'exam_weeks') that contains d, else None."""
+    for w in PROFILE.get("exam_weeks", []):
+        try:
+            if date.fromisoformat(w["from"]) <= d <= date.fromisoformat(w["to"]):
+                return w.get("label") or "Exam week"
+        except (KeyError, ValueError):
+            continue
+    return None
 WHY_WORDS = (8, 30)
 MAX_WHY = 2
 CONFIDENCE = {"single-source": "Single source", "unverified": "Unverified", "contested": "Contested"}
@@ -120,7 +140,7 @@ FOOTER = ("Built by your morning-brief agent at {time} Singapore time. "
 
 
 def shape_for(d: date) -> dict:
-    base = dict(WEEKEND_SHAPE if d.weekday() >= 5 else WEEKDAY_SHAPE)
+    base = dict(WEEKEND_SHAPE if (d.weekday() >= 5 or exam_week(d)) else WEEKDAY_SHAPE)
     extra = DAY_SECTIONS.get(d.weekday())
     if extra:
         base[extra[0]] = extra[1]
@@ -143,6 +163,12 @@ def singapore_time() -> str:
     return datetime.now(ZoneInfo("Asia/Singapore")).strftime("%-I:%M%p").lower()
 
 
+def subject_line(data) -> str:
+    d = date.fromisoformat(data["date"])
+    tail = (data.get("subject_tail") or "").strip().rstrip(".")
+    return f"{d.strftime('%a %-d %b')}: {tail}" if tail else f"Morning Brief, {d.strftime('%a %-d %b')}"
+
+
 def footer_text(data) -> str:
     custom = data.get("footer", "")
     text = custom if "{time}" in custom else FOOTER
@@ -155,6 +181,60 @@ def footer_text(data) -> str:
     if data.get("milestone"):
         text += " " + data["milestone"].strip()
     return text
+
+
+ARCHIVE = []   # earlier issues, oldest first, loaded from --archive
+
+
+def load_archive(path, today_iso: str):
+    import re as _re
+    out = []
+    for p in sorted(pathlib.Path(path).glob("*.json")):
+        if not _re.match(r"^\d{4}-\d{2}-\d{2}\.json$", p.name) or p.stem >= today_iso:
+            continue
+        try:
+            j = json.loads(p.read_text(encoding="utf-8"))
+            if j.get("stocks"):
+                out.append(j)
+        except ValueError:
+            continue
+    return out
+
+
+def price_series(ticker: str, data) -> list:
+    """Closes for a ticker across the archive plus today, oldest first."""
+    pts = []
+    for j in ARCHIVE + [data]:
+        for s in j.get("stocks", []) + j.get("indices", []):
+            if s["ticker"] == ticker:
+                pts.append((j["date"], float(s["price"])))
+    # one point per close date: consecutive equal prices are weekend repeats
+    dedup = []
+    for d, pr in pts:
+        if dedup and dedup[-1][1] == pr:
+            continue
+        dedup.append((d, pr))
+    return dedup
+
+
+def sparkline(values: list) -> str:
+    if len(values) < 2:
+        return ""
+    lo, hi = min(values), max(values)
+    span = (hi - lo) or 1.0
+    return "".join(SPARK[int((v - lo) / span * (len(SPARK) - 1))] for v in values)
+
+
+def then_and_now(data) -> list:
+    """[(ticker, since_date, pct)] from the oldest archived issue that has the ticker."""
+    out = []
+    for s in data.get("stocks", []) + data.get("indices", []):
+        series = price_series(s["ticker"], data)
+        if len(series) < 5:
+            continue
+        (d0, p0), (_, p1) = series[0], series[-1]
+        out.append((s["ticker"], d0, (p1 - p0) / p0 * 100))
+    return out
 
 
 def all_items(section):
@@ -322,6 +402,65 @@ def render_try(tr) -> str:
     return render_block("One thing to try this weekend", "", "#2E8B6E", inner)
 
 
+def render_exam(label) -> str:
+    if not label:
+        return ""
+    return (f"""
+            <p style="margin:-10px 0 22px 0;font-family:{FONT};font-size:12px;line-height:1.5;color:{SOFT};">"""
+            f"""<span style="display:inline-block;padding:2px 8px;border:1px solid {HAIR};border-radius:999px;font-weight:600;color:{INK};">{esc(label)}</span>&nbsp; A shorter issue while you have better things to read.</p>""")
+
+
+def render_quote(q) -> str:
+    if not q or not q.get("text"):
+        return ""
+    who = esc(q.get("who", ""))
+    src = f""", <a href="{esc(q['url'])}" style="color:{LINK};text-decoration:none;">{esc(q.get('source') or 'source')}</a>""" if q.get("url") else (f", {esc(q['source'])}" if q.get("source") else "")
+    return (f"""
+            <p style="margin:-6px 0 22px 0;padding-left:12px;border-left:3px solid {HAIR};font-family:{FONT};font-size:15px;line-height:1.5;font-style:italic;color:{INK};">"""
+            f"""&ldquo;{esc(q['text'])}&rdquo; <span style="font-style:normal;font-size:13px;color:{SOFT};">{who}{src}</span></p>""")
+
+
+def render_odd(odd) -> str:
+    if not odd or not odd.get("headline"):
+        return ""
+    link = f""" <a href="{esc(odd['url'])}" style="color:{LINK};text-decoration:none;">{esc(odd.get('source') or 'source')}</a>""" if odd.get("url") else ""
+    inner = (f"""
+                  <p style="margin:0 0 6px 0;font-family:{FONT};font-size:16px;line-height:1.35;font-weight:600;color:{INK};">{esc(odd['headline'])}</p>
+                  <p style="margin:0 0 7px 0;font-family:{FONT};font-size:15px;line-height:1.55;color:{SOFT};">{esc(odd.get('text',''))}</p>
+                  <p style="margin:0;font-family:{FONT};font-size:13px;line-height:1.4;font-weight:500;color:{SOFT};">{link.strip()}</p>""")
+    return render_block("The odd one", "Wednesdays: the strangest true story of the week, no lesson attached", "#7A5C99", inner)
+
+
+def render_call(call) -> str:
+    if not call or not call.get("claim"):
+        return ""
+    inner = (f"""
+                  <p style="margin:0 0 6px 0;font-family:{FONT};font-size:16px;line-height:1.35;font-weight:600;color:{INK};">{esc(call['claim'])}</p>
+                  <p style="margin:0 0 7px 0;font-family:{FONT};font-size:15px;line-height:1.55;color:{SOFT};">The brief says <span style="font-weight:600;color:{INK};">{int(call.get('probability', 50))} percent</span>. {esc(call.get('why',''))}</p>
+                  <p style="margin:0;font-family:{FONT};font-size:13px;line-height:1.4;color:{SOFT};">Reply <span style="font-weight:600;">call 40</span> (any number) with your own. Resolves {esc(call.get('resolves') or 'by Sunday')}.</p>""")
+    return render_block("Call it", "Mondays: one prediction for the week, scored on Sunday", "#B04A2E", inner)
+
+
+def render_call_result(r) -> str:
+    if not r or not r.get("claim"):
+        return ""
+    yours = f" You said {int(r['your_call'])} percent." if r.get("your_call") not in (None, "") else " You did not call it this week."
+    inner = (f"""
+                  <p style="margin:0 0 6px 0;font-family:{FONT};font-size:16px;line-height:1.35;font-weight:600;color:{INK};">{esc(r['claim'])}</p>
+                  <p style="margin:0 0 7px 0;font-family:{FONT};font-size:15px;line-height:1.55;color:{SOFT};"><span style="font-weight:600;color:{INK};">{esc((r.get('outcome') or 'unresolved').capitalize())}.</span> The brief said {int(r.get('probability', 50))} percent.{esc(yours)} {esc(r.get('note',''))}</p>
+                  <p style="margin:0;font-family:{FONT};font-size:13px;line-height:1.4;color:{SOFT};">{esc(r.get('record',''))}</p>""")
+    return render_block("Call it: the result", "", "#B04A2E", inner)
+
+
+def render_corrections(cs) -> str:
+    cs = [c for c in cs or [] if c.get("what")]
+    if not cs:
+        return ""
+    rows = "".join(f"""
+                  <p style="margin:0 0 8px 0;font-family:{FONT};font-size:14px;line-height:1.5;color:{SOFT};"><span style="font-weight:600;color:{INK};">{esc(c['what'])}</span> {esc(c.get('fix',''))}</p>""" for c in cs)
+    return render_block("Corrections", "What yesterday's issue got wrong", SOFT, rows)
+
+
 def render_signoff(s: str) -> str:
     if not s:
         return ""
@@ -360,7 +499,21 @@ def render_indices(indices) -> str:
             <p style="margin:0 0 8px 0;font-family:{FONT};font-size:12px;line-height:1.6;color:{SOFT};">{sep.join(parts)}</p>"""
 
 
-def render_stocks(stocks, note, indices=None) -> str:
+def render_since(data) -> str:
+    rows = then_and_now(data)
+    if not rows:
+        return ""
+    since = date.fromisoformat(rows[0][1]).strftime("%-d %b")
+    parts = []
+    for ticker, _, pct in rows:
+        colour = UP if pct >= 0 else DOWN
+        parts.append(f"""<span style="white-space:nowrap;"><span style="font-weight:600;color:{INK};">{esc(ticker)}</span> <span style="color:{colour};">{pct:+.1f}%</span></span>""")
+    sep = """<span style="color:#C7C7CC;">&nbsp;&nbsp;|&nbsp;&nbsp;</span>"""
+    return f"""
+            <p style="margin:0 0 8px 0;font-family:{FONT};font-size:12px;line-height:1.6;color:{SOFT};">Since {esc(since)}, issue {esc(ARCHIVE[0].get('issue') or '1')}: {sep.join(parts)}</p>"""
+
+
+def render_stocks(stocks, note, indices=None, data=None) -> str:
     cells = []
     width = f"{100 // max(len(stocks), 1)}%"
     for s in stocks:
@@ -369,19 +522,22 @@ def render_stocks(stocks, note, indices=None) -> str:
         colour = UP if pct >= 0 else DOWN
         arrow = "&#9650;" if pct >= 0 else "&#9660;"  # ▲ ▼
         change = f"{float(s['change']):+.2f}"
+        spark = sparkline([p for _, p in price_series(s["ticker"], data)[-SPARK_DAYS:]]) if data else ""
+        spark_html = (f"""
+              <p style="margin:3px 0 0 0;font-family:Menlo,Consolas,monospace;font-size:11px;line-height:1.2;letter-spacing:1px;color:{LINK};">{spark}</p>""" if spark else "")
         cells.append(
             f"""
             <td width="{width}" valign="top" style="padding:0 6px 0 0;">
               <p style="margin:0 0 3px 0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{SOFT};white-space:nowrap;">{esc(s['ticker'])}</p>
               <p style="margin:0 0 3px 0;font-family:{FONT};font-size:23px;line-height:1.15;font-weight:600;letter-spacing:-0.01em;color:{INK};white-space:nowrap;"><span style="font-size:12px;font-weight:500;color:{SOFT};">{esc(cur)}</span>{float(s['price']):,.2f}</p>
-              <p style="margin:0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;white-space:nowrap;color:{colour};">{arrow} {change} ({pct:+.2f}%)</p>
+              <p style="margin:0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;white-space:nowrap;color:{colour};">{arrow} {change} ({pct:+.2f}%)</p>{spark_html}
             </td>"""
         )
     return f"""
             <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:0 0 6px 0;">
               <tr>{''.join(cells)}
               </tr>
-            </table>{render_indices(indices)}
+            </table>{render_indices(indices)}{render_since(data) if data else ""}
             <p style="margin:0 0 26px 0;font-family:{FONT};font-size:12px;line-height:1.5;color:#8E8E93;">{esc(note)}</p>"""
 
 
@@ -485,6 +641,9 @@ def render_text(data, footer) -> str:
     num = data.get("number") or {}
     if num.get("value"):
         lines.append(f"{num['value']} {num.get('label','')}  {bar(num.get('bar',0))}  {num.get('text','')}".strip())
+    q = data.get("quote") or {}
+    if q.get("text"):
+        lines.append(f"\u201c{q['text']}\u201d  {q.get('who','')}" + (f", {q['source']}" if q.get("source") else ""))
     live = live_threads(data)
     if live:
         lines += ["", "STILL DEVELOPING"]
@@ -530,6 +689,18 @@ def render_text(data, footer) -> str:
                 if i.get("thread") in threads:
                     tag.append("Part of: " + threads[i["thread"]])
                 lines += [f"Source: {i['source']} — {i.get('url','')}" + (f"  [{'; '.join(tag)}]" if tag else ""), ""]
+    odd = data.get("odd") or {}
+    if odd.get("headline"):
+        lines += ["THE ODD ONE", "", odd["headline"], odd.get("text", ""), odd.get("url", ""), ""]
+    call = data.get("call") or {}
+    if call.get("claim"):
+        lines += ["CALL IT", "", f"{call['claim']}  (the brief says {int(call.get('probability',50))} percent; reply 'call N' with yours)", ""]
+    cr = data.get("call_result") or {}
+    if cr.get("claim"):
+        lines += ["CALL IT: THE RESULT", "", f"{cr['claim']}: {cr.get('outcome','unresolved')}. {cr.get('note','')} {cr.get('record','')}".strip(), ""]
+    cs = [c for c in data.get("corrections", []) if c.get("what")]
+    if cs:
+        lines += ["CORRECTIONS", ""] + [f"{c['what']} {c.get('fix','')}" for c in cs] + [""]
     tr = data.get("try") or {}
     if tr.get("title"):
         lines += ["ONE THING TO TRY THIS WEEKEND", "", tr["title"], tr.get("text", ""), tr.get("url", ""), ""]
@@ -700,6 +871,49 @@ def check_writing(data):
             warn("try is for Saturdays only; fine in the reference, drop it in a real issue")
     if not data.get("issue"):
         warn("no 'issue' number (from briefs/stats.json)")
+    st = (data.get("subject_tail") or "").strip()
+    if not st:
+        warn("no 'subject_tail' (4 to 12 words after the date in the subject line)")
+    elif not SUBJECT_WORDS[0] <= len(st.split()) <= SUBJECT_WORDS[1] or "!" in st:
+        warn(f"subject_tail is {len(st.split())} words, want {SUBJECT_WORDS[0]} to {SUBJECT_WORDS[1]} and no exclamation mark")
+    q = data.get("quote")
+    if q and q.get("text"):
+        n = len(q["text"].split())
+        if not QUOTE_WORDS[0] <= n <= QUOTE_WORDS[1]:
+            warn(f"quote is {n} words, want {QUOTE_WORDS[0]} to {QUOTE_WORDS[1]}")
+        if not q.get("who"):
+            warn("quote has no 'who'")
+    odd = data.get("odd")
+    if wd == 2 and not (odd and odd.get("headline")):
+        warn("Wednesday needs 'odd' (the odd one: headline, text, source, url)")
+    if odd and odd.get("headline"):
+        n = len(odd.get("text", "").split())
+        if not ODD_WORDS[0] <= n <= ODD_WORDS[1]:
+            warn(f"odd text is {n} words, want {ODD_WORDS[0]} to {ODD_WORDS[1]}")
+        if wd != 2:
+            warn("odd is for Wednesdays only; fine in the reference, drop it in a real issue")
+    call = data.get("call")
+    if wd == 0 and not (call and call.get("claim")):
+        warn("Monday needs 'call' (claim, probability 0 to 100, why, resolves)")
+    if call and call.get("claim"):
+        n = len(call["claim"].split())
+        if not CALL_CLAIM_WORDS[0] <= n <= CALL_CLAIM_WORDS[1]:
+            warn(f"call claim is {n} words, want {CALL_CLAIM_WORDS[0]} to {CALL_CLAIM_WORDS[1]}")
+        if not isinstance(call.get("probability"), int) or not 1 <= call["probability"] <= 99:
+            warn("call probability must be an integer from 1 to 99")
+        if wd != 0:
+            warn("call is for Mondays only; fine in the reference, drop it in a real issue")
+    cr = data.get("call_result")
+    if wd == 6 and not (cr and cr.get("claim")):
+        warn("Sunday needs 'call_result' (claim, probability, outcome yes/no/unresolved, your_call, note, record)")
+    if cr and cr.get("claim") and cr.get("outcome") not in ("yes", "no", "unresolved"):
+        warn("call_result outcome must be yes, no or unresolved")
+    if cr and cr.get("claim") and wd != 6:
+        warn("call_result is for Sundays only; fine in the reference, drop it in a real issue")
+    for c in data.get("corrections", []):
+        n = len((c.get("what", "") + " " + c.get("fix", "")).split())
+        if not CORRECTION_WORDS[0] <= n <= CORRECTION_WORDS[1]:
+            warn(f"correction '{c.get('what','?')[:40]}' is {n} words, want {CORRECTION_WORDS[0]} to {CORRECTION_WORDS[1]}")
     for t in data.get("threads", []):
         n = len(t.get("status", "").split())
         if t.get("status") and not 15 <= n <= 60:
@@ -824,9 +1038,12 @@ def check_previous(data, previous_path):
 
 # ---------------------------------------------------------------------------
 
-def main(path: str, previous):
+def main(path: str, previous, archive=None):
+    global ARCHIVE
     src = pathlib.Path(path)
     data = json.loads(src.read_text(encoding="utf-8"))
+    if archive:
+        ARCHIVE = load_archive(archive, data["date"])
     footer = footer_text(data)
     threads = thread_titles(data)
 
@@ -835,13 +1052,17 @@ def main(path: str, previous):
         .replace("{{DATE_LINE}}", esc(nice_date(data["date"])))
         .replace("{{WEATHER}}", render_weather(data.get("weather", [])))
         .replace("{{LEDE}}", esc(data.get("lede", "")) + "</p>" + render_today(data.get("today", "")).lstrip("\n")
+                 + render_exam(exam_week(date.fromisoformat(data["date"]))).lstrip("\n")
                  + render_number(data.get("number")).lstrip("\n")
+                 + render_quote(data.get("quote")).lstrip("\n")
                  + render_threads(live_threads(data)).lstrip("\n")
                  + render_closed(data.get("closed", [])).lstrip("\n")
                  + render_answer(data.get("answer")).lstrip("\n") + "<p style=\"display:none;\">")
-        .replace("{{STOCKS}}", render_stocks(data["stocks"], data.get("stocks_note", ""), data.get("indices", [])))
+        .replace("{{STOCKS}}", render_stocks(data["stocks"], data.get("stocks_note", ""), data.get("indices", []), data))
         .replace("{{SECTIONS}}", "".join(render_section(s, threads) for s in data["sections"])
-                 + render_try(data.get("try")) + render_quiz(data.get("quiz", [])) + render_answers(data.get("answers", []), data.get("score", "")))
+                 + render_odd(data.get("odd")) + render_try(data.get("try")) + render_call(data.get("call"))
+                 + render_quiz(data.get("quiz", [])) + render_call_result(data.get("call_result"))
+                 + render_answers(data.get("answers", []), data.get("score", "")) + render_corrections(data.get("corrections")))
         .replace("{{SIGNOFF}}", render_signoff(data.get("signoff", "")))
         .replace("{{FOOTER}}", esc(footer))
     )
@@ -849,6 +1070,7 @@ def main(path: str, previous):
     src.with_suffix(".txt").write_text(render_text(data, footer), encoding="utf-8")
     src.with_suffix(".short.txt").write_text(render_short(data), encoding="utf-8")
     src.with_suffix(".spoken.txt").write_text(render_spoken(data), encoding="utf-8")
+    src.with_suffix(".subject.txt").write_text(subject_line(data) + "\n", encoding="utf-8")
 
     check_shape(data)
     check_writing(data)
@@ -859,16 +1081,25 @@ def main(path: str, previous):
     size = len(html_out.encode("utf-8"))
     if size > 100_000:
         warn(f"html is {size:,} bytes; Gmail clips messages above about 102 KB")
-    print(f"wrote {src.with_suffix('.html')} ({size:,} bytes), .txt, .short.txt and .spoken.txt")
+    label = exam_week(date.fromisoformat(data["date"]))
+    if label:
+        print(f"note: {label} per profile.json, so the lighter weekend shape applies")
+    print(f"subject: {subject_line(data)}")
+    print(f"wrote {src.with_suffix('.html')} ({size:,} bytes), .txt, .short.txt, .spoken.txt and .subject.txt"
+          + (f"; sparklines and since-line from {len(ARCHIVE)} archived issues" if ARCHIVE else "; no --archive, so no sparklines or since-line"))
 
 
 if __name__ == "__main__":
     args = sys.argv[1:]
-    previous = None
+    previous = archive = None
     if "--previous" in args:
         i = args.index("--previous")
         previous = args[i + 1] if i + 1 < len(args) else None
         del args[i:i + 2]
+    if "--archive" in args:
+        i = args.index("--archive")
+        archive = args[i + 1] if i + 1 < len(args) else None
+        del args[i:i + 2]
     if len(args) != 1:
-        sys.exit("usage: python3 build.py briefs/YYYY-MM-DD.json [--previous PATH.json]")
-    main(args[0], previous)
+        sys.exit("usage: python3 build.py briefs/YYYY-MM-DD.json [--previous PATH.json] [--archive DIR]")
+    main(args[0], previous, archive)
