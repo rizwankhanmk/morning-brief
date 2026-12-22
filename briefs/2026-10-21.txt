@@ -228,7 +228,7 @@ Jio Platforms' IPO is subscribed more than five times over by Friday's close: ye
 
 CORRECTIONS
 
-Yesterday's World section said Stephen Hubbard was 74. He is 73; the age came from an early wire report that was later corrected.
+Yesterday's AI worldwide section linked the Orchestra Bio story to the wrong TechCrunch page. The link now points to the acquisition report itself.
 
 ONE THING TO TRY THIS WEEKEND
 
@@ -260,4 +260,4 @@ You got 4 of 5. The SBI number caught most people.
 
 The masks are on the shelves and the Jio books are open; whatever the PSI says, the rest of today is yours.
 
-Issue 1. Built by your morning-brief agent at 11:20pm Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.
+Issue 1. Built by your morning-brief agent at 11:21pm Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.

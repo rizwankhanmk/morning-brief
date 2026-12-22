@@ -134,8 +134,8 @@
   },
   "corrections": [
     {
-      "what": "Yesterday's World section said Stephen Hubbard was 74.",
-      "fix": "He is 73; the age came from an early wire report that was later corrected."
+      "what": "Yesterday's AI worldwide section linked the Orchestra Bio story to the wrong TechCrunch page.",
+      "fix": "The link now points to the acquisition report itself."
     }
   ],
   "try": {
