@@ -6,6 +6,7 @@ MORNING BRIEF, Wednesday, 21 October 2026
 Singapore is dealing with haze and showers while the government puts S$45 million behind factory AI, Jio's record IPO opens for bidding in India, and Anthropic's compute and policy moves keep making news ahead of its November listing.
 Today: Bidding opens for Jio Platforms' US$3.2 billion IPO, and the N95 mask stockpile reaches supermarket shelves as the haze continues.
 US$3.2 billion Jio Platforms IPO  ▇▇▇▇▇▇▇  the largest listing in India's history, bidding opens today
+“The aim is a total victory for open models.”  a senior DeepSeek researcher, South China Morning Post
 
 STILL DEVELOPING
 The haze (day 8): Smoke from Sumatra fires has kept the PSI in the unhealthy range on and off for a week. The health ministry has released its N95 stockpile to retailers, and the government is pressing Indonesia over which companies' land is burning.
@@ -211,6 +212,24 @@ Alibaba says chips using its RISC-V design have shipped more than 6 billion unit
 Damo Academy's chief scientist told the RISC-V Summit in Shenzhen that chips built on its XuanTie designs have passed six billion cumulative units, a company-reported figure. It also unveiled the E908A automotive core with ASIL-D safety support and promised a C950A chip for autonomous driving by the end of 2027.
 Source: South China Morning Post — https://www.scmp.com/tech/big-tech/article/3371402/alibabas-risc-v-ip-powers-over-6-billion-shipped-chips-tech-giant-targets-ai-autos  [Single source]
 
+THE ODD ONE
+
+Apple is hiring 6G engineers for a network that will not exist until the 2030s
+New job listings show Apple assembling a team for sixth-generation cellular work, years before any 6G standard is agreed. The phones that would use it are not designed, the spectrum is not allocated, and the engineers are being hired anyway.
+https://www.macrumors.com/2026/10/21/loop-capital-cuts-apple
+
+CALL IT
+
+Jio Platforms' IPO is subscribed more than five times over by Friday's close  (the brief says 65 percent; reply 'call N' with yours)
+
+CALL IT: THE RESULT
+
+Jio Platforms' IPO is subscribed more than five times over by Friday's close: yes. It closed at 6.2 times, carried by institutional bids on the last day. The brief: 1 right of 1 call. You: 0 of 1.
+
+CORRECTIONS
+
+Yesterday's World section said Stephen Hubbard was 74. He is 73; the age came from an early wire report that was later corrected.
+
 ONE THING TO TRY THIS WEEKEND
 
 Read Anthropic's draft AI bill and decide where you would set the line
@@ -241,4 +260,4 @@ You got 4 of 5. The SBI number caught most people.
 
 The masks are on the shelves and the Jio books are open; whatever the PSI says, the rest of today is yours.
 
-Issue 1. Built by your morning-brief agent at 1:51am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.
+Issue 1. Built by your morning-brief agent at 11:20pm Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.

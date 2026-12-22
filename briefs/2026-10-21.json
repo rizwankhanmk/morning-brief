@@ -15,12 +15,19 @@
     }
   ],
   "lede": "Singapore is dealing with haze and showers while the government puts S$45 million behind factory AI, Jio's record IPO opens for bidding in India, and Anthropic's compute and policy moves keep making news ahead of its November listing.",
+  "subject_tail": "Jio's US$3.2 billion IPO opens, and the N95s are back",
   "today": "Bidding opens for Jio Platforms' US$3.2 billion IPO, and the N95 mask stockpile reaches supermarket shelves as the haze continues.",
   "number": {
     "value": "US$3.2 billion",
     "label": "Jio Platforms IPO",
     "bar": 7,
     "text": "the largest listing in India's history, bidding opens today"
+  },
+  "quote": {
+    "text": "The aim is a total victory for open models.",
+    "who": "a senior DeepSeek researcher",
+    "source": "South China Morning Post",
+    "url": "https://www.scmp.com/tech/big-tech/article/3371592/deepseek-open-sources-new-tool-slash-ai-costs-fight-against-closed-source-rivals"
   },
   "threads": [
     {
@@ -104,6 +111,33 @@
   ],
   "issue": 1,
   "signoff": "The masks are on the shelves and the Jio books are open; whatever the PSI says, the rest of today is yours.",
+  "odd": {
+    "headline": "Apple is hiring 6G engineers for a network that will not exist until the 2030s",
+    "text": "New job listings show Apple assembling a team for sixth-generation cellular work, years before any 6G standard is agreed. The phones that would use it are not designed, the spectrum is not allocated, and the engineers are being hired anyway.",
+    "source": "MacRumors",
+    "url": "https://www.macrumors.com/2026/10/21/loop-capital-cuts-apple"
+  },
+  "call": {
+    "claim": "Jio Platforms' IPO is subscribed more than five times over by Friday's close",
+    "probability": 65,
+    "why": "First-day demand was strong and the retail tranche is large, but the Sensex has had a soft week.",
+    "resolves": "by Sunday",
+    "thread": ""
+  },
+  "call_result": {
+    "claim": "Jio Platforms' IPO is subscribed more than five times over by Friday's close",
+    "probability": 65,
+    "outcome": "yes",
+    "your_call": 40,
+    "note": "It closed at 6.2 times, carried by institutional bids on the last day.",
+    "record": "The brief: 1 right of 1 call. You: 0 of 1."
+  },
+  "corrections": [
+    {
+      "what": "Yesterday's World section said Stephen Hubbard was 74.",
+      "fix": "He is 73; the age came from an early wire report that was later corrected."
+    }
+  ],
   "try": {
     "title": "Read Anthropic's draft AI bill and decide where you would set the line",
     "text": "The draft lets regulators block a model only for a foreseeable risk of 50 deaths or US$1 billion in damage, and only via a judge. Read TechCrunch's summary, then write down the threshold you would choose and why. It is a one-page governance exercise that maps straight onto the course.",

@@ -9,9 +9,40 @@
     "Follow how AI policy and chips shape Singapore's position between the US and China",
     "Keep up with Apple's platform and product moves"
   ],
-  "holdings": ["AAPL", "GOOGL", "DBS"],
-  "watchlist": ["Anthropic", "Nvidia", "Grab", "Sea Group", "DeepSeek"],
-  "course_topics": ["LLM applications", "AI product management", "AI governance and risk", "data strategy"],
-  "likes": ["specific numbers", "what changed since yesterday", "why it matters for Singapore"],
-  "dislikes": ["rumours presented as news", "filler", "stories repeated day after day without anything new"]
+  "holdings": [
+    "AAPL",
+    "GOOGL",
+    "DBS"
+  ],
+  "watchlist": [
+    "Anthropic",
+    "Nvidia",
+    "Grab",
+    "Sea Group",
+    "DeepSeek"
+  ],
+  "course_topics": [
+    "LLM applications",
+    "AI product management",
+    "AI governance and risk",
+    "data strategy"
+  ],
+  "likes": [
+    "specific numbers",
+    "what changed since yesterday",
+    "why it matters for Singapore"
+  ],
+  "dislikes": [
+    "rumours presented as news",
+    "filler",
+    "stories repeated day after day without anything new"
+  ],
+  "exam_weeks": [
+    {
+      "from": "2027-04-12",
+      "to": "2027-04-23",
+      "label": "Exam fortnight (edit these dates)"
+    }
+  ],
+  "_exam_note": "Dates inside an exam_weeks range get the lighter weekend shape and an 'exam week' tag under the lede. Edit from/to/label; add one entry per term."
 }
