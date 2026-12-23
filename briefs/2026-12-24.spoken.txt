@@ -1,0 +1,35 @@
+Good morning. This is your brief for Thursday, 24 December 2026.
+
+Weather: Singapore 32 and 24 degrees with rain; Navi Mumbai 32 and 21 degrees with sun.
+
+A bus rampage across Singapore ends with police gunfire, Washington and Beijing stretch their trade truce to July, and Cat B COEs fall 30 per cent, just in time for Santa's budget review.
+
+Today, It is Christmas Eve: SGX and Wall Street close early, Orchard Road's crowd controls begin this evening, Ukraine's first 48-hour ceasefire is under way, and the chip export bills still await Trump's signature.
+
+On Nvidia after Huang's return: S&P has cut Nvidia to AA- and Huang has apologised to staff. The chip export bills still await Trump's signature; China's chip industry association wants forceful countermeasures if he signs, even as Washington and Beijing extend their trade truce to July.
+
+On Singapore's run of data breaches: Singapore has raised its national cyber threat alert to a heightened state, and the PDPC promises tougher enforcement against firms that fail to protect data. CapitaStar is the latest breach; Changi's 1.7 million passport records and Seedly's leak of bank details remain the most serious.
+
+On Bengal's Chinakuri mine blast: Police say all 10 accused in the 13 December Chinakuri blast are now in custody, including the operator's director and general manager. The toll stands at 42 by the state's count and 50 by Al Jazeera's, and the NHRC wants reports within a week.
+
+Apple closed at 342.43, up 0.3 percent.
+
+Alphabet closed at 289.42, down 0.2 percent.
+
+DBS Group closed at 60.84, up 0.6 percent.
+
+In Apple: ChatGPT and Codex stop supporting Intel Macs on 15 January. Apple says only 2.74 per cent of sampled documents were relevant, not Epic's 10 per cent. Apple asks a judge to throw out all 12 claims in OpenAI's countersuit.
+
+In Singapore: Police shoot dead a bus driver after a chase that damaged 45 vehicles. Singapore raises its cyber threat alert to 'heightened' as breaches pile up. Cat B COE premiums fall 30 per cent to S$90,001 in the year's last tender.
+
+In India: All 10 accused in the Chinakuri mine blast are now under arrest, police say. Parliament approves ₹1.10 lakh crore extra spending as urea prices doubled. Aiding doping can now bring 10 years in jail, while athletes face only bans.
+
+In World: US and China extend their trade truce to 10 July, weeks before it lapsed. Iraq halts oil exports after drones hit three tankers near Basra. Russian strikes kill at least 14 and cut power to 360,000 Kyiv homes before the truce.
+
+Today's explainer, What the US-China trade truce freezes, and what it leaves out. Washington and Beijing have extended their trade truce to 10 July. It sounds like peace; it is closer to a ceasefire on one front. The truce, agreed in Busan in October 2025, covers goods. The US keeps tariffs on Chinese imports low, after a 2025 spike that reached 145 per cent, and China loosens its export curbs on rare earths, the minerals inside magnets, motors and chips. Each side holds back its sharpest economic weapon so neither factory floor seizes up. What it does not cover is technology control. The chip export bill on Trump's desk runs on a separate track: national security law, not trade policy. That is why Beijing can sign a truce on Wednesday and threaten 'resolute measures' over chips on Monday, and why markets cheer one and fear the other. For Singapore, the split matters. A tariff truce keeps transhipment and supply chains steady. The chip rules are what put 13 Singapore firms on a US blacklist. Read the two stories separately: the truce sets the cost of trade, the export rules decide who may trade in AI at all.
+
+In AI worldwide: Mathematicians say Claude Opus 5.6 refuses even basic number theory. A Parkinson's therapy designed with Alibaba's virtual-cell AI wins US trial approval. Korea's Panmnesia and AMD explore pooling memory across data-centre racks.
+
+Cheaper big-car certificates, a truce that holds till July and a ceasefire for two nights: take the small mercies, and have a quiet Christmas Eve.
+
+That's the brief. Links are in the email.

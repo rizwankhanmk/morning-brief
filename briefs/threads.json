@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "threads": [
     {
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-23",
-      "status": "S&P has cut Nvidia one notch to AA-, the first downgrade by a major agency, citing weak oversight, and Huang has apologised to staff in a year-end letter. The chip export bills await Trump's signature while Chinese buyers line up Intel chips instead.",
+      "last": "2026-12-24",
+      "status": "S&P has cut Nvidia to AA- and Huang has apologised to staff. The chip export bills still await Trump's signature; China's chip industry association wants forceful countermeasures if he signs, even as Washington and Beijing extend their trade truce to July.",
       "history": [
         {
           "date": "2026-11-24",
@@ -91,6 +91,10 @@
         {
           "date": "2026-12-23",
           "note": "S&P cuts Nvidia to AA-; Huang apologises to staff; Chinese giants pledge to buy 2 million Intel chips."
+        },
+        {
+          "date": "2026-12-24",
+          "note": "China's chip industry group urges countermeasures against the US export bill; trade truce extended to 10 July."
         }
       ]
     },
@@ -256,8 +260,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-21",
-      "status": "Singapore's run of breaches since late October now includes IKEA Singapore, whose review data leaked through Yotpo, the vendor behind the Robinsons and Beyond The Vines cases. Seedly's leak of some users' bank details and Changi's 1.7 million passport records remain the most serious. The PDPC and CSA are following up each one.",
+      "last": "2026-12-24",
+      "status": "Singapore has raised its national cyber threat alert to a heightened state, and the PDPC promises tougher enforcement against firms that fail to protect data. CapitaStar is the latest breach; Changi's 1.7 million passport records and Seedly's leak of bank details remain the most serious.",
       "history": [
         {
           "date": "2026-12-10",
@@ -302,6 +306,10 @@
         {
           "date": "2026-12-21",
           "note": "IKEA Singapore says customer review data leaked in the Yotpo breach."
+        },
+        {
+          "date": "2026-12-24",
+          "note": "CSA raises the cyber threat alert level; PDPC steps up enforcement; CapitaStar app breached."
         }
       ]
     },
@@ -309,8 +317,8 @@
       "id": "asansol-mine",
       "title": "Bengal's Chinakuri mine blast",
       "started": "2026-12-16",
-      "last": "2026-12-21",
-      "status": "The 13 December blast at the Chinakuri colliery has killed 50 by Al Jazeera's count, while West Bengal still puts the toll at 42 with eight more bodies located. Eight people are under arrest, and families have been told to prepare for the worst as rescuers near the last sections.",
+      "last": "2026-12-24",
+      "status": "Police say all 10 accused in the 13 December Chinakuri blast are now in custody, including the operator's director and general manager. The toll stands at 42 by the state's count and 50 by Al Jazeera's, and the NHRC wants reports within a week.",
       "history": [
         {
           "date": "2026-12-16",
@@ -335,6 +343,10 @@
         {
           "date": "2026-12-21",
           "note": "Al Jazeera puts the toll at 50 while the state says 42; arrests reach eight."
+        },
+        {
+          "date": "2026-12-24",
+          "note": "Police report all 10 accused arrested, including the operator's director and general manager."
         }
       ]
     },
