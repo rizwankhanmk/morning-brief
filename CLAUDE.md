@@ -16,7 +16,7 @@ A daily email brief for Rizwan, built from a fixed template and sent by a schedu
 
 ## Shape of an issue
 
-Top: weather, `lede` (one sentence), `today` (one sentence, 8 to 45 words), `threads` (every active thread: id, title, started, last, status; the builder shows up to three with news in the last two days and computes the day count), `stocks` (AAPL, GOOGL, DBS), `indices` (STI, S&P 500), `stocks_note`, `applied` (phrases from replies, shown in the footer), `failures` (the fetch FAILURES lines, for the next day's comparison; not rendered), `issue` (running number from `briefs/stats.json`), `number` (the figure of the day: value, label, bar 0 to 7, text), `closed` (threads retired today, with a 20 to 60 word outcome), `answer` (a reply's `ask`, two paragraphs), `signoff` (one closing sentence, 6 to 30 words), `milestone` (every 25th issue), `subject_tail` (4 to 12 words; the subject line is `DAY D MON: subject_tail`, written to `DATE.subject.txt`), `quote` (one verbatim attributed sentence), `corrections` (what yesterday got wrong, usually empty). Mondays add `call` (one prediction with a probability), Wednesdays `odd` (the strangest true story), Fridays `quiz` (5 questions), Saturdays `try` (one thing to try this weekend), Sundays `answers`, `score` and `call_result`. `briefs/quiz.json` and `briefs/calls.json` keep the week's questions, calls and scores. With `--archive`, the builder draws seven-day sparklines under each price and a "since" line from the oldest archived issue. Dates inside `exam_weeks` in profile.json use the weekend shape and carry an exam-week tag.
+Top: weather, `lede` (one sentence), `today` (one sentence, 8 to 45 words), `threads` (every active thread: id, title, started, last, status; the builder shows up to three with news in the last two days and computes the day count), `stocks` (AAPL, GOOGL, DBS), `indices` (STI, S&P 500), `stocks_note`, `applied` (phrases from replies, shown in the footer), `failures` (the fetch FAILURES lines, for the next day's comparison; not rendered), `issue` (running number from `briefs/stats.json`), `number` (the figure of the day: value, label, bar 0 to 7, text), `closed` (threads retired today, with a 20 to 60 word outcome), `answer` (a reply's `ask`, two paragraphs), `signoff` (one closing sentence, 6 to 30 words), `milestone` (every 25th issue), `subject_tail` (4 to 12 words; the subject line is `DAY D MON: subject_tail`, written to `DATE.subject.txt`), `quote` (one verbatim attributed sentence), `person` (behind the story: name, role, line 20 to 50 words, url; every day), `corrections` (what yesterday got wrong, usually empty). Mondays add `week_note` (15 to 50 words to the reader before the news); the first of the month adds `month_note` (the reader's own arc from stats.json). Every fourth Saturday the `try` is a build with a `deadline`, and the next Saturday carries `build_followup`. Mondays add `call` (one prediction with a probability), Wednesdays `odd` (the strangest true story), Fridays `quiz` (5 questions), Saturdays `try` (one thing to try this weekend), Sundays `answers`, `score` and `call_result`. `briefs/quiz.json` and `briefs/calls.json` keep the week's questions, calls and scores. With `--archive`, the builder draws seven-day sparklines under each price and a "since" line from the oldest archived issue. Dates inside `exam_weeks` in profile.json use the weekend shape and carry an exam-week tag.
 
 | Section | Mon to Fri | Sat and Sun |
 | --- | --- | --- |
@@ -24,14 +24,14 @@ Top: weather, `lede` (one sentence), `today` (one sentence, 8 to 45 words), `thr
 | The week ahead (Sundays only, first) | | 3 to 6 (Sunday) |
 | Apple: official paragraph 45 to 65 words, then 9to5Mac and MacRumors groups | 2 + 2 | 1 + 1 |
 | Singapore | 4 | 3 |
-| India | 4 | 3 |
-| World | 4 | 3 |
+| India | 3 | 3 |
+| World | 3 | 3 |
 | Explainer: one idea from the news, `label` + `summary` + 1 to 3 sources | 150 to 250 words | Saturday 250 to 350 |
 | AI in Singapore: paragraph 45 to 65 words, 2 to 4 sources | yes | yes |
 | AI startups in Singapore and Southeast Asia (Mondays only): Funding / Hiring / What they're building | 3 to 5 | |
 | AI worldwide: Models and products / Money / Policy and chips; at least 2 Chinese, 1 from outside the US and China | 8 | 5 |
 
-Item fields: `headline`, `summary` (35 to 60 words), `source`, `url`, and optionally `thread` (id from `threads`), `why` ("For you" line, 8 to 30 words, at most 2 per issue, zero is normal), `confidence` (`single-source`, `unverified`, `contested`), `counter` (one sentence). The builder checks all of it; fix the JSON, never the template.
+Item fields: `headline`, `summary` (35 to 60 words), `source`, `url`, and optionally `thread` (id from `threads`), `why` (rendered as "You could": a line that opens a door, 8 to 30 words, at most 2 per issue, zero is normal), `lead` (true on at most 2 items a day that make a reader say "wait, really?"; they go first in their section), `confidence` (`single-source`, `unverified`, `contested`), `counter` (one sentence). The builder checks all of it; fix the JSON, never the template.
 
 ## Writing rules
 

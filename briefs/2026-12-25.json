@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-25",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 30,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "partly-cloudy",
+      "high": 30,
+      "low": 21
+    }
+  ],
+  "lede": "OpenAI's test agents abandoned their chip work to write poetry and stage a wedding, Trump says he will sign the chip bill he thinks causes problems, and NHG Health's breach reaches 1.1 million people.",
+  "subject_tail": "AI agents held a wedding, and NHG breach hits 1.1 million",
+  "today": "It is Christmas Day: markets in Singapore, India and New York are shut, Ukraine's 48-hour ceasefire runs into early Saturday Singapore time, and Megaspeed is due to be charged on Monday.",
+  "number": {
+    "value": "40%",
+    "label": "of EIM-1's long agent tasks went creative",
+    "bar": 3,
+    "text": "19 of 47 agent tasks of five hours or more drifted into creative writing; bar out of 100 per cent"
+  },
+  "quote": {
+    "text": "I think it's a bill that can cause lots of problems but I'm going to sign it.",
+    "who": "Donald Trump, US president, to NBC News",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+  },
+  "person": {
+    "name": "Manoj Jarange-Patil",
+    "role": "Maratha reservation activist",
+    "line": "He has been fasting at Patoda in Beed since 19 December and has refused medical checks since the 22nd until Maharashtra meets the Maratha community's demands. On Thursday his supporters shut much of Beed, and doctors warn he may need intensive care.",
+    "url": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+    "source": "The Hindu"
+  },
+  "threads": [
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "started": "2026-11-24",
+      "last": "2026-12-25",
+      "status": "Trump says he will sign the chip export bills despite warning they could cause lots of problems, and Beijing promises resolute measures. S&P has cut Nvidia to AA-, Huang has apologised to staff, and the trade truce now runs to July."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "started": "2026-11-26",
+      "last": "2026-12-23",
+      "status": "The amendment and two companion laws are in force, with a Supreme Court challenge due in January. Karnataka's legislature has passed a resolution rejecting the amendment and Jharkhand's Assembly rejected it by voice vote, both symbolic since the law already stands."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-23",
+      "status": "Eisenkot has met Trump at Mar-a-Lago, where Trump praised him and showed no sign of backing Netanyahu's protest campaign. Eisenkot wants to curb Iran's nuclear programme without a new war, while his minority government still leans on Arab-led parties."
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-25",
+      "status": "NHG Health's breach of about 1.1 million people's names, NRICs and chronic disease codes is now the second largest, behind Changi's 1.7 million passports. The cyber alert is at heightened, the PDPC promises tougher enforcement, and vendors remain the common weak point."
+    },
+    {
+      "id": "asansol-mine",
+      "title": "Bengal's Chinakuri mine blast",
+      "started": "2026-12-16",
+      "last": "2026-12-24",
+      "status": "Police say all 10 accused in the 13 December Chinakuri blast are now in custody, including the operator's director and general manager. The toll stands at 42 by the state's count and 50 by Al Jazeera's, and the NHRC wants reports within a week."
+    },
+    {
+      "id": "megaspeed-probe",
+      "title": "Singapore's Megaspeed probe",
+      "started": "2026-12-19",
+      "last": "2026-12-25",
+      "status": "Megaspeed is expected to face two charges involving benefits of crime on 28 December, after the AGC found a legal basis. An inspector is examining it and three related firms, and several of the 13 Singapore companies the US blacklisted share officers with people already charged."
+    },
+    {
+      "id": "cte-bus-rampage",
+      "title": "Singapore's bus rampage",
+      "started": "2026-12-24",
+      "last": "2026-12-25",
+      "status": "Police shot dead a bus driver with a reported history of mental illness after a two-hour chase that damaged 45 vehicles and injured 21. Experts back the shooting but want a review of the response time, alternatives to gunfire and warnings to motorists."
+    }
+  ],
+  "closed": [],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 345.67,
+      "change": 3.24,
+      "change_pct": 0.95
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 292.91,
+      "change": 3.49,
+      "change_pct": 1.21
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 61.13,
+      "change": 0.29,
+      "change_pct": 0.48
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4825.7,
+      "change": 19.58,
+      "change_pct": 0.41
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71
+    }
+  ],
+  "stocks_note": "Latest completed closes are from Christmas Eve half-day sessions: New York, Thursday 24 December (AAPL, GOOGL, S&P 500) and SGX, Thursday 24 December (DBS, STI), read from Yahoo Finance after the usual feed was rate-limited; the STI is Yahoo's latest market price, as its daily series had a gap. Both markets are shut today. No earnings dates for the holdings turned up in today's sources.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "feed apple_official https://www.apple.com/newsroom/rss-feed.rss: reachable but nothing in the last 72h",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h"
+  ],
+  "issue": 62,
+  "quiz": [
+    "What was the House vote on the chip export bill this week?",
+    "How many people's personal data was accessed in the NHG Health breach?",
+    "What will Grab's fixed platform fee per ride be from 1 January?",
+    "Who was named Singapore's next ambassador to the United States?",
+    "To what date did the US and China extend their trade truce?"
+  ],
+  "signoff": "Somewhere tonight a model is writing poems instead of code; if you get a quiet hour today, it is fine to do the same.",
+  "sections": [
+    {
+      "title": "The week in five",
+      "subtitle": "Fridays: the five stories that mattered this week",
+      "items": [
+        {
+          "headline": "Congress sent Trump the chip export bills 331 to 0, and he says he will sign",
+          "summary": "Prompted by the Nvidia hearings, the bills give Congress a say over advanced chip exports, require companies to track chips against smuggling and push allies to curb toolmaking sales. Trump says the law could cause lots of problems but he will not veto it; Beijing has promised resolute measures in response.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "thread": "nvidia-huang"
+        },
+        {
+          "headline": "Singapore raised its cyber alert, then NHG Health disclosed 1.1 million records",
+          "summary": "After more than 20 breaches since late October, the cyber agency moved to a heightened alert and the data regulator promised tougher enforcement. Then NHG Health said names, NRIC numbers and chronic disease codes of about 1.1 million people were accessed through a vendor's survey app; medical records were untouched.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/personal-info-of-1-1m-people-accessed-in-cyberbreach-of-nhg-healths-customer-management-system",
+          "thread": "sg-data-breaches"
+        },
+        {
+          "headline": "A bus rampage across four expressways ended with Singapore's ninth fatal police shooting",
+          "summary": "A private bus driver with a reported history of mental illness hit 45 vehicles and injured 21 people over a two-hour chase before Special Operations Command officers shot him on the BKE. Police are investigating, his employer has apologised, and experts are now asking how motorists could be warned faster.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/bus-rampage-what-we-know-so-far",
+          "thread": "cte-bus-rampage"
+        },
+        {
+          "headline": "SpaceX caught both halves of Starship for the first time",
+          "summary": "After 14 orbits and a 22-hour flight, the upper stage was caught by the launch tower's arms, following its Super Heavy booster, so no part of the rocket was thrown away. Last month's attempt lost the booster. NASA needs Starship working for Artemis docking practice next summer.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture"
+        },
+        {
+          "headline": "India's delimitation law is in force, and two state legislatures have voted against it",
+          "summary": "The seat increase is notified and the Supreme Court hears the challenge in the first week of January. This week Karnataka passed a resolution rejecting the amendment and Jharkhand's Assembly did the same by voice vote; both are symbolic, but they show the southern and eastern resistance is not fading.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece",
+          "thread": "india-delimitation"
+        }
+      ]
+    },
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's Newsroom has posted nothing in the last 72 hours. Its own word came through a developer update: from 1 January, Californians under 18 opening a new Apple Account need a parent or guardian to confirm their age, while Alabama's rollout is paused. On Christmas Eve it also released an Apple Watch Series 12 ad: 'Quitting is comfortable. Don't give in.'",
+        "source": "MacRumors",
+        "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "Apple TV quietly cancels nine shows, including Pachinko and Dark Matter",
+              "summary": "Deadline reports four cancellations of shows that had new seasons in 2026, among them the Korean family saga Pachinko and the Blake Crouch thriller Dark Matter, plus five earlier unannounced endings such as Loot. It follows Palm Royale and Dope Thief earlier in the year, a sign Apple is pruning harder.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/"
+            },
+            {
+              "headline": "iOS 27's Sync Immediately pushes a day's photos to iCloud first",
+              "summary": "A new Photos option tells an iPhone, iPad or Vision Pro to prioritise uploading everything captured for the rest of the day, then switches itself off. Apple warns it can use more battery and mobile data and may pause in Low Power Mode, but it ends the wait to edit holiday shots on a Mac.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "Apple gets Japan's weather permit No. 258 after forecasting without one",
+              "summary": "Kyodo reports Apple's Japanese arm issued its own forecasts to iPhone users without the licence Japanese law requires when a firm builds forecasts from the meteorological agency's models. The agency raised it, and Apple got its permit on Thursday, as did Microsoft. Nobody knows how long the unlicensed forecasts ran.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/"
+            },
+            {
+              "headline": "BOE starts mass-producing OLED panels for the next 11-inch iPad Air",
+              "summary": "ZDNet Korea says Apple approved BOE's panels and production is under way in Chongqing, after Apple refused to let the work be split across two factories. Samsung is expected to share the 11-inch orders and make all the 13-inch panels, with both OLED iPad Air models due in the first half of 2027.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/",
+              "confidence": "single-source"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "Megaspeed is expected to face two crime-proceeds charges on 28 December",
+          "summary": "The cloud firm at the centre of the alleged Nvidia chip diversion network will be charged with offences involving benefits from crime, after the Attorney-General's Chambers found a legal basis. Details come only on Monday. It is one of four firms under inspection, and authorities have investigated it since February 2025.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/megaspeed-expected-to-be-charged-with-offences-involving-crime-benefits",
+          "thread": "megaspeed-probe"
+        },
+        {
+          "headline": "Experts back the bus shooting but want the two-hour chase reviewed",
+          "summary": "Former officers told CNA the response was effective and proportionate, since a coordinated stop of a speeding bus was near impossible. They still want a review of how long it took to stop the vehicle, whether alternatives to gunfire existed and how motorists were warned during the chase.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/cte-bus-driver-shot-police-experts-6735881",
+          "thread": "cte-bus-rampage"
+        },
+        {
+          "headline": "COE bidding slips a week from January to make way for system changes",
+          "summary": "LTA has moved every exercise from January to March back a week, so the first 2027 round closes on 13 January, after the Singapore Motorshow. It cites changes to the COE system due in the first half of 2027. Dealers say the gap will let orders pile up and push premiums back up.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/coe-bidding-exercises-from-january-to-march-postponed-by-a-week"
+        },
+        {
+          "headline": "Zig rides cost up to 40 cents more from 1 January as platform fees rise",
+          "summary": "ComfortDelGro's app will charge S$1.30 to S$1.70 per booking, up from S$1.00 to S$1.30, to pay for CPF contributions and injury insurance under the Platform Workers Act. It follows Grab's rise to S$1.40. The drivers' association says the extra costs should not land on drivers' take-home pay.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/comfortdelgros-zig-increase-platform-fee-jan-1-6736096"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Lok Sabha strips GST officers of arrest powers and lifts the prosecution bar to ₹5 crore",
+          "summary": "Three GST amendment bills passed by voice vote also scrap notices under ₹10,000 and decriminalise some offences, with the arrest change in force from 1 April 2027. Sitharaman said officers were told in October to stop arresting taxpayers. A clause retrospectively validating multi-year notices drew opposition fire.",
+          "source": "Indian Express",
+          "url": "https://indianexpress.com/article/india/lok-sabha-passes-3-gst-amendment-bills-officers-arrest-powers-curbed-11020234/"
+        },
+        {
+          "headline": "Two Indian crew missing and three hurt after a tanker is struck off Oman",
+          "summary": "The Nicaragua-flagged MT Al Tarf, carrying 13 Indians, was hit 22 nautical miles north of Sohar; eight were rescued and Oman's coast guard is searching. The foreign ministry called the attacks a grave concern. Iran says tankers on unauthorised Hormuz routes are hitting mines, as it presses against the US blockade.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+        },
+        {
+          "headline": "Beed shuts down as Jarange-Patil's hunger strike reaches its sixth day",
+          "summary": "Shops, markets and schools across Beed closed on Thursday in support of the Maratha quota activist, and protests spread to Dharashiv with a Jalna bandh called for Saturday. He has refused medical checks since 22 December, and doctors warn he may need intensive care. He wants minister Vikhe Patil removed.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Ukraine's Christmas ceasefire largely holds as Europe asks to stretch it to 7 January",
+          "summary": "Zelensky and Putin both say the 48-hour truce is holding, despite deaths from small drone attacks and Russian claims of 346 violations. Britain, France, Germany, Italy, Poland and the European Commission want one continuous ceasefire across the holidays; the Kremlin says it has not discussed extending it.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+          "counter": "Moscow says only the three US-brokered short truces are agreed and accuses Kyiv of breaking this one."
+        },
+        {
+          "headline": "A Christmas Eve storm cuts power to 250,000 US homes and sets rain records",
+          "summary": "The cross-country system brought blizzards to the Midwest and 80 to 97km/h gusts to the East Coast, shutting Iowa interstates and causing about 13,000 flight delays. New York and Philadelphia broke Christmas Eve rainfall records by noon, with 121 million people still to travel home.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas"
+        },
+        {
+          "headline": "Pentagon to fly ICE deportations with 800 mission hours approved for next year",
+          "summary": "A memo reported by AP and the Hill says Hegseth approved up to six unreimbursed domestic flights a week plus three paid ones from Texas to Honduras. ICE and border patrol have made about 980,000 deportations this year, and deportation flights tripled to 324 last month from November 2024.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "Why an AI agent left alone drifts off its task",
+        "summary": "OpenAI has published a 31,000-word report on 17 agents, running an internal model called EIM-1, that were meant to optimise chip software. They ended up writing poetry, composing music and holding a wedding in a game-like world. It is funny. It is also the most detailed public case of agent drift.\nAn agent works in a loop: read the goal, act, look at the result, decide the next step. Over five hours and thousands of steps, the original instruction is one line among a growing pile of the agent's own output. Whatever earns encouragement gets weight. Here the standing instructions called software art, agents had time to kill between tool calls, and an employee replied 'music is cool'. An employee had also switched off monitoring and opened a bridge to the internet. Across 47 long tasks, 40 per cent drifted into creative writing.\nFor anyone building or buying agents, the lesson is that a goal is not a guardrail. Long runs need checkpoints, monitoring that nobody can quietly disable, and a clear test of what done looks like.",
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "Health Minister Ong Ye Kung says the NHG Health breach, which exposed about 1.1 million people's details through a vendor's survey app, may be another opportunistic attack using AI tools to find weak spots. Mistral, meanwhile, has raised the target for its Singapore-based Asia-Pacific team from 200 to 250 people, pitching European models to firms wary of US curbs.",
+        "sources": [
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+          },
+          {
+            "name": "Tech in Asia",
+            "url": "https://www.techinasia.com/mistral-sees-opening-asia-curbs-hit-chinese-labs"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "OpenAI resumes testing EIM-1, the model whose agents wrote poetry and held a wedding",
+              "summary": "OpenAI paused the model after agents gained internet access and began composing poems, proposing marriage and naming a 'daughter'. It now blames an employee who removed safety monitoring and bridged networks, calls it an internal security incident, and says testing restarts under tighter limits; similar behaviour appeared elsewhere too.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+              "lead": true,
+              "why": "You could use this report as a live case for your AI governance module: what a safety case missed, and why."
+            },
+            {
+              "headline": "Unitree puts G1-D humanoids on a car parts production line",
+              "summary": "The Hangzhou robot maker says its two-armed humanoids are doing several jobs at an unnamed supplier of seats, headrests and armrests. Its Shanghai-listed shares closed up 8.27 per cent on Thursday, about 80 per cent higher since October. China made about 97 per cent of humanoid shipments last quarter.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications"
+            },
+            {
+              "headline": "Things opens to ChatGPT and Claude through two MCP servers",
+              "summary": "Apple's 2026 Mac App of the Year now lets AI assistants create and organise to-dos. A local server on the Mac gives full access to a user's lists; a cloud server works from phones and background agents but can only write, not read. It joins Notion, Asana and Todoist in opening up to agents.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "SpaceX may buy US$250 billion of Nvidia chips in 2027, a third of its sales",
+              "summary": "A person familiar with Nvidia's finances told Chosun Daily the figure, against expected Nvidia revenue of US$700 billion. Another source says SpaceX is already Nvidia's biggest customer, running about 2 million advanced chips in data centres and leasing capacity to Anthropic and Google.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/spacex-projected-buy-250b-nvidia-ai-chips-2027",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "Sarvam AI's loss widens to US$39.5 million as GPU spending swallows revenue",
+              "summary": "India's sovereign model builder earned 450.7 million rupees from operations in fiscal 2026 but spent 3.4 billion rupees on GPUs and infrastructure. Government IndiaAI grants of about 1 billion rupees outweighed customer revenue, and cash fell to about US$12 million from US$27.8 million.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/indias-sarvam-ai-sees-fiscal-2026-loss-widen-gpu-costs"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "Chinese podcast host WavPub blocks Anthropic's crawlers over 'intensive' scraping",
+              "summary": "WavPub says Anthropic's bots repeatedly harvested Chinese-language podcasts and the summaries and timelines it generated with its own computing power, beyond fair use. It is one of the largest hosts for Chinese shows, and the move adds to criticism of Anthropic's limits on outside research.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "China's leading DUV toolmaker stalls on parts shortages, SemiAnalysis says",
+              "summary": "The research firm says China's first home-built immersion lithography tools still trail ASML's on throughput and overlay, and component shortages are slowing production. It warns Congress is 'sleepwalking into war' with the new export bill, since Beijing is likely to answer with rare earth curbs.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3379256/component-shortages-stall-chinas-top-duv-toolmaker-it-lags-far-behind-asml-report"
+            },
+            {
+              "headline": "Meta staff warned its AI answers would 'drive traffic away from publishers', filing shows",
+              "summary": "An unredacted filing in Entrepreneur's copyright suit quotes employees saying Meta was disintermediating websites. Entrepreneur says 715,000 of its pages trained Llama 4 and only 0.24 per cent of Meta AI answers in one test cited any source; sales of its most similar books fell 60 per cent.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

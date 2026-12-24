@@ -1,5 +1,26 @@
 {
-  "week": null,
-  "questions": [],
+  "week": "2026-12-25",
+  "questions": [
+    {
+      "q": "What was the House vote on the chip export bill this week?",
+      "a": "331 to 0"
+    },
+    {
+      "q": "How many people's personal data was accessed in the NHG Health breach?",
+      "a": "About 1.1 million"
+    },
+    {
+      "q": "What will Grab's fixed platform fee per ride be from 1 January?",
+      "a": "S$1.40"
+    },
+    {
+      "q": "Who was named Singapore's next ambassador to the United States?",
+      "a": "Burhan Gafoor"
+    },
+    {
+      "q": "To what date did the US and China extend their trade truce?",
+      "a": "10 July"
+    }
+  ],
   "scores": []
 }

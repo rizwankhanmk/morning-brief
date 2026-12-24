@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "threads": [
     {
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-24",
-      "status": "S&P has cut Nvidia to AA- and Huang has apologised to staff. The chip export bills still await Trump's signature; China's chip industry association wants forceful countermeasures if he signs, even as Washington and Beijing extend their trade truce to July.",
+      "last": "2026-12-25",
+      "status": "Trump says he will sign the chip export bills despite warning they could cause lots of problems, and Beijing promises resolute measures. S&P has cut Nvidia to AA-, Huang has apologised to staff, and the trade truce now runs to July.",
       "history": [
         {
           "date": "2026-11-24",
@@ -95,6 +95,10 @@
         {
           "date": "2026-12-24",
           "note": "China's chip industry group urges countermeasures against the US export bill; trade truce extended to 10 July."
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Trump tells NBC he will sign the chip export bill rather than veto it."
         }
       ]
     },
@@ -260,8 +264,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-24",
-      "status": "Singapore has raised its national cyber threat alert to a heightened state, and the PDPC promises tougher enforcement against firms that fail to protect data. CapitaStar is the latest breach; Changi's 1.7 million passport records and Seedly's leak of bank details remain the most serious.",
+      "last": "2026-12-25",
+      "status": "NHG Health's breach of about 1.1 million people's names, NRICs and chronic disease codes is now the second largest, behind Changi's 1.7 million passports. The cyber alert is at heightened, the PDPC promises tougher enforcement, and vendors remain the common weak point.",
       "history": [
         {
           "date": "2026-12-10",
@@ -310,6 +314,10 @@
         {
           "date": "2026-12-24",
           "note": "CSA raises the cyber threat alert level; PDPC steps up enforcement; CapitaStar app breached."
+        },
+        {
+          "date": "2026-12-25",
+          "note": "NHG Health says 1.1 million people's data was accessed via a vendor's survey app."
         }
       ]
     },
@@ -354,8 +362,8 @@
       "id": "megaspeed-probe",
       "title": "Singapore's Megaspeed probe",
       "started": "2026-12-19",
-      "last": "2026-12-23",
-      "status": "Inspector Nicky Tan is examining Megaspeed and three related firms, including Aurica, one of 13 Singapore companies the US blacklisted on 18 December. Several of the 13 share addresses and officers with people already charged here over false declarations about where servers were going.",
+      "last": "2026-12-25",
+      "status": "Megaspeed is expected to face two charges involving benefits of crime on 28 December, after the AGC found a legal basis. An inspector is examining it and three related firms, and several of the 13 Singapore companies the US blacklisted share officers with people already charged.",
       "history": [
         {
           "date": "2026-12-19",
@@ -368,6 +376,27 @@
         {
           "date": "2026-12-23",
           "note": "Straits Times maps links among the 13 Singapore firms blacklisted on 18 December, including Aurica."
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Megaspeed expected to be charged on 28 December with two crime-proceeds offences."
+        }
+      ]
+    },
+    {
+      "id": "cte-bus-rampage",
+      "title": "Singapore's bus rampage",
+      "started": "2026-12-24",
+      "last": "2026-12-25",
+      "status": "Police shot dead a bus driver with a reported history of mental illness after a two-hour chase that damaged 45 vehicles and injured 21. Experts back the shooting but want a review of the response time, alternatives to gunfire and warnings to motorists.",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "note": "Police shoot the driver after a chase across four expressways damages 45 vehicles."
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Experts call the shooting proportionate but urge a review of the two-hour chase."
         }
       ]
     }
