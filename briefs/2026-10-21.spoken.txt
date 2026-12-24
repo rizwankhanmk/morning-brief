@@ -26,7 +26,7 @@ In Singapore: Why Singapore finds it hard to pin haze fires on specific companie
 
 In India: Jio Platforms opens bidding for a US$3.2 billion IPO. SBI confirms 3,897 customer records surfaced on the dark web. Delhi Police seek a three-day custody extension for two CJP leaders.
 
-In World: Russia frees US citizen Stephen Hubbard as a Trump envoy meets Putin. France argues over who is to blame for some of its worst urban unrest in decades. Musk confirms Tesla and SpaceX are weighing a merger.
+In World: Russia frees US citizen Stephen Hubbard as a Trump envoy meets Putin. Musk confirms Tesla and SpaceX are weighing a merger. Iran's enriched uranium resurfaces as a sticking point in talks with the US.
 
 Today's explainer, What an inference engine does, and why DeepSeek gave one away. Training a model is the expensive part everyone talks about. Serving it, which is called inference, is the part that costs money every single day. An inference engine is the software that takes a trained model and answers requests as cheaply and quickly as possible: it batches many users' prompts together, keeps the right numbers in the right memory, and skips work it can predict. DeepSeek's DeepInfer is that software for its own models, released free under an open licence. Two things make that interesting. It runs on Huawei's Ascend chips as well as Nvidia's, which makes Chinese hardware a little more usable for everyone. And it pushes down the price of serving open models, which is the fight DeepSeek wants: if open models are cheap to run, closed rivals have to compete on something other than cost. For a product person the takeaway is simple: model quality gets the headlines, but serving cost decides what you can afford to ship.
 

@@ -14,6 +14,8 @@
       "low": 26
     }
   ],
+  "week_note": "This is the week Jio's IPO prices and Anthropic's listing comes into view. If you want to talk about either in an interview, read Wednesday's explainer and the Money group twice.",
+  "month_note": "Twenty-one issues in October: 21 explainers, six of them on AI governance, three on chips, two builds set and one shipped, quiz average 3.6 of 5, and the brief's calls at 2 right of 3. Four threads closed.",
   "lede": "Singapore is dealing with haze and showers while the government puts S$45 million behind factory AI, Jio's record IPO opens for bidding in India, and Anthropic's compute and policy moves keep making news ahead of its November listing.",
   "subject_tail": "Jio's US$3.2 billion IPO opens, and the N95s are back",
   "today": "Bidding opens for Jio Platforms' US$3.2 billion IPO, and the N95 mask stockpile reaches supermarket shelves as the haze continues.",
@@ -28,6 +30,13 @@
     "who": "a senior DeepSeek researcher",
     "source": "South China Morning Post",
     "url": "https://www.scmp.com/tech/big-tech/article/3371592/deepseek-open-sources-new-tool-slash-ai-costs-fight-against-closed-source-rivals"
+  },
+  "person": {
+    "name": "Hari Krishnan",
+    "role": "founder of Genie Health, formerly chief executive of PropertyGuru",
+    "line": "He ran PropertyGuru through its listing, left in 2025, and spent a year with his own medical records before deciding the problem was the records, not the doctors. Genie's seed round closed this week with Temasek-backed Liminal among the investors.",
+    "url": "https://www.businesstimes.com.sg/startups-tech/startups/propertyguru-ex-ceos-ai-health-startup-genie-health-raises-us3-million-seed-funding",
+    "source": "Business Times"
   },
   "threads": [
     {
@@ -144,6 +153,11 @@
     "url": "https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/",
     "source": "TechCrunch",
     "kind": "reading"
+  },
+  "build_followup": {
+    "title": "A haze tracker from NEA's hourly PSI feed",
+    "status": "done",
+    "line": "Next step: add the three-day forecast and a line for when the mask shelves emptied, then share it with the course group."
   },
   "quiz": [
     "How much did Category A COE premiums close at in this week's tender?",
@@ -271,7 +285,7 @@
               "summary": "The analyst firm cut Apple from Buy to Hold, arguing the company is unlikely to recover an estimated 13 million iPhone units trimmed from its second-half 2026 plans. The call is relayed through an Investing.com report.",
               "source": "MacRumors",
               "url": "https://www.macrumors.com/2026/10/21/loop-capital-cuts-apple-rating-over-iphone-sales-outlook/",
-              "why": "You hold AAPL: one analyst downgrade on iPhone outlook, two weeks before results."
+              "why": "You could read the analyst note and the last two earnings calls side by side; that is the exact exercise your valuation module sets, with a live stock."
             },
             {
               "headline": "UK regulator proposes easing the way for Apple Pay rivals",
@@ -336,12 +350,6 @@
           "summary": "Delhi Police asked a court on Wednesday for three more days of judicial custody for Saurav Das and Ashutosh Ranka, among 14 people detained on 13 October after allegedly entering Jantar Mantar a day after it was denotified as a protest site. The two had earlier withdrawn a High Court challenge to a two-day extension.",
           "source": "The Hindu",
           "url": "https://www.thehindu.com/news/cities/Delhi/delhi-police-seeks-3-day-custody-extension-of-cjp-leaders-das-ranka/article71607464.ece"
-        },
-        {
-          "headline": "Tamil Nadu on alert as a new Bay of Bengal system brings more heavy rain",
-          "summary": "The regional weather centre expects intense rainfall to persist, with warnings issued to residents along the Palar river and a school holiday declared in Chennai. The state is also repairing rainwater harvesting structures ahead of the northeast monsoon.",
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-rains-live-updates-chennai-school-holiday-october-21-2026/article71606190.ece"
         }
       ]
     },
@@ -354,12 +362,6 @@
           "summary": "Stephen Hubbard, a 74-year-old retired teacher from Michigan held since 2022 on charges of fighting as a mercenary in Ukraine, was freed in St Petersburg while envoy Steve Witkoff met Vladimir Putin. Trump says he asked for the release and gave nothing in return; the Kremlin cited Hubbard's poor health.",
           "source": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6m24l9v3745o"
-        },
-        {
-          "headline": "France argues over who is to blame for some of its worst urban unrest in decades",
-          "summary": "Cost-of-living protests turned into riots in several cities, with Apple stores looted and the historic city hall in Limoges gutted by fire. Overnight curfews now cover central Paris and Lyon. Macron blames far-left activists and says Trump spread false claims about migrants, while analysts disagree on what set the violence off.",
-          "source": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cq0me4g9p970o"
         },
         {
           "headline": "Musk confirms Tesla and SpaceX are weighing a merger",
@@ -448,7 +450,8 @@
               "headline": "DeepSeek open-sources an internal framework for running models cheaply",
               "summary": "DeepSeek has released DeepInfer, the inference engine behind its own services, under an Apache 2.0 licence. It runs DeepSeek-V4.1-Flash on Nvidia's newest GPUs and Huawei's Ascend 950 chips and was built largely on vLLM. A senior researcher framed it as part of a push for open models to win outright; the speed claims are DeepSeek's own.",
               "source": "South China Morning Post",
-              "url": "https://www.scmp.com/tech/big-tech/article/3371592/deepseek-open-sources-new-tool-slash-ai-costs-fight-against-closed-source-rivals"
+              "url": "https://www.scmp.com/tech/big-tech/article/3371592/deepseek-open-sources-new-tool-slash-ai-costs-fight-against-closed-source-rivals",
+              "lead": true
             },
             {
               "headline": "Google joins Amazon in helping PyTorch developers leave Nvidia GPUs",
@@ -493,7 +496,7 @@
               "source": "TechCrunch",
               "url": "https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/",
               "thread": "anthropic-ipo",
-              "why": "AI governance is on your course list; this bill is the clearest current example of industry drafting its own rules."
+              "why": "You could write the two-page version of this bill for your governance module; nobody has published a plain-language one yet."
             },
             {
               "headline": "China sets up a state-owned firm in Xiongan to manage national data for AI",

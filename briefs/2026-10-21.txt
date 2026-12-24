@@ -3,10 +3,15 @@ MORNING BRIEF, Wednesday, 21 October 2026
 🌧️ Singapore: 32° / 25°
 ☀️ Navi Mumbai: 36° / 26°
 
+This week: This is the week Jio's IPO prices and Anthropic's listing comes into view. If you want to talk about either in an interview, read Wednesday's explainer and the Money group twice.
+
+Your month: Twenty-one issues in October: 21 explainers, six of them on AI governance, three on chips, two builds set and one shipped, quiz average 3.6 of 5, and the brief's calls at 2 right of 3. Four threads closed.
+
 Singapore is dealing with haze and showers while the government puts S$45 million behind factory AI, Jio's record IPO opens for bidding in India, and Anthropic's compute and policy moves keep making news ahead of its November listing.
 Today: Bidding opens for Jio Platforms' US$3.2 billion IPO, and the N95 mask stockpile reaches supermarket shelves as the haze continues.
 US$3.2 billion Jio Platforms IPO  ▇▇▇▇▇▇▇  the largest listing in India's history, bidding opens today
 “The aim is a total victory for open models.”  a senior DeepSeek researcher, South China Morning Post
+Behind the story: Hari Krishnan, founder of Genie Health, formerly chief executive of PropertyGuru. He ran PropertyGuru through its listing, left in 2025, and spent a year with his own medical records before deciding the problem was the records, not the doctors. Genie's seed round closed this week with Temasek-backed Liminal among the investors.
 
 STILL DEVELOPING
 The haze (day 8): Smoke from Sumatra fires has kept the PSI in the unhealthy range on and off for a week. The health ministry has released its N95 stockpile to retailers, and the government is pressing Indonesia over which companies' land is burning.
@@ -82,7 +87,7 @@ MacRumors
 
 Loop Capital drops Apple to Hold on weaker iPhone outlook
 The analyst firm cut Apple from Buy to Hold, arguing the company is unlikely to recover an estimated 13 million iPhone units trimmed from its second-half 2026 plans. The call is relayed through an Investing.com report.
-For you: You hold AAPL: one analyst downgrade on iPhone outlook, two weeks before results.
+You could: You could read the analyst note and the last two earnings calls side by side; that is the exact exercise your valuation module sets, with a live stock.
 Source: MacRumors — https://www.macrumors.com/2026/10/21/loop-capital-cuts-apple-rating-over-iphone-sales-outlook/
 
 UK regulator proposes easing the way for Apple Pay rivals
@@ -121,19 +126,11 @@ Delhi Police seek a three-day custody extension for two CJP leaders
 Delhi Police asked a court on Wednesday for three more days of judicial custody for Saurav Das and Ashutosh Ranka, among 14 people detained on 13 October after allegedly entering Jantar Mantar a day after it was denotified as a protest site. The two had earlier withdrawn a High Court challenge to a two-day extension.
 Source: The Hindu — https://www.thehindu.com/news/cities/Delhi/delhi-police-seeks-3-day-custody-extension-of-cjp-leaders-das-ranka/article71607464.ece
 
-Tamil Nadu on alert as a new Bay of Bengal system brings more heavy rain
-The regional weather centre expects intense rainfall to persist, with warnings issued to residents along the Palar river and a school holiday declared in Chennai. The state is also repairing rainwater harvesting structures ahead of the northeast monsoon.
-Source: The Hindu — https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-rains-live-updates-chennai-school-holiday-october-21-2026/article71606190.ece
-
 WORLD
 
 Russia frees US citizen Stephen Hubbard as a Trump envoy meets Putin
 Stephen Hubbard, a 74-year-old retired teacher from Michigan held since 2022 on charges of fighting as a mercenary in Ukraine, was freed in St Petersburg while envoy Steve Witkoff met Vladimir Putin. Trump says he asked for the release and gave nothing in return; the Kremlin cited Hubbard's poor health.
 Source: BBC News — https://www.bbc.co.uk/news/articles/c6m24l9v3745o
-
-France argues over who is to blame for some of its worst urban unrest in decades
-Cost-of-living protests turned into riots in several cities, with Apple stores looted and the historic city hall in Limoges gutted by fire. Overnight curfews now cover central Paris and Lyon. Macron blames far-left activists and says Trump spread false claims about migrants, while analysts disagree on what set the violence off.
-Source: BBC News — https://www.bbc.co.uk/news/articles/cq0me4g9p970o
 
 Musk confirms Tesla and SpaceX are weighing a merger
 On SpaceX's earnings call, Musk said both boards have set up special committees of independent directors, at shareholders' request, to study combining the two companies. He is excluded from the talks as a conflicted party, no terms have been agreed, and a Tesla deal would need a majority of all outstanding shares.
@@ -201,7 +198,7 @@ Policy and chips
 
 Anthropic pitches an AI safety bill with a judge-approval step
 Anthropic's draft federal bill, first reported by Politico, would let the government block a frontier model only for a foreseeable, imminent risk of more than US$1 billion in damage or 50 or more deaths, and only after the Commerce Department persuades a judge in Washington. No agency could act alone. Critics say the bar is far too high.
-For you: AI governance is on your course list; this bill is the clearest current example of industry drafting its own rules.
+You could: You could write the two-page version of this bill for your governance module; nobody has published a plain-language one yet.
 Source: TechCrunch — https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/  [Part of: Anthropic's listing]
 
 China sets up a state-owned firm in Xiongan to manage national data for AI
@@ -235,6 +232,7 @@ ONE THING TO TRY THIS WEEKEND
 Read Anthropic's draft AI bill and decide where you would set the line
 The draft lets regulators block a model only for a foreseeable risk of 50 deaths or US$1 billion in damage, and only via a judge. Read TechCrunch's summary, then write down the threshold you would choose and why. It is a one-page governance exercise that maps straight onto the course.
 https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/
+Last week's build: A haze tracker from NEA's hourly PSI feed: done. Next step: add the three-day forecast and a line for when the mask shelves emptied, then share it with the course group.
 
 FRIDAY QUIZ
 
@@ -260,4 +258,4 @@ You got 4 of 5. The SBI number caught most people.
 
 The masks are on the shelves and the Jio books are open; whatever the PSI says, the rest of today is yours.
 
-Issue 1. Built by your morning-brief agent at 11:21pm Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.
+Issue 1. Built by your morning-brief agent at 11:46am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.

@@ -68,8 +68,8 @@ SECTION_COLOURS = {
 WEEKDAY_SHAPE = {
     "Apple": {"9to5Mac": 2, "MacRumors": 2},
     "Singapore": 4,
-    "India": 4,
-    "World": 4,
+    "India": 3,
+    "World": 3,
     "Explainer": {"_brief": True},
     "AI in Singapore": {"_brief": True},
     "AI worldwide": {"_total": 8},
@@ -117,6 +117,10 @@ QUOTE_WORDS = (5, 35)
 ODD_WORDS = (30, 60)
 CALL_CLAIM_WORDS = (6, 30)
 CORRECTION_WORDS = (8, 60)
+PERSON_WORDS = (20, 50)
+WEEK_NOTE_WORDS = (15, 50)
+MONTH_NOTE_WORDS = (20, 70)
+YOU_COULD_LABEL = "You could"
 PROFILE_PATH = ROOT / "profile.json"
 PROFILE = json.loads(PROFILE_PATH.read_text(encoding="utf-8")) if PROFILE_PATH.exists() else {}
 
@@ -395,11 +399,21 @@ def render_try(tr) -> str:
     if not tr or not tr.get("title"):
         return ""
     link = f""" <a href="{esc(tr['url'])}" style="color:{LINK};text-decoration:none;">{esc(tr.get('source') or 'Link')}</a>""" if tr.get("url") else ""
+    is_build = (tr.get("kind") or "").lower() == "build"
+    deadline = f""" &middot; Ship it by {esc(tr['deadline'])}; reply <span style="font-weight:600;">build done</span> or <span style="font-weight:600;">build skipped</span> next Saturday.""" if is_build and tr.get("deadline") else ""
     inner = (f"""
                   <p style="margin:0 0 6px 0;font-family:{FONT};font-size:16px;line-height:1.35;font-weight:600;color:{INK};">{esc(tr['title'])}</p>
                   <p style="margin:0 0 7px 0;font-family:{FONT};font-size:15px;line-height:1.55;color:{SOFT};">{esc(tr.get('text',''))}</p>
-                  <p style="margin:0;font-family:{FONT};font-size:13px;line-height:1.4;font-weight:500;color:{SOFT};">{esc((tr.get('kind') or '').capitalize())}{link}</p>""")
-    return render_block("One thing to try this weekend", "", "#2E8B6E", inner)
+                  <p style="margin:0;font-family:{FONT};font-size:13px;line-height:1.4;font-weight:500;color:{SOFT};">{esc((tr.get('kind') or '').capitalize())}{link}{deadline}</p>"""
+             + render_build_followup(data_followup(tr)))
+    return render_block("A build for the weekend" if is_build else "One thing to try this weekend", "", "#2E8B6E", inner)
+
+
+_FOLLOWUP = {}
+
+
+def data_followup(_tr):
+    return _FOLLOWUP.get("fu")
 
 
 def render_exam(label) -> str:
@@ -459,6 +473,36 @@ def render_corrections(cs) -> str:
     rows = "".join(f"""
                   <p style="margin:0 0 8px 0;font-family:{FONT};font-size:14px;line-height:1.5;color:{SOFT};"><span style="font-weight:600;color:{INK};">{esc(c['what'])}</span> {esc(c.get('fix',''))}</p>""" for c in cs)
     return render_block("Corrections", "What yesterday's issue got wrong", SOFT, rows)
+
+
+def render_person(pr) -> str:
+    if not pr or not pr.get("line"):
+        return ""
+    return render_strip("Behind the story", [(pr.get("name", ""), pr.get("role", ""), pr["line"], pr.get("url", ""))])
+
+
+def render_opening(data) -> str:
+    out = []
+    wn = (data.get("week_note") or "").strip()
+    if wn:
+        out.append(f"""
+            <p style="margin:0 0 18px 0;padding:12px 14px;background:#F6F6F4;border-radius:8px;font-family:{FONT};font-size:15px;line-height:1.5;color:{INK};">"""
+                   f"""<span style="font-weight:600;">This week</span>&nbsp; {esc(wn)}</p>""")
+    mn = (data.get("month_note") or "").strip()
+    if mn:
+        out.append(f"""
+            <p style="margin:0 0 18px 0;padding:12px 14px;background:#F6F6F4;border-radius:8px;font-family:{FONT};font-size:15px;line-height:1.5;color:{INK};">"""
+                   f"""<span style="font-weight:600;">Your month</span>&nbsp; {esc(mn)}</p>""")
+    return "".join(out)
+
+
+def render_build_followup(fu) -> str:
+    if not fu or not fu.get("title"):
+        return ""
+    status = (fu.get("status") or "no reply").replace("_", " ")
+    return (f"""
+                  <p style="margin:14px 0 0 0;padding-top:10px;border-top:1px solid {HAIR};font-family:{FONT};font-size:13px;line-height:1.5;color:{SOFT};">"""
+            f"""<span style="font-weight:600;color:{INK};">Last week's build:</span> {esc(fu['title'])} &middot; {esc(status)}. {esc(fu.get('line',''))}</p>""")
 
 
 def render_signoff(s: str) -> str:
@@ -554,7 +598,7 @@ def render_item(item, threads: dict) -> str:
     extra = ""
     if item.get("why"):
         extra += f"""
-                  <p style="margin:0 0 7px 0;font-family:{FONT};font-size:14px;line-height:1.5;color:{INK};"><span style="font-weight:600;">For you</span>&nbsp; {esc(item['why'])}</p>"""
+                  <p style="margin:0 0 7px 0;font-family:{FONT};font-size:14px;line-height:1.5;color:{INK};"><span style="font-weight:600;">{YOU_COULD_LABEL}</span>&nbsp; {esc(item['why'])}</p>"""
     if item.get("counter"):
         extra += f"""
                   <p style="margin:0 0 7px 0;font-family:{FONT};font-size:14px;line-height:1.5;color:{SOFT};"><span style="font-weight:600;">Counter-view</span>&nbsp; {esc(item['counter'])}</p>"""
@@ -635,6 +679,10 @@ def render_text(data, footer) -> str:
     lines = [f"MORNING BRIEF, {nice_date(data['date'])}", ""]
     for w in data.get("weather", []):
         lines.append(f"{WEATHER_EMOJI.get(w.get('icon',''),'')} {w['city']}: {int(round(float(w['high'])))}° / {int(round(float(w['low'])))}°")
+    if data.get("week_note"):
+        lines += ["", "This week: " + data["week_note"]]
+    if data.get("month_note"):
+        lines += ["", "Your month: " + data["month_note"]]
     lines += ["", data.get("lede", "")]
     if data.get("today"):
         lines.append("Today: " + data["today"])
@@ -644,6 +692,9 @@ def render_text(data, footer) -> str:
     q = data.get("quote") or {}
     if q.get("text"):
         lines.append(f"\u201c{q['text']}\u201d  {q.get('who','')}" + (f", {q['source']}" if q.get("source") else ""))
+    pr = data.get("person") or {}
+    if pr.get("line"):
+        lines.append(f"Behind the story: {pr.get('name','')}" + (f", {pr['role']}" if pr.get("role") else "") + f". {pr['line']}")
     live = live_threads(data)
     if live:
         lines += ["", "STILL DEVELOPING"]
@@ -680,7 +731,7 @@ def render_text(data, footer) -> str:
             for i in g["items"]:
                 lines += [i["headline"], i["summary"]]
                 if i.get("why"):
-                    lines.append("For you: " + i["why"])
+                    lines.append(f"{YOU_COULD_LABEL}: " + i["why"])
                 if i.get("counter"):
                     lines.append("Counter-view: " + i["counter"])
                 tag = []
@@ -703,7 +754,13 @@ def render_text(data, footer) -> str:
         lines += ["CORRECTIONS", ""] + [f"{c['what']} {c.get('fix','')}" for c in cs] + [""]
     tr = data.get("try") or {}
     if tr.get("title"):
-        lines += ["ONE THING TO TRY THIS WEEKEND", "", tr["title"], tr.get("text", ""), tr.get("url", ""), ""]
+        lines += ["A BUILD FOR THE WEEKEND" if (tr.get("kind") or "").lower() == "build" else "ONE THING TO TRY THIS WEEKEND", "", tr["title"], tr.get("text", ""), tr.get("url", "")]
+        if tr.get("deadline"):
+            lines.append(f"Ship it by {tr['deadline']}; reply 'build done' or 'build skipped' next Saturday.")
+        fu = data.get("build_followup") or {}
+        if fu.get("title"):
+            lines.append(f"Last week's build: {fu['title']}: {fu.get('status','no reply')}. {fu.get('line','')}".strip())
+        lines.append("")
     if data.get("quiz"):
         lines += ["FRIDAY QUIZ", ""] + [f"{i}. {q}" for i, q in enumerate(data["quiz"], 1)] + [""]
     if data.get("answers"):
@@ -871,6 +928,45 @@ def check_writing(data):
             warn("try is for Saturdays only; fine in the reference, drop it in a real issue")
     if not data.get("issue"):
         warn("no 'issue' number (from briefs/stats.json)")
+    pr = data.get("person")
+    if not pr or not pr.get("line"):
+        warn("no 'person' (behind the story: name, role, line 20 to 50 words, url)")
+    else:
+        n = len(pr["line"].split())
+        if not PERSON_WORDS[0] <= n <= PERSON_WORDS[1]:
+            warn(f"person line is {n} words, want {PERSON_WORDS[0]} to {PERSON_WORDS[1]}")
+        if not pr.get("name"):
+            warn("person has no 'name'")
+    wn = (data.get("week_note") or "").strip()
+    if wd == 0 and not wn:
+        warn("Monday needs 'week_note' (one or two sentences to the reader about the week ahead, 15 to 50 words)")
+    if wn and not WEEK_NOTE_WORDS[0] <= len(wn.split()) <= WEEK_NOTE_WORDS[1]:
+        warn(f"week_note is {len(wn.split())} words, want {WEEK_NOTE_WORDS[0]} to {WEEK_NOTE_WORDS[1]}")
+    if wn and wd != 0:
+        warn("week_note is for Mondays only; fine in the reference, drop it in a real issue")
+    mn = (data.get("month_note") or "").strip()
+    if d.day == 1 and not mn:
+        warn("the first of the month needs 'month_note' (your month: explainers, builds, quiz and call record, 20 to 70 words)")
+    if mn and not MONTH_NOTE_WORDS[0] <= len(mn.split()) <= MONTH_NOTE_WORDS[1]:
+        warn(f"month_note is {len(mn.split())} words, want {MONTH_NOTE_WORDS[0]} to {MONTH_NOTE_WORDS[1]}")
+    if mn and d.day != 1:
+        warn("month_note is for the first of the month only; fine in the reference, drop it in a real issue")
+    leads = 0
+    for section in data["sections"]:
+        items = all_items(section)
+        for i, item in enumerate(items):
+            if item.get("lead"):
+                leads += 1
+                if i != 0:
+                    warn(f"{section['title']}: '{item['headline'][:40]}' is marked lead but is not first in its section")
+    if leads > 2:
+        warn(f"{leads} items marked lead; at most 2 per issue (the ones that make a reader say 'wait, really?')")
+    tr0 = data.get("try") or {}
+    if (tr0.get("kind") or "").lower() == "build" and not tr0.get("deadline"):
+        warn("a build needs a 'deadline' (for example 'Saturday 3 January')")
+    fu = data.get("build_followup")
+    if fu and fu.get("title") and fu.get("status") not in ("done", "skipped", "no reply", "no_reply"):
+        warn("build_followup status must be done, skipped or no reply")
     st = (data.get("subject_tail") or "").strip()
     if not st:
         warn("no 'subject_tail' (4 to 12 words after the date in the subject line)")
@@ -1046,15 +1142,18 @@ def main(path: str, previous, archive=None):
         ARCHIVE = load_archive(archive, data["date"])
     footer = footer_text(data)
     threads = thread_titles(data)
+    _FOLLOWUP["fu"] = data.get("build_followup")
 
     html_out = (
         TEMPLATE.replace("{{TITLE}}", esc(f"Morning brief, {nice_date(data['date'])}"))
         .replace("{{DATE_LINE}}", esc(nice_date(data["date"])))
         .replace("{{WEATHER}}", render_weather(data.get("weather", [])))
+        .replace("{{OPENING}}", render_opening(data))
         .replace("{{LEDE}}", esc(data.get("lede", "")) + "</p>" + render_today(data.get("today", "")).lstrip("\n")
                  + render_exam(exam_week(date.fromisoformat(data["date"]))).lstrip("\n")
                  + render_number(data.get("number")).lstrip("\n")
                  + render_quote(data.get("quote")).lstrip("\n")
+                 + render_person(data.get("person")).lstrip("\n")
                  + render_threads(live_threads(data)).lstrip("\n")
                  + render_closed(data.get("closed", [])).lstrip("\n")
                  + render_answer(data.get("answer")).lstrip("\n") + "<p style=\"display:none;\">")
