@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "threads": [
     {
       "id": "nvidia-huang",
@@ -325,8 +325,8 @@
       "id": "asansol-mine",
       "title": "Bengal's Chinakuri mine blast",
       "started": "2026-12-16",
-      "last": "2026-12-24",
-      "status": "Police say all 10 accused in the 13 December Chinakuri blast are now in custody, including the operator's director and general manager. The toll stands at 42 by the state's count and 50 by Al Jazeera's, and the NHRC wants reports within a week.",
+      "last": "2026-12-26",
+      "status": "All 10 accused in the 13 December Chinakuri blast are in custody, and the toll stands at 42 by the state's count. A parliamentary panel now says vacancies at the mine safety regulator have cut inspections, which fell about 16 per cent in 2025.",
       "history": [
         {
           "date": "2026-12-16",
@@ -355,6 +355,10 @@
         {
           "date": "2026-12-24",
           "note": "Police report all 10 accused arrested, including the operator's director and general manager."
+        },
+        {
+          "date": "2026-12-26",
+          "note": "House panel flags inspector vacancies at the DGMS; inspections fell about 16 per cent in 2025."
         }
       ]
     },
@@ -387,8 +391,8 @@
       "id": "cte-bus-rampage",
       "title": "Singapore's bus rampage",
       "started": "2026-12-24",
-      "last": "2026-12-25",
-      "status": "Police shot dead a bus driver with a reported history of mental illness after a two-hour chase that damaged 45 vehicles and injured 21. Experts back the shooting but want a review of the response time, alternatives to gunfire and warnings to motorists.",
+      "last": "2026-12-26",
+      "status": "Police say officers judged no one else was at risk before shooting the driver, who had a history of mental illness, after a chase that damaged 45 vehicles and injured 21. The shooting is under investigation, and experts want the two-hour response reviewed.",
       "history": [
         {
           "date": "2026-12-24",
@@ -397,75 +401,15 @@
         {
           "date": "2026-12-25",
           "note": "Experts call the shooting proportionate but urge a review of the two-hour chase."
+        },
+        {
+          "date": "2026-12-26",
+          "note": "Police say the bus was found 16 minutes after the call and no one else was at risk when officers fired."
         }
       ]
     }
   ],
   "retired": [
-    {
-      "id": "us-301-tariffs",
-      "title": "US excess-capacity tariffs",
-      "started": "2026-11-25",
-      "last": "2026-12-04",
-      "status": "Washington proposes a levy of up to 20 per cent on Singapore from 2027. The government will contest and negotiate, and the Workers' Party backs that stance while insisting CPF and other policies are not bargaining chips. Public comments are due 5 January.",
-      "history": [
-        {
-          "date": "2026-11-25",
-          "note": "US said to be preparing tariffs on India and 15 others after its excess-capacity probe."
-        },
-        {
-          "date": "2026-11-26",
-          "note": "USTR proposes 15 to 20 per cent levies; India 17 per cent, Singapore in the top band."
-        },
-        {
-          "date": "2026-11-27",
-          "note": "Singapore says it is very disappointed; DPM Gan rejects the CPF argument."
-        },
-        {
-          "date": "2026-11-28",
-          "note": "Close reading of the 168-page US case finds weak evidence on CPF and labour protections."
-        },
-        {
-          "date": "2026-11-29",
-          "note": "Balakrishnan says the US report mischaracterises Singapore's economy."
-        },
-        {
-          "date": "2026-12-01",
-          "note": "PM Wong says Singapore will vigorously contest the tariff hike."
-        },
-        {
-          "date": "2026-12-02",
-          "note": "Balakrishnan says Singapore will negotiate in good faith without surrendering national interests."
-        },
-        {
-          "date": "2026-12-03",
-          "note": "Economists tell CNA the US argument about CPF is dubious."
-        },
-        {
-          "date": "2026-12-04",
-          "note": "Workers' Party backs contesting the tariffs but says CPF must not be a concession."
-        }
-      ],
-      "retired": "2026-12-09"
-    },
-    {
-      "id": "sg-finance-breaches",
-      "title": "Breaches at Singapore investment firms",
-      "started": "2026-12-04",
-      "last": "2026-12-05",
-      "status": "Hackers took personal data on about 172,000 customers of Azalea and UOB Kay Hian. MAS has put the whole financial sector on heightened alert and is pressing both firms on root causes. No passwords or unauthorised trades have been found so far.",
-      "history": [
-        {
-          "date": "2026-12-04",
-          "note": "Azalea and UOB Kay Hian disclose breaches affecting about 172,000 people."
-        },
-        {
-          "date": "2026-12-05",
-          "note": "MAS puts the financial sector on heightened alert."
-        }
-      ],
-      "retired": "2026-12-10"
-    },
     {
       "id": "sea-chip-curbs",
       "title": "Chip curbs reach Southeast Asia",

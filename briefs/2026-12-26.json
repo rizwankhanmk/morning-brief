@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-26",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 30,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "partly-cloudy",
+      "high": 30,
+      "low": 22
+    }
+  ],
+  "lede": "Finnish jets brought down what was likely an armed Russian cruise missile, a swarm of AI presenters reading the same scripts was caught talking down Singapore on TikTok, and this Saturday's try is a build you can ship by next weekend.",
+  "subject_tail": "Finland downs a Russian missile, and a weekend build",
+  "today": "Markets stay shut for the weekend; on Monday Megaspeed is due in a Singapore court on two crime-proceeds charges, and the next Russia-Ukraine truce, for New Year, is the one to watch.",
+  "number": {
+    "value": "36MW",
+    "label": "New York's new data centre threshold",
+    "bar": 5,
+    "text": "down from 50MW, so smaller sites now fall under the pause to 2027; bar out of the old 50MW line"
+  },
+  "quote": {
+    "text": "Given the regulatory environment, SourceX has decided to halt all discussions and business with Chinese companies.",
+    "who": "Noah Loal, founder of SourceX",
+    "source": "South China Morning Post",
+    "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market"
+  },
+  "person": {
+    "name": "Wu Yonghui",
+    "role": "former head of ByteDance's Seed foundation model research",
+    "line": "He spent about 17 years at Google, rising to a vice-president of research at Google DeepMind after helping build its neural translation system, then joined ByteDance in 2025 to lead model research. He has now left for the US after losing authority in a reshuffle.",
+    "url": "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source",
+    "source": "South China Morning Post"
+  },
+  "threads": [
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "started": "2026-11-24",
+      "last": "2026-12-25",
+      "status": "Trump says he will sign the chip export bills despite warning they could cause lots of problems, and Beijing promises resolute measures. S&P has cut Nvidia to AA-, Huang has apologised to staff, and the trade truce now runs to July."
+    },
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "started": "2026-11-26",
+      "last": "2026-12-23",
+      "status": "The amendment and two companion laws are in force, with a Supreme Court challenge due in January. Karnataka's legislature has passed a resolution rejecting the amendment and Jharkhand's Assembly rejected it by voice vote, both symbolic since the law already stands."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-23",
+      "status": "Eisenkot has met Trump at Mar-a-Lago, where Trump praised him and showed no sign of backing Netanyahu's protest campaign. Eisenkot wants to curb Iran's nuclear programme without a new war, while his minority government still leans on Arab-led parties."
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-25",
+      "status": "NHG Health's breach of about 1.1 million people's names, NRICs and chronic disease codes is now the second largest, behind Changi's 1.7 million passports. The cyber alert is at heightened, the PDPC promises tougher enforcement, and vendors remain the common weak point."
+    },
+    {
+      "id": "asansol-mine",
+      "title": "Bengal's Chinakuri mine blast",
+      "started": "2026-12-16",
+      "last": "2026-12-26",
+      "status": "All 10 accused in the 13 December Chinakuri blast are in custody, and the toll stands at 42 by the state's count. A parliamentary panel now says vacancies at the mine safety regulator have cut inspections, which fell about 16 per cent in 2025."
+    },
+    {
+      "id": "megaspeed-probe",
+      "title": "Singapore's Megaspeed probe",
+      "started": "2026-12-19",
+      "last": "2026-12-25",
+      "status": "Megaspeed is expected to face two charges involving benefits of crime on 28 December, after the AGC found a legal basis. An inspector is examining it and three related firms, and several of the 13 Singapore companies the US blacklisted share officers with people already charged."
+    },
+    {
+      "id": "cte-bus-rampage",
+      "title": "Singapore's bus rampage",
+      "started": "2026-12-24",
+      "last": "2026-12-26",
+      "status": "Police say officers judged no one else was at risk before shooting the driver, who had a history of mental illness, after a chase that damaged 45 vehicles and injured 21. The shooting is under investigation, and experts want the two-hour response reviewed."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 345.67,
+      "change": 3.24,
+      "change_pct": 0.95
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 292.91,
+      "change": 3.49,
+      "change_pct": 1.21
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 61.13,
+      "change": 0.29,
+      "change_pct": 0.48
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4825.7,
+      "change": 19.58,
+      "change_pct": 0.41
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71
+    }
+  ],
+  "stocks_note": "Markets were shut on Christmas Day, so these are still the Christmas Eve half-day closes from Thursday 24 December: New York for AAPL, GOOGL and the S&P 500, SGX for DBS and the STI, carried over from yesterday after today's price feeds were rate-limited. No earnings dates for the holdings turned up.",
+  "applied": [],
+  "issue": 63,
+  "signoff": "Somebody wrote one script and 195 synthetic faces read it aloud; this weekend, build the thing that notices.",
+  "try": {
+    "title": "Build a detector for recycled video scripts",
+    "text": "Pick 20 short public videos on one topic, transcribe them on your laptop with Whisper, embed the transcripts and flag pairs that are nearly identical. That fingerprint is how Zaobao exposed 195 AI-presenter videos about Singapore. Ship a notebook with one similarity chart and a short note on what a platform should do with the result.",
+    "url": "https://github.com/openai/whisper",
+    "source": "GitHub",
+    "kind": "build",
+    "deadline": "Saturday 2 January"
+  },
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's Newsroom has posted nothing in the past three days, so the latest word from Apple is an ad. On 24 December it released an Apple Watch Series 12 spot in which pillows fall from the sky and knock exercisers into naps while one jogger dodges them, ending on the line 'Quitting is comfortable. Don't give in.' Expect more as New Year resolutions start.",
+        "source": "MacRumors",
+        "url": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "Apple Pay returns to Walmart's website and app, with a full rollout by early 2027",
+              "summary": "Apple Pay has reappeared at Walmart's online checkout after vanishing in November. Walmart updated its announcement on 4 December to say Walmart and Sam's Club will finish adding Apple Pay and Google Pay online and in their apps by early 2027. In-store support should be complete this month, with fuel pumps following by mid-2027.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "A Dutch court halts sales of Meta's camera glasses over bystander privacy",
+              "summary": "An Amsterdam court ordered Meta to stop selling its Ray-Ban and Oakley camera glasses in the Netherlands at once, finding their small recording light does not warn bystanders. Meta also may not use recordings that identify Dutch residents, including for AI training. Penalties of €100,000 a day, capped at €10 million, start on 18 January.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "Police say officers judged no one else was at risk before shooting the bus driver",
+          "summary": "Police say Special Operations Command officers assessed there was no risk to other road users or officers before firing several shots on 23 December. The bus was found 16 minutes after the employer's 999 call, but forcing a heavy vehicle to stop was judged too dangerous. About 50 officers were deployed, and the shooting is under investigation.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/courts-crime/no-risk-to-public-officers-when-shots-were-fired-at-driver-in-bus-rampage-incident-police",
+          "thread": "cte-bus-rampage"
+        },
+        {
+          "headline": "Satisfaction with taxis and ride-hailing falls to 56.4 per cent among disabled riders",
+          "summary": "A government report shows satisfaction with point-to-point transport among people with disabilities slipped from 60.3 per cent in 2023 to 56.4 per cent in 2025, further from the 70 per cent target for 2030. Riders told CNA about rising fares, apps that are hard to use and drivers who cancel once they learn a passenger cannot see.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/disabilities-transport-accessibility-ride-hailing-taxis-private-hire-drivers-fares-6735531"
+        },
+        {
+          "headline": "Vogue Singapore's publisher misses CPF payments for 27 staff and faces enforcement",
+          "summary": "Media Publishares, which publishes Vogue Singapore and Robb Report, did not pay November CPF contributions for 27 employees, MOM, the CPF Board and TADM said in a joint statement. The company says it will meet MOM's deadline and is restructuring processes rather than people. Its freelancers had already reported late payments earlier this month.",
+          "source": "Mothership",
+          "url": "https://mothership.sg/2026/12/vogue-singapore-cpf/"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "A House panel says mine inspections fell 16 per cent as inspector posts sat empty",
+          "summary": "After the Chinakuri blast killed at least 42 workers, a parliamentary committee says vacancies at the Directorate General of Mines Safety are hurting how often and how well mines are inspected. India recorded 221 coal mine deaths from 2021 to 2025, yet inspections fell about 16 per cent in 2025. The panel wants a time-bound hiring plan.",
+          "source": "Indian Express",
+          "url": "https://indianexpress.com/article/india/asansol-blast-amid-chinakuri-din-house-panel-flags-shortage-in-mine-safety-staff-11021254/",
+          "thread": "asansol-mine"
+        },
+        {
+          "headline": "Mehbooba Mufti says halving the duty on US apples sacrifices Kashmir's growers",
+          "summary": "Former Jammu and Kashmir chief minister Mehbooba Mufti attacked India's plan to cut the import duty on a quota of American apples from 50 to 25 per cent under the US trade deal. She said the apple and walnut trade, which survived decades of conflict, should not be given away to score foreign policy points.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece"
+        },
+        {
+          "headline": "India weighs letting WhatsApp users message Arattai without switching apps",
+          "summary": "IT Minister Ashwini Vaishnaw said messaging services should let users exchange messages across platforms where technically feasible, naming WhatsApp and Zoho's Arattai. The idea sits in an online safety consultation paper that also floats mandatory user verification and checks on fake accounts. Zoho's Sridhar Vembu has argued for an open messaging standard modelled on UPI.",
+          "source": "Deccan Herald",
+          "url": "https://www.deccanherald.com/india/whatsapp-to-arattai-without-switching-apps-centre-eyes-cross-platform-messaging-4266910",
+          "why": "You could sketch what a UPI-style messaging standard would demand of WhatsApp; it is a ready-made product strategy case for an interview."
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Finnish jets down a likely armed Russian cruise missile, a first since World War II",
+          "summary": "President Alexander Stubb says the object Finnish jets shot down over a central forest on 23 December was highly likely a Kh-101 air-launched cruise missile, after about 35 minutes in Finnish airspace. Finland summoned Russia's ambassador but sees no sign it was targeted on purpose. Its air force calls it the first engagement on Finnish soil since 1945.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+          "lead": true
+        },
+        {
+          "headline": "Ukraine's two-day Christmas truce ends without major strikes as Moscow refuses an extension",
+          "summary": "The first of three US-brokered holiday pauses expired at 21:01 GMT on Friday with no large attacks reported, though Russia claimed 3,210 Ukrainian violations and Ukraine counted more than 1,300 Russian ones. Two civilians died in drone strikes. The next truces cover New Year and Orthodox Christmas on 7 January.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+        },
+        {
+          "headline": "King Charles warns in his Christmas broadcast that AI could do great harm",
+          "summary": "In his first Christmas address recorded at Highgrove, the king said new technologies hold almost limitless potential for good and for great harm, and borrowed Harold Wilson's phrase to warn against letting the white heat of technology eclipse human compassion. He has hosted two gatherings of AI chiefs, the latest producing a set of shared principles.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "Why the chip war has reached the people who label AI data",
+        "summary": "Chips get the headlines, but a model is also made of data, and much of the best data is made by people. Companies such as Scale AI built businesses hiring experts, from programmers to doctors, to write examples, rank answers and grade a model's reasoning. That work, usually called post-training data, is what turns a raw text predictor into an assistant that follows instructions and solves problems step by step.\nThis week the US data start-up SourceX told the South China Morning Post it had halted all business with Chinese companies, joining other American suppliers doing the same as Washington looks harder at the industry on national security grounds. The logic is simple once you see it: if an American expert spends a month writing graded solutions to hard coding problems for a Chinese lab, some of that expertise travels with the file, and no customs officer will ever weigh it.\nWhy it matters: export controls so far have targeted things you can count at a border, such as GPUs and lithography tools. Data is slipperier. It can be bought through intermediaries, generated by one model to train another, or produced by annotators in third countries, including Southeast Asia, where a lot of labelling work already happens. If rules come, expect them to focus on who does the work and for whom, not on what crosses a border.\nWhat to take from it: in any data strategy conversation, the scarce input is no longer raw text but expert judgement, written down. Whoever controls the supply of that judgement holds a quiet kind of leverage, and a neutral hub with skilled people, Singapore included, could end up on either side of the line.",
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "A Zaobao review found at least 195 AI-generated TikTok videos from 30 accounts, most created in one November week, using synthetic presenters and recycled scripts to push misleading claims about Singapore's economy and politics. They drew about 2.03 million views before TikTok removed the accounts by 23 December. Separately, DHL warned of supply delays for data centres in Johor and Batam.",
+        "sources": [
+          {
+            "name": "Mothership",
+            "url": "https://mothership.sg/2026/12/195-ai-generated-tiktok-videos-misinformation-singapore/"
+          },
+          {
+            "name": "Tech in Asia",
+            "url": "https://www.techinasia.com/news/dhl-warns-of-supply-chain-delays-for-asia-pacific-data-centers"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "Tencent reshuffles its Hunyuan AI team, but a source dismisses rumours of 40 per cent cuts",
+              "summary": "Tencent has restructured its Hunyuan model team and changed some employees' roles, a person familiar with the matter told the South China Morning Post, but has made no mass lay-offs despite rumours on Chinese social media that 40 per cent of the team was cut. The shake-up comes as domestic rivals pull ahead on foundation models.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "Rabbit relaunches its R1 gadget as a voice remote for agents on up to 20 computers",
+              "summary": "Rabbit's OS3 update turns the poorly reviewed R1 into a voice controller for agents that run locally on as many as 20 of a user's devices, with access to their files and apps. Owners can also vibe-code small apps for the R1, and standby time rises from about six hours to between 30 and 40.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "SK hynix commits US$10 billion to an outside-run AI and chip fund",
+              "summary": "South Korea's SK hynix will put US$10 billion into a fund run by an independent manager, not yet chosen, that will back chips, data centres, robotics and autonomous driving, paying in quarterly through 2027, Chosun Daily reported. With its planned US vehicle HY AI, its disclosed AI investments this year reach US$20 billion.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/sk-hynix-commits-10b-externally-managed-ai-chip-fund",
+              "confidence": "single-source"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "US data suppliers such as SourceX cut off Chinese AI clients as scrutiny rises",
+              "summary": "SourceX, an American AI data start-up, says it has ended all talks and business with Chinese companies, joining other US suppliers pulling out as Washington examines the industry for national security risks. The retreat stretches the US-China contest from chips to the human expertise used to train and fine-tune models.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market"
+            },
+            {
+              "headline": "New York extends its large data centre moratorium to the end of 2027",
+              "summary": "Governor Kathy Hochul signed a bill extending the state's pause on new large data centres through 2027 and lowering the threshold from 50MW to 36MW. Future projects must reach 70 per cent renewable power by 2040, get fewer tax breaks and deliver community benefits. Environmental groups say it still stops short of an outright ban.",
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "failures": [
+    "stock AAPL: yahoo HTTP 429 and all fallbacks failed",
+    "stock GOOGL: yahoo HTTP 429 and all fallbacks failed",
+    "stock DBS: yahoo HTTP 429 and all fallbacks failed",
+    "index STI: yahoo HTTP 429 and all fallbacks failed",
+    "index S&P 500: yahoo HTTP 429 and all fallbacks failed",
+    "feed apple_official: nothing in the last 72h",
+    "feed singapore mothership: nothing in the last 48h",
+    "feed ai_singapore businesstimes: nothing in the last 48h"
+  ]
+}
