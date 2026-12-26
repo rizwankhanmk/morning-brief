@@ -333,6 +333,143 @@ def fetch_quotes(entries: list, failures: list, kind: str) -> list:
 
 
 # ---------------------------------------------------------------------------
+# Watchlist: 52-week lows and highs
+# ---------------------------------------------------------------------------
+
+def parse_yahoo_history(data: dict) -> list:
+    """[(date, close)] oldest first from a range=1y chart response."""
+    res = data["chart"]["result"][0]
+    tz = ZoneInfo(res["meta"].get("exchangeTimezoneName", "UTC"))
+    out = []
+    for ts, c in zip(res["timestamp"], res["indicators"]["quote"][0]["close"]):
+        if c is not None:
+            out.append((datetime.fromtimestamp(ts, tz).strftime("%Y-%m-%d"), float(c)))
+    return out
+
+
+def history_one(t: dict) -> tuple:
+    """A year of daily closes: Yahoo range=1y, then Twelve Data, Alpha Vantage full, EODHD, Stooq."""
+    import os
+    errs = []
+    for host in ("query1", "query2"):
+        url = f"https://{host}.finance.yahoo.com/v8/finance/chart/{t['yahoo']}?range=1y&interval=1d"
+        raw, err = try_get(url)
+        if not err:
+            try:
+                return parse_yahoo_history(json.loads(raw)), None
+            except Exception as e:
+                err = f"{type(e).__name__}: {str(e)[:50]}"
+        errs.append(f"yahoo {host}: {err}")
+    key = os.environ.get("TWELVEDATA_API_KEY", "").strip()
+    if t.get("twelvedata") and key:
+        ex = f"&exchange={t['exchange']}" if t.get("exchange") else ""
+        raw, err = try_get(f"https://api.twelvedata.com/time_series?symbol={t['twelvedata']}&interval=1day&outputsize=260{ex}",
+                           headers={"Authorization": f"apikey {key}", "Accept": "application/json"})
+        if not err:
+            try:
+                d = json.loads(raw)
+                return sorted((v["datetime"][:10], float(v["close"])) for v in d["values"] if v.get("close")), None
+            except Exception as e:
+                err = f"{type(e).__name__}: {str(e)[:50]}"
+        errs.append(f"twelvedata: {err}")
+    key = os.environ.get("ALPHAVANTAGE_API_KEY", "").strip()
+    if t.get("alphavantage") and key:
+        raw, err = try_get(ALPHA.format(sym=t["alphavantage"], key=key).replace("outputsize=compact", "outputsize=full"), headers=JSON_HEADERS)
+        if not err:
+            try:
+                series = json.loads(raw)["Time Series (Daily)"]
+                return sorted((d, float(v["4. close"])) for d, v in series.items())[-260:], None
+            except Exception as e:
+                err = f"{type(e).__name__}: {str(e)[:50]}"
+        errs.append(f"alphavantage: {err}")
+    key = os.environ.get("EODHD_API_KEY", "").strip()
+    if t.get("eodhd") and key:
+        raw, err = try_get(EODHD.format(sym=t["eodhd"], key=key).replace("order=d", "order=a"), headers=JSON_HEADERS)
+        if not err:
+            try:
+                return [(r["date"], float(r["close"])) for r in json.loads(raw) if r.get("close") is not None][-260:], None
+            except Exception as e:
+                err = f"{type(e).__name__}: {str(e)[:50]}"
+        errs.append(f"eodhd: {err}")
+    if t.get("stooq"):
+        raw, err = try_get(STOOQ.format(sym=t["stooq"]))
+        if not err:
+            try:
+                rows = [r.split(",") for r in raw.decode("utf-8", "ignore").strip().splitlines()[1:] if r.count(",") >= 4]
+                return [(r[0], float(r[4])) for r in rows if r[4] not in ("", "N/D")][-260:], None
+            except Exception as e:
+                err = f"{type(e).__name__}: {str(e)[:50]}"
+        errs.append(f"stooq: {err}")
+    return None, "; ".join(errs)
+
+
+def fetch_watch(failures: list, cache_path) -> dict:
+    """Quotes for the watch list, 52-week context from the cache (refreshed from history
+    when stale), and the alerts the rules in sources.json produce."""
+    rules = SOURCES["stocks"].get("watch_rules", {})
+    near = float(rules.get("near_low_pct", 3))
+    drop = float(rules.get("day_drop_pct", 5))
+    refresh = int(rules.get("refresh_days", 7))
+    cache = {}
+    if cache_path:
+        try:
+            cache = json.loads(pathlib.Path(cache_path).read_text(encoding="utf-8")) or {}
+        except (OSError, ValueError):
+            cache = {}
+    today = datetime.now(SGT).date()
+    rows, alerts = [], []
+    for t in SOURCES["stocks"].get("watch", []):
+        sym = t["display"]
+        entry = cache.get(sym) or {}
+        stale = True
+        if entry.get("as_of"):
+            try:
+                stale = (today - datetime.fromisoformat(entry["as_of"]).date()).days >= refresh
+            except ValueError:
+                stale = True
+        if stale:
+            hist, err = history_one(t)
+            if hist:
+                year = [c for _, c in hist][-252:]
+                entry = {"low52": round(min(year), 2), "low52_date": min(hist[-252:], key=lambda x: x[1])[0],
+                         "high52": round(max(year), 2), "as_of": today.isoformat(), "days": len(year)}
+                cache[sym] = entry
+            else:
+                failures.append(f"watch {sym} history: {err}")
+        q, err = quote_one(t)
+        if err:
+            failures.append(f"watch {sym}: {err}")
+            continue
+        close = q["price"]
+        flags = []
+        low = entry.get("low52")
+        if low is not None:
+            if close <= low:
+                flags.append("new 52-week low")
+                entry["low52"], entry["low52_date"] = close, q.get("close_date", "")
+                cache[sym] = entry
+            elif close <= low * (1 + near / 100):
+                flags.append(f"within {near:g}% of its 52-week low")
+        if q["change_pct"] <= -drop:
+            flags.append(f"down {abs(q['change_pct']):.1f}% in a day")
+        above = ((close - low) / low * 100) if low else None
+        row = {"ticker": sym, "name": t["name"], "currency": t.get("currency", ""), "close": close, "change_pct": q["change_pct"],
+               "close_date": q.get("close_date", ""), "low52": low, "low52_date": entry.get("low52_date"), "high52": entry.get("high52"),
+               "pct_above_low": round(above, 1) if above is not None else None, "flags": flags}
+        rows.append(row)
+        if flags:
+            alerts.append({"ticker": sym, "name": t["name"], "kind": flags[0],
+                           "line": f"{t['name']} ({sym}) closed at {t.get('currency','')}{close:,.2f} on {q.get('close_date','')}, {', '.join(flags)}"
+                                   + (f"; the 52-week low is {t.get('currency','')}{low:,.2f} from {entry.get('low52_date','')}" if low else "") + "."})
+    if cache_path:
+        try:
+            pathlib.Path(cache_path).write_text(json.dumps(cache, indent=1), encoding="utf-8")
+        except OSError as e:
+            failures.append(f"watch cache not written: {e}")
+    return {"rows": rows, "alerts": alerts}
+
+
+# ---------------------------------------------------------------------------
 # Feeds
 # ---------------------------------------------------------------------------
 
@@ -504,6 +641,15 @@ def digest(data: dict) -> str:
     out += ["", "STOCKS (most recent completed close, previous close)"]
     for s in data["stocks"] + data["indices"]:
         out.append(f"  {s['ticker']:8} {s['currency']}{s['price']:,.2f}  {s['change']:+.2f} ({s['change_pct']:+.2f}%)  close {s['close_date']}, previous {s['prev_date']}")
+    w = data.get("watch") or {}
+    if w.get("rows") or w.get("alerts"):
+        out += ["", "WATCHLIST (close, day change, 52-week low and how far above it)"]
+        for r in w["rows"]:
+            lo = f"low {r['currency']}{r['low52']:,.2f} ({r['low52_date']}), {r['pct_above_low']:+.1f}% above" if r.get("low52") else "52-week low unknown"
+            out.append(f"  {r['ticker']:6} {r['currency']}{r['close']:,.2f}  {r['change_pct']:+.2f}%  {lo}" + (f"  <-- {', '.join(r['flags'])}" if r["flags"] else ""))
+        out += ["", "ALERTS (copy these into the JSON 'alerts' list and send a push notification):" if w.get("alerts") else "ALERTS: none today"]
+        for a in w.get("alerts", []):
+            out.append(f"  - {a['line']}")
     for key, items in data["feeds"].items():
         hours, limit = WINDOWS[key]
         out += ["", f"== {key.upper()}  ({len(items)} fresh items in the last {hours}h; showing {min(len(items), limit)})"]
@@ -523,16 +669,19 @@ def main(argv):
         fetch_articles(pathlib.Path(argv[1]), argv[2:])
         return
     if not argv:
-        sys.exit("usage: python3 fetch.py OUTDIR [--only weather|stocks|feeds]")
+        sys.exit("usage: python3 fetch.py OUTDIR [--only weather|stocks|feeds|watch] [--watch-cache PATH]")
     outdir = pathlib.Path(argv[0]); outdir.mkdir(parents=True, exist_ok=True)
     only = argv[argv.index("--only") + 1] if "--only" in argv else None
+    watch_cache = argv[argv.index("--watch-cache") + 1] if "--watch-cache" in argv else None
     failures = []
-    data = {"generated": datetime.now(SGT).isoformat(timespec="minutes"), "weather": [], "stocks": [], "indices": [], "feeds": {}, "failures": failures}
+    data = {"generated": datetime.now(SGT).isoformat(timespec="minutes"), "weather": [], "stocks": [], "indices": [], "watch": {}, "feeds": {}, "failures": failures}
     if only in (None, "weather"):
         data["weather"] = fetch_weather(failures)
     if only in (None, "stocks"):
         data["stocks"] = fetch_quotes(SOURCES["stocks"]["tickers"], failures, "stock")
         data["indices"] = fetch_quotes(SOURCES["stocks"].get("indices", []), failures, "index")
+    if only in (None, "watch", "stocks"):
+        data["watch"] = fetch_watch(failures, watch_cache)
     if only in (None, "feeds"):
         data["feeds"] = fetch_feeds(failures)
     text = digest(data)
