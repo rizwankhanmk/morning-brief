@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "threads": [
     {
       "id": "nvidia-huang",
@@ -203,8 +203,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-23",
-      "status": "Eisenkot has met Trump at Mar-a-Lago, where Trump praised him and showed no sign of backing Netanyahu's protest campaign. Eisenkot wants to curb Iran's nuclear programme without a new war, while his minority government still leans on Arab-led parties.",
+      "last": "2026-12-27",
+      "status": "Eisenkot's government has made its biggest move on Hezbollah yet, striking its military chief Bilal Abu Issa south of Beirut, the first strike near the capital since June's ceasefire. He has met Trump, and his minority government still leans on Arab-led parties.",
       "history": [
         {
           "date": "2026-12-06",
@@ -257,6 +257,10 @@
         {
           "date": "2026-12-23",
           "note": "Eisenkot meets Trump at Mar-a-Lago; Trump praises him and keeps his distance from Netanyahu's protests."
+        },
+        {
+          "date": "2026-12-27",
+          "note": "Israel strikes Hezbollah's chief of staff south of Beirut, the biggest attack under Eisenkot."
         }
       ]
     },
@@ -264,8 +268,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-25",
-      "status": "NHG Health's breach of about 1.1 million people's names, NRICs and chronic disease codes is now the second largest, behind Changi's 1.7 million passports. The cyber alert is at heightened, the PDPC promises tougher enforcement, and vendors remain the common weak point.",
+      "last": "2026-12-27",
+      "status": "Mount Alvernia Hospital is investigating an IT security incident it has not described, two days after NHG Health's breach of about 1.1 million people's details. The cyber alert is at heightened, the PDPC promises tougher enforcement, and healthcare keeps turning up on the list.",
       "history": [
         {
           "date": "2026-12-10",
@@ -318,6 +322,10 @@
         {
           "date": "2026-12-25",
           "note": "NHG Health says 1.1 million people's data was accessed via a vendor's survey app."
+        },
+        {
+          "date": "2026-12-27",
+          "note": "Mount Alvernia Hospital says it is investigating an IT security incident."
         }
       ]
     },
