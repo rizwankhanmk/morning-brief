@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "threads": [
     {
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-25",
-      "status": "Trump says he will sign the chip export bills despite warning they could cause lots of problems, and Beijing promises resolute measures. S&P has cut Nvidia to AA-, Huang has apologised to staff, and the trade truce now runs to July.",
+      "last": "2026-12-28",
+      "status": "Trump said on Thursday he would sign the unanimous chip export bills, but a holiday message to Republicans on his behalf warns they could make a Chinese attack on Taiwan inevitable. The bill becomes law unless he vetoes it by year's end, and Beijing promises countermeasures.",
       "history": [
         {
           "date": "2026-11-24",
@@ -99,9 +99,236 @@
         {
           "date": "2026-12-25",
           "note": "Trump tells NBC he will sign the chip export bill rather than veto it."
+        },
+        {
+          "date": "2026-12-28",
+          "note": "A message sent for Trump warns Republicans the chip bill could lead to World War III."
         }
       ]
     },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-27",
+      "status": "Eisenkot's government has made its biggest move on Hezbollah yet, striking its military chief Bilal Abu Issa south of Beirut, the first strike near the capital since June's ceasefire. He has met Trump, and his minority government still leans on Arab-led parties.",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "note": "Eisenkot's mandate to form a government nears its 6 December deadline."
+        },
+        {
+          "date": "2026-12-07",
+          "note": "Eisenkot tells Herzog he has formed an emergency government; a Knesset vote is due within a week."
+        },
+        {
+          "date": "2026-12-09",
+          "note": "Eisenkot drafts a coalition deal with UTJ; Netanyahu calls a protest."
+        },
+        {
+          "date": "2026-12-10",
+          "note": "Eisenkot signs UTJ; confidence vote set for Thursday."
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Eisenkot wins the confidence vote 58 to 50 and is sworn in, ending Netanyahu's rule."
+        },
+        {
+          "date": "2026-12-15",
+          "note": "Morocco names its first ambassador to Israel; EU's Kallas heads to Israel for talks."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Israeli artillery kills four Nepalese UN peacekeepers in Syria; the planning council approves 3,028 settler homes."
+        },
+        {
+          "date": "2026-12-18",
+          "note": "Security Council renews UNDOF as envoys demand an Israeli withdrawal from southern Syria."
+        },
+        {
+          "date": "2026-12-19",
+          "note": "Eisenkot says troops will stay in Gaza for a very long time; first call with Modi backs FTA talks."
+        },
+        {
+          "date": "2026-12-20",
+          "note": "Six police hurt as Netanyahu supporters protest the new government in Tel Aviv."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "Protests intensify; Security Minister Golan accuses Netanyahu of inciting hatred against police."
+        },
+        {
+          "date": "2026-12-22",
+          "note": "Strikes kill seven in Gaza a day after Eisenkot meets the Board of Peace; Trump meeting set for Tuesday."
+        },
+        {
+          "date": "2026-12-23",
+          "note": "Eisenkot meets Trump at Mar-a-Lago; Trump praises him and keeps his distance from Netanyahu's protests."
+        },
+        {
+          "date": "2026-12-27",
+          "note": "Israel strikes Hezbollah's chief of staff south of Beirut, the biggest attack under Eisenkot."
+        }
+      ]
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-28",
+      "status": "Police and the CSA say overseas attackers used AI agentic offensive frameworks, chiefly Artex, and some suspects have been identified. Maybank Singapore is the first bank hit, with S$227,000 taken from 138 accounts, and MAS has told every financial institution to stay on guard.",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "note": "Atlas Kitchen hack exposes diner data; 340,000 records confirmed."
+        },
+        {
+          "date": "2026-12-11",
+          "note": "Changi Airport Group says passport data of 1.7 million passengers was taken."
+        },
+        {
+          "date": "2026-12-13",
+          "note": "Cyber responders report turning clients away as at least 21 incidents are tallied since late October."
+        },
+        {
+          "date": "2026-12-14",
+          "note": "Sgcarmart and MyCarForum reset all passwords after a 5 December breach of their shared member database."
+        },
+        {
+          "date": "2026-12-15",
+          "note": "Parking.sg says 47,800 parking session records were accessed; Koufu reports a breach of its old app."
+        },
+        {
+          "date": "2026-12-16",
+          "note": "OGP apologises for Parking.sg and explains how two lapses let a hacker in for 20 minutes."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Chan Brothers says about 80,000 customers' passport details were exposed; Swee Lee also reports a breach."
+        },
+        {
+          "date": "2026-12-18",
+          "note": "Drinkies.sg says about 38,000 people may be affected; Robinsons' loyalty vendor Yotpo is breached."
+        },
+        {
+          "date": "2026-12-19",
+          "note": "MyRepublic says a 14 December intrusion exposed customers' NRIC numbers and contact details."
+        },
+        {
+          "date": "2026-12-20",
+          "note": "Seedly, MoneyMax and Beyond The Vines report breaches; Seedly's include some users' bank details."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "IKEA Singapore says customer review data leaked in the Yotpo breach."
+        },
+        {
+          "date": "2026-12-24",
+          "note": "CSA raises the cyber threat alert level; PDPC steps up enforcement; CapitaStar app breached."
+        },
+        {
+          "date": "2026-12-25",
+          "note": "NHG Health says 1.1 million people's data was accessed via a vendor's survey app."
+        },
+        {
+          "date": "2026-12-27",
+          "note": "Mount Alvernia Hospital says it is investigating an IT security incident."
+        },
+        {
+          "date": "2026-12-28",
+          "note": "Police and CSA blame AI attack frameworks such as Artex; Maybank loses S$227,000 to unauthorised transfers."
+        }
+      ]
+    },
+    {
+      "id": "asansol-mine",
+      "title": "Bengal's Chinakuri mine blast",
+      "started": "2026-12-16",
+      "last": "2026-12-26",
+      "status": "All 10 accused in the 13 December Chinakuri blast are in custody, and the toll stands at 42 by the state's count. A parliamentary panel now says vacancies at the mine safety regulator have cut inspections, which fell about 16 per cent in 2025.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "note": "Four bodies found as more than 50 miners remain trapped."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Death toll reaches 18 as the Army joins the rescue and families confront officials."
+        },
+        {
+          "date": "2026-12-18",
+          "note": "Death toll reaches 36; lookout notices issued for the operator's directors and a national mine safety audit ordered."
+        },
+        {
+          "date": "2026-12-19",
+          "note": "Death toll reaches 42; compensation set at ₹99 lakh per family and the operator's contract questioned."
+        },
+        {
+          "date": "2026-12-20",
+          "note": "Army divers join the search; a director of the operator surrenders, taking arrests to six."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "Al Jazeera puts the toll at 50 while the state says 42; arrests reach eight."
+        },
+        {
+          "date": "2026-12-24",
+          "note": "Police report all 10 accused arrested, including the operator's director and general manager."
+        },
+        {
+          "date": "2026-12-26",
+          "note": "House panel flags inspector vacancies at the DGMS; inspections fell about 16 per cent in 2025."
+        }
+      ]
+    },
+    {
+      "id": "megaspeed-probe",
+      "title": "Singapore's Megaspeed probe",
+      "started": "2026-12-19",
+      "last": "2026-12-25",
+      "status": "Megaspeed is expected to face two charges involving benefits of crime on 28 December, after the AGC found a legal basis. An inspector is examining it and three related firms, and several of the 13 Singapore companies the US blacklisted share officers with people already charged.",
+      "history": [
+        {
+          "date": "2026-12-19",
+          "note": "US blacklists Megaspeed's Indonesian unit; Lutnick expects indictments of two former executives."
+        },
+        {
+          "date": "2026-12-22",
+          "note": "Singapore appoints inspector Nicky Tan to probe Megaspeed and three related companies."
+        },
+        {
+          "date": "2026-12-23",
+          "note": "Straits Times maps links among the 13 Singapore firms blacklisted on 18 December, including Aurica."
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Megaspeed expected to be charged on 28 December with two crime-proceeds offences."
+        }
+      ]
+    },
+    {
+      "id": "cte-bus-rampage",
+      "title": "Singapore's bus rampage",
+      "started": "2026-12-24",
+      "last": "2026-12-26",
+      "status": "Police say officers judged no one else was at risk before shooting the driver, who had a history of mental illness, after a chase that damaged 45 vehicles and injured 21. The shooting is under investigation, and experts want the two-hour response reviewed.",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "note": "Police shoot the driver after a chase across four expressways damages 45 vehicles."
+        },
+        {
+          "date": "2026-12-25",
+          "note": "Experts call the shooting proportionate but urge a review of the two-hour chase."
+        },
+        {
+          "date": "2026-12-26",
+          "note": "Police say the bus was found 16 minutes after the call and no one else was at risk when officers fired."
+        }
+      ]
+    }
+  ],
+  "retired": [
     {
       "id": "india-delimitation",
       "title": "India's delimitation bill",
@@ -197,227 +424,9 @@
           "date": "2026-12-23",
           "note": "Karnataka passes a resolution rejecting the amendment; Jharkhand's Assembly rejects it by voice vote."
         }
-      ]
+      ],
+      "retired": "2026-12-28"
     },
-    {
-      "id": "israel-eisenkot",
-      "title": "Israel's next government",
-      "started": "2026-12-06",
-      "last": "2026-12-27",
-      "status": "Eisenkot's government has made its biggest move on Hezbollah yet, striking its military chief Bilal Abu Issa south of Beirut, the first strike near the capital since June's ceasefire. He has met Trump, and his minority government still leans on Arab-led parties.",
-      "history": [
-        {
-          "date": "2026-12-06",
-          "note": "Eisenkot's mandate to form a government nears its 6 December deadline."
-        },
-        {
-          "date": "2026-12-07",
-          "note": "Eisenkot tells Herzog he has formed an emergency government; a Knesset vote is due within a week."
-        },
-        {
-          "date": "2026-12-09",
-          "note": "Eisenkot drafts a coalition deal with UTJ; Netanyahu calls a protest."
-        },
-        {
-          "date": "2026-12-10",
-          "note": "Eisenkot signs UTJ; confidence vote set for Thursday."
-        },
-        {
-          "date": "2026-12-11",
-          "note": "Eisenkot wins the confidence vote 58 to 50 and is sworn in, ending Netanyahu's rule."
-        },
-        {
-          "date": "2026-12-15",
-          "note": "Morocco names its first ambassador to Israel; EU's Kallas heads to Israel for talks."
-        },
-        {
-          "date": "2026-12-17",
-          "note": "Israeli artillery kills four Nepalese UN peacekeepers in Syria; the planning council approves 3,028 settler homes."
-        },
-        {
-          "date": "2026-12-18",
-          "note": "Security Council renews UNDOF as envoys demand an Israeli withdrawal from southern Syria."
-        },
-        {
-          "date": "2026-12-19",
-          "note": "Eisenkot says troops will stay in Gaza for a very long time; first call with Modi backs FTA talks."
-        },
-        {
-          "date": "2026-12-20",
-          "note": "Six police hurt as Netanyahu supporters protest the new government in Tel Aviv."
-        },
-        {
-          "date": "2026-12-21",
-          "note": "Protests intensify; Security Minister Golan accuses Netanyahu of inciting hatred against police."
-        },
-        {
-          "date": "2026-12-22",
-          "note": "Strikes kill seven in Gaza a day after Eisenkot meets the Board of Peace; Trump meeting set for Tuesday."
-        },
-        {
-          "date": "2026-12-23",
-          "note": "Eisenkot meets Trump at Mar-a-Lago; Trump praises him and keeps his distance from Netanyahu's protests."
-        },
-        {
-          "date": "2026-12-27",
-          "note": "Israel strikes Hezbollah's chief of staff south of Beirut, the biggest attack under Eisenkot."
-        }
-      ]
-    },
-    {
-      "id": "sg-data-breaches",
-      "title": "Singapore's run of data breaches",
-      "started": "2026-12-10",
-      "last": "2026-12-27",
-      "status": "Mount Alvernia Hospital is investigating an IT security incident it has not described, two days after NHG Health's breach of about 1.1 million people's details. The cyber alert is at heightened, the PDPC promises tougher enforcement, and healthcare keeps turning up on the list.",
-      "history": [
-        {
-          "date": "2026-12-10",
-          "note": "Atlas Kitchen hack exposes diner data; 340,000 records confirmed."
-        },
-        {
-          "date": "2026-12-11",
-          "note": "Changi Airport Group says passport data of 1.7 million passengers was taken."
-        },
-        {
-          "date": "2026-12-13",
-          "note": "Cyber responders report turning clients away as at least 21 incidents are tallied since late October."
-        },
-        {
-          "date": "2026-12-14",
-          "note": "Sgcarmart and MyCarForum reset all passwords after a 5 December breach of their shared member database."
-        },
-        {
-          "date": "2026-12-15",
-          "note": "Parking.sg says 47,800 parking session records were accessed; Koufu reports a breach of its old app."
-        },
-        {
-          "date": "2026-12-16",
-          "note": "OGP apologises for Parking.sg and explains how two lapses let a hacker in for 20 minutes."
-        },
-        {
-          "date": "2026-12-17",
-          "note": "Chan Brothers says about 80,000 customers' passport details were exposed; Swee Lee also reports a breach."
-        },
-        {
-          "date": "2026-12-18",
-          "note": "Drinkies.sg says about 38,000 people may be affected; Robinsons' loyalty vendor Yotpo is breached."
-        },
-        {
-          "date": "2026-12-19",
-          "note": "MyRepublic says a 14 December intrusion exposed customers' NRIC numbers and contact details."
-        },
-        {
-          "date": "2026-12-20",
-          "note": "Seedly, MoneyMax and Beyond The Vines report breaches; Seedly's include some users' bank details."
-        },
-        {
-          "date": "2026-12-21",
-          "note": "IKEA Singapore says customer review data leaked in the Yotpo breach."
-        },
-        {
-          "date": "2026-12-24",
-          "note": "CSA raises the cyber threat alert level; PDPC steps up enforcement; CapitaStar app breached."
-        },
-        {
-          "date": "2026-12-25",
-          "note": "NHG Health says 1.1 million people's data was accessed via a vendor's survey app."
-        },
-        {
-          "date": "2026-12-27",
-          "note": "Mount Alvernia Hospital says it is investigating an IT security incident."
-        }
-      ]
-    },
-    {
-      "id": "asansol-mine",
-      "title": "Bengal's Chinakuri mine blast",
-      "started": "2026-12-16",
-      "last": "2026-12-26",
-      "status": "All 10 accused in the 13 December Chinakuri blast are in custody, and the toll stands at 42 by the state's count. A parliamentary panel now says vacancies at the mine safety regulator have cut inspections, which fell about 16 per cent in 2025.",
-      "history": [
-        {
-          "date": "2026-12-16",
-          "note": "Four bodies found as more than 50 miners remain trapped."
-        },
-        {
-          "date": "2026-12-17",
-          "note": "Death toll reaches 18 as the Army joins the rescue and families confront officials."
-        },
-        {
-          "date": "2026-12-18",
-          "note": "Death toll reaches 36; lookout notices issued for the operator's directors and a national mine safety audit ordered."
-        },
-        {
-          "date": "2026-12-19",
-          "note": "Death toll reaches 42; compensation set at ₹99 lakh per family and the operator's contract questioned."
-        },
-        {
-          "date": "2026-12-20",
-          "note": "Army divers join the search; a director of the operator surrenders, taking arrests to six."
-        },
-        {
-          "date": "2026-12-21",
-          "note": "Al Jazeera puts the toll at 50 while the state says 42; arrests reach eight."
-        },
-        {
-          "date": "2026-12-24",
-          "note": "Police report all 10 accused arrested, including the operator's director and general manager."
-        },
-        {
-          "date": "2026-12-26",
-          "note": "House panel flags inspector vacancies at the DGMS; inspections fell about 16 per cent in 2025."
-        }
-      ]
-    },
-    {
-      "id": "megaspeed-probe",
-      "title": "Singapore's Megaspeed probe",
-      "started": "2026-12-19",
-      "last": "2026-12-25",
-      "status": "Megaspeed is expected to face two charges involving benefits of crime on 28 December, after the AGC found a legal basis. An inspector is examining it and three related firms, and several of the 13 Singapore companies the US blacklisted share officers with people already charged.",
-      "history": [
-        {
-          "date": "2026-12-19",
-          "note": "US blacklists Megaspeed's Indonesian unit; Lutnick expects indictments of two former executives."
-        },
-        {
-          "date": "2026-12-22",
-          "note": "Singapore appoints inspector Nicky Tan to probe Megaspeed and three related companies."
-        },
-        {
-          "date": "2026-12-23",
-          "note": "Straits Times maps links among the 13 Singapore firms blacklisted on 18 December, including Aurica."
-        },
-        {
-          "date": "2026-12-25",
-          "note": "Megaspeed expected to be charged on 28 December with two crime-proceeds offences."
-        }
-      ]
-    },
-    {
-      "id": "cte-bus-rampage",
-      "title": "Singapore's bus rampage",
-      "started": "2026-12-24",
-      "last": "2026-12-26",
-      "status": "Police say officers judged no one else was at risk before shooting the driver, who had a history of mental illness, after a chase that damaged 45 vehicles and injured 21. The shooting is under investigation, and experts want the two-hour response reviewed.",
-      "history": [
-        {
-          "date": "2026-12-24",
-          "note": "Police shoot the driver after a chase across four expressways damages 45 vehicles."
-        },
-        {
-          "date": "2026-12-25",
-          "note": "Experts call the shooting proportionate but urge a review of the two-hour chase."
-        },
-        {
-          "date": "2026-12-26",
-          "note": "Police say the bus was found 16 minutes after the call and no one else was at risk when officers fired."
-        }
-      ]
-    }
-  ],
-  "retired": [
     {
       "id": "sea-chip-curbs",
       "title": "Chip curbs reach Southeast Asia",

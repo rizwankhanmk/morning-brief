@@ -170,7 +170,11 @@ def singapore_time() -> str:
 def subject_line(data) -> str:
     d = date.fromisoformat(data["date"])
     tail = (data.get("subject_tail") or "").strip().rstrip(".")
-    return f"{d.strftime('%a %-d %b')}: {tail}" if tail else f"Morning Brief, {d.strftime('%a %-d %b')}"
+    base = f"{d.strftime('%a %-d %b')}: {tail}" if tail else f"Morning Brief, {d.strftime('%a %-d %b')}"
+    alerts = [a for a in data.get("alerts", []) if a.get("ticker")]
+    if alerts:
+        return "Alert " + ", ".join(a["ticker"] for a in alerts) + " | " + base
+    return base
 
 
 def footer_text(data) -> str:
@@ -481,8 +485,20 @@ def render_person(pr) -> str:
     return render_strip("Behind the story", [(pr.get("name", ""), pr.get("role", ""), pr["line"], pr.get("url", ""))])
 
 
+def render_alerts(alerts) -> str:
+    alerts = [a for a in alerts or [] if a.get("line")]
+    if not alerts:
+        return ""
+    rows = "".join(f"""
+              <tr><td style="padding:0 0 6px 12px;font-family:{FONT};font-size:14px;line-height:1.5;color:{INK};"><span style="font-weight:600;">{esc(a.get('ticker',''))}</span> {esc(a['line'])}</td></tr>""" for a in alerts)
+    return f"""
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:0 0 20px 0;border-left:3px solid {DOWN};">
+              <tr><td style="padding:0 0 6px 12px;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{DOWN};">Price alert</td></tr>{rows}
+            </table>"""
+
+
 def render_opening(data) -> str:
-    out = []
+    out = [render_alerts(data.get("alerts"))]
     wn = (data.get("week_note") or "").strip()
     if wn:
         out.append(f"""
@@ -529,18 +545,23 @@ def render_threads(live) -> str:
 
 
 def render_indices(indices) -> str:
+    """A second, quieter row of the stocks table: one cell per index, nothing to wrap."""
     if not indices:
         return ""
-    parts = []
+    width = f"{100 // max(len(indices), 1)}%"
+    cells = []
     for s in indices:
         pct = float(s["change_pct"])
         colour = UP if pct >= 0 else DOWN
         arrow = "&#9650;" if pct >= 0 else "&#9660;"
-        parts.append(f"""<span style="white-space:nowrap;"><span style="font-weight:600;color:{INK};">{esc(s['ticker'])}</span> {float(s['price']):,.2f} """
-                     f"""<span style="color:{colour};">{arrow} {pct:+.2f}%</span></span>""")
-    sep = """<span style="color:#C7C7CC;">&nbsp;&nbsp;|&nbsp;&nbsp;</span>"""
+        cells.append(f"""
+            <td width="{width}" valign="top" style="padding:12px 6px 0 0;">
+              <p style="margin:0 0 2px 0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{SOFT};white-space:nowrap;">{esc(s['ticker'])}</p>
+              <p style="margin:0;font-family:{FONT};font-size:15px;line-height:1.3;font-weight:600;color:{INK};white-space:nowrap;">{float(s['price']):,.2f} <span style="font-size:12px;font-weight:500;color:{colour};">{arrow} {pct:+.2f}%</span></p>
+            </td>""")
     return f"""
-            <p style="margin:0 0 8px 0;font-family:{FONT};font-size:12px;line-height:1.6;color:{SOFT};">{sep.join(parts)}</p>"""
+              <tr>{''.join(cells)}
+              </tr>"""
 
 
 def render_since(data) -> str:
@@ -566,22 +587,19 @@ def render_stocks(stocks, note, indices=None, data=None) -> str:
         colour = UP if pct >= 0 else DOWN
         arrow = "&#9650;" if pct >= 0 else "&#9660;"  # ▲ ▼
         change = f"{float(s['change']):+.2f}"
-        spark = sparkline([p for _, p in price_series(s["ticker"], data)[-SPARK_DAYS:]]) if data else ""
-        spark_html = (f"""
-              <p style="margin:3px 0 0 0;font-family:Menlo,Consolas,monospace;font-size:11px;line-height:1.2;letter-spacing:1px;color:{LINK};">{spark}</p>""" if spark else "")
         cells.append(
             f"""
             <td width="{width}" valign="top" style="padding:0 6px 0 0;">
               <p style="margin:0 0 3px 0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{SOFT};white-space:nowrap;">{esc(s['ticker'])}</p>
               <p style="margin:0 0 3px 0;font-family:{FONT};font-size:23px;line-height:1.15;font-weight:600;letter-spacing:-0.01em;color:{INK};white-space:nowrap;"><span style="font-size:12px;font-weight:500;color:{SOFT};">{esc(cur)}</span>{float(s['price']):,.2f}</p>
-              <p style="margin:0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;white-space:nowrap;color:{colour};">{arrow} {change} ({pct:+.2f}%)</p>{spark_html}
+              <p style="margin:0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;white-space:nowrap;color:{colour};">{arrow} {change} ({pct:+.2f}%)</p>
             </td>"""
         )
     return f"""
-            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:0 0 6px 0;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:0 0 8px 0;">
               <tr>{''.join(cells)}
-              </tr>
-            </table>{render_indices(indices)}{render_since(data) if data else ""}
+              </tr>{render_indices(indices)}
+            </table>
             <p style="margin:0 0 26px 0;font-family:{FONT};font-size:12px;line-height:1.5;color:#8E8E93;">{esc(note)}</p>"""
 
 
@@ -679,6 +697,9 @@ def render_text(data, footer) -> str:
     lines = [f"MORNING BRIEF, {nice_date(data['date'])}", ""]
     for w in data.get("weather", []):
         lines.append(f"{WEATHER_EMOJI.get(w.get('icon',''),'')} {w['city']}: {int(round(float(w['high'])))}° / {int(round(float(w['low'])))}°")
+    for a in data.get("alerts", []):
+        if a.get("line"):
+            lines.append(f"PRICE ALERT {a.get('ticker','')}: {a['line']}")
     if data.get("week_note"):
         lines += ["", "This week: " + data["week_note"]]
     if data.get("month_note"):
@@ -967,6 +988,12 @@ def check_writing(data):
     fu = data.get("build_followup")
     if fu and fu.get("title") and fu.get("status") not in ("done", "skipped", "no reply", "no_reply"):
         warn("build_followup status must be done, skipped or no reply")
+    note_words = len((data.get("stocks_note") or "").split())
+    if note_words > 30:
+        warn(f"stocks_note is {note_words} words, want one sentence of at most 30 (which day's close, and why if not yesterday)")
+    for a in data.get("alerts", []):
+        if not a.get("ticker") or not a.get("line"):
+            warn("each alert needs 'ticker' and 'line' (copy them from the fetch digest's ALERTS list)")
     st = (data.get("subject_tail") or "").strip()
     if not st:
         warn("no 'subject_tail' (4 to 12 words after the date in the subject line)")
@@ -1185,7 +1212,7 @@ def main(path: str, previous, archive=None):
         print(f"note: {label} per profile.json, so the lighter weekend shape applies")
     print(f"subject: {subject_line(data)}")
     print(f"wrote {src.with_suffix('.html')} ({size:,} bytes), .txt, .short.txt, .spoken.txt and .subject.txt"
-          + (f"; sparklines and since-line from {len(ARCHIVE)} archived issues" if ARCHIVE else "; no --archive, so no sparklines or since-line"))
+          + (f"; {len(ARCHIVE)} archived issues read" if ARCHIVE else ""))
 
 
 if __name__ == "__main__":

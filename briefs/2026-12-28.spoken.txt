@@ -1,0 +1,37 @@
+Good morning. This is your brief for Monday, 28 December 2026.
+
+Weather: Singapore 27 and 24 degrees with rain; Navi Mumbai 30 and 21 degrees with sun.
+
+Singapore's police say AI attack kits drove the breach wave just as Maybank loses S$227,000, a message for Trump now warns the chip bill he promised to sign could mean war over Taiwan, and NUS has found a way to pull the cloak off hidden tumours.
+
+Today, Megaspeed is due in court on two crime-proceeds charges, New York and SGX reopen after the Christmas break, and India's Parliament starts the last three days of its Winter Session without Amritpal Singh.
+
+On Nvidia after Huang's return: Trump said on Thursday he would sign the unanimous chip export bills, but a holiday message to Republicans on his behalf warns they could make a Chinese attack on Taiwan inevitable. The bill becomes law unless he vetoes it by year's end, and Beijing promises countermeasures.
+
+On Singapore's run of data breaches: Police and the CSA say overseas attackers used AI agentic offensive frameworks, chiefly Artex, and some suspects have been identified. Maybank Singapore is the first bank hit, with S$227,000 taken from 138 accounts, and MAS has told every financial institution to stay on guard.
+
+On Israel's next government: Eisenkot's government has made its biggest move on Hezbollah yet, striking its military chief Bilal Abu Issa south of Beirut, the first strike near the capital since June's ceasefire. He has met Trump, and his minority government still leans on Arab-led parties.
+
+Apple closed at 345.67, up 0.9 percent.
+
+Alphabet closed at 292.91, up 1.2 percent.
+
+DBS Group closed at 61.13, up 0.5 percent.
+
+In Apple: Viaduct brings Chrome extensions to Safari on Mac, iPhone and iPad for US$19. Belkin's semi-solid-state power bank packs 10,000mAh into 220 grams. Gmail stops importing mail from other accounts in January, and Gmailify goes too.
+
+In Singapore: NUS nanoparticles strip tumours of the chemical cloak that hides them from immune cells. Web banking breach drains S$227,000 from 138 Maybank Singapore accounts. Nearly 19,000 HDB flats reach their minimum occupation period in 2027, up 40 per cent.
+
+In India: High Court bars jailed MP Amritpal Singh from Parliament's last three days. Sabarimala board chief K Jayakumar, a former chief secretary, dies at 74. Record snow buries parts of Kashmir under nine feet and kills 12.
+
+In World: Chemistry professor Radomir Saičić wins Serbia's presidency with over 80 per cent. Crush at a Yaoundé stadium kills 21 before a Tiakola concert. Caribbean leaders offer to mediate as Trump says the US has a chance to free Cuba.
+
+Today's explainer, What an agentic offensive framework is, and why it makes old mistakes expensive. Penetration testers are paid to break into systems before criminals do. For years that meant a person running a toolkit step by step: scan for open doors, try leaked passwords, poke at an exposed API, write up what worked. An agentic offensive framework hands those steps to AI agents. A model plans the sequence, runs the tools, reads the results and picks the next move, with little human input. Artex, which Singapore's police and Cyber Security Agency now say drove the recent breaches, began as an open-source tool for exactly that legitimate testing. What changes is not the kind of weakness. The agencies list the usual suspects: passwords and API keys left in public places, misconfigured servers, unguarded web apps. What changes is the cost of finding them. A human attacker picks a few targets; an agent can work through hundreds of organisations at once and learn from each attempt. A lapse that sat unnoticed for years now gets found in days. The lesson for AI governance: the risk of a dual-use model often lives less in the model than in the wrapper that lets it act. The defence is dull on purpose, which is rather the point: multi-factor logins, fast patching, and revoking any key that ever touched the open internet.
+
+In AI startups in Singapore and Southeast Asia: Aleph raises US$2 million to sell physics-based AI agents to plants and airports.
+
+In AI worldwide: Gemini will now refuse requests that could break widely used encryption. Ant Group's AI team locks Anthropic out of its new model with a No Claude licence. SK hynix starts mass-producing HBM4E early as AI chipmakers queue for memory.
+
+Singapore starts its ASEAN year on Friday; the last week of 2026 is a good one to change the password you have been meaning to change.
+
+That's the brief. Links are in the email.

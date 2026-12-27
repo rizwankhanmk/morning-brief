@@ -62,6 +62,10 @@ Then check your inbox, and look for the `briefs` branch on GitHub.
 - It pushes the archive before it sends the email, so a missing Gmail connector costs you the email but never the issue.
 - The builder prints warnings for wrong counts, short or long summaries, homepage links, misspelled outlet names and stories repeated from the previous day, and the prompt tells the run to fix them before sending.
 
+## Price alerts
+
+`sources.json` lists a watch list (Apple, Alphabet, Coca-Cola, Microsoft, Johnson & Johnson, Procter & Gamble, Visa, Berkshire Hathaway, DBS). Each run checks every close against its 52-week low. A new low, a close within 3 percent of the low, or a 5 percent fall in a day puts a red alert block at the top of that morning's issue, prefixes the subject with "Alert AAPL |", and sends a push notification. The lows are cached in `briefs/watch.json` and refreshed weekly from a year of history; edit the list or the thresholds in `sources.json`.
+
 ## Prices
 
 `fetch.py` asks Yahoo first. Cloud addresses are rate-limited there, so it falls back to a keyed provider. Any one of these free keys works; set it as an environment variable on the task's cloud environment (open the task, click the environment name, add the variable):

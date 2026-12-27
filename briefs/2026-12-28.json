@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-28",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 27,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "sun",
+      "high": 30,
+      "low": 21
+    }
+  ],
+  "week_note": "The last week of 2026: Megaspeed goes to court today, the chip bill becomes law or meets a veto by Thursday, and Singapore starts its ASEAN year on Friday. If AI risk comes up in a January interview, today's explainer is the one to be able to retell.",
+  "lede": "Singapore's police say AI attack kits drove the breach wave just as Maybank loses S$227,000, a message for Trump now warns the chip bill he promised to sign could mean war over Taiwan, and NUS has found a way to pull the cloak off hidden tumours.",
+  "subject_tail": "AI attack kits behind Singapore's breaches, and Maybank loses S$227,000",
+  "today": "Megaspeed is due in court on two crime-proceeds charges, New York and SGX reopen after the Christmas break, and India's Parliament starts the last three days of its Winter Session without Amritpal Singh.",
+  "number": {
+    "value": "83.7%",
+    "label": "Saičić's vote share in Serbia",
+    "bar": 6,
+    "text": "by pollster Crta's count, on a turnout of about a third; bar out of 100 per cent"
+  },
+  "quote": {
+    "text": "Cancer cells are notoriously good at evading the body's defences.",
+    "who": "Andy Tay, NUS biomedical engineer",
+    "source": "Straits Times",
+    "url": "https://www.straitstimes.com/singapore/health/nus-finds-way-to-strip-cancer-of-its-invisibility-cloak-letting-the-immune-system-attack-tumours"
+  },
+  "person": {
+    "name": "Radomir Saičić",
+    "role": "chemistry professor and Serbia's president-elect",
+    "line": "A 65-year-old chemistry academic at the University of Belgrade with no political career, he was picked by the student movement that brought down Vučić's party in October, and on Sunday won the presidency outright with more than 80 per cent.",
+    "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+    "source": "The Guardian"
+  },
+  "threads": [
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "started": "2026-11-24",
+      "last": "2026-12-28",
+      "status": "Trump said on Thursday he would sign the unanimous chip export bills, but a holiday message to Republicans on his behalf warns they could make a Chinese attack on Taiwan inevitable. The bill becomes law unless he vetoes it by year's end, and Beijing promises countermeasures."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-27",
+      "status": "Eisenkot's government has made its biggest move on Hezbollah yet, striking its military chief Bilal Abu Issa south of Beirut, the first strike near the capital since June's ceasefire. He has met Trump, and his minority government still leans on Arab-led parties."
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-28",
+      "status": "Police and the CSA say overseas attackers used AI agentic offensive frameworks, chiefly Artex, and some suspects have been identified. Maybank Singapore is the first bank hit, with S$227,000 taken from 138 accounts, and MAS has told every financial institution to stay on guard."
+    },
+    {
+      "id": "asansol-mine",
+      "title": "Bengal's Chinakuri mine blast",
+      "started": "2026-12-16",
+      "last": "2026-12-26",
+      "status": "All 10 accused in the 13 December Chinakuri blast are in custody, and the toll stands at 42 by the state's count. A parliamentary panel now says vacancies at the mine safety regulator have cut inspections, which fell about 16 per cent in 2025."
+    },
+    {
+      "id": "megaspeed-probe",
+      "title": "Singapore's Megaspeed probe",
+      "started": "2026-12-19",
+      "last": "2026-12-25",
+      "status": "Megaspeed is expected to face two charges involving benefits of crime on 28 December, after the AGC found a legal basis. An inspector is examining it and three related firms, and several of the 13 Singapore companies the US blacklisted share officers with people already charged."
+    },
+    {
+      "id": "cte-bus-rampage",
+      "title": "Singapore's bus rampage",
+      "started": "2026-12-24",
+      "last": "2026-12-26",
+      "status": "Police say officers judged no one else was at risk before shooting the driver, who had a history of mental illness, after a chase that damaged 45 vehicles and injured 21. The shooting is under investigation, and experts want the two-hour response reviewed."
+    }
+  ],
+  "closed": [
+    {
+      "id": "india-delimitation",
+      "title": "India's delimitation bill",
+      "outcome": "It ended as law. The amendment raising Lok Sabha seats by half and freezing them until 2051 cleared both Houses and 14 states, and the President signed it on 13 December. Karnataka and Jharkhand passed symbolic rejections, and the Supreme Court hears a challenge in January.",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislature-passes-resolution-rejecting-delimitation-linked-constitution-amendment-amid-bjp-protests/article71844550.ece"
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 345.67,
+      "change": 3.24,
+      "change_pct": 0.95
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 292.91,
+      "change": 3.49,
+      "change_pct": 1.21
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 61.13,
+      "change": 0.29,
+      "change_pct": 0.48
+    }
+  ],
+  "indices": [
+    {
+      "ticker": "STI",
+      "name": "Straits Times Index",
+      "price": 4825.7,
+      "change": 19.58,
+      "change_pct": 0.41
+    },
+    {
+      "ticker": "S&P 500",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "change_pct": 0.71
+    }
+  ],
+  "stocks_note": "Still Thursday 24 December's half-day closes in New York and on SGX; both markets reopen today after the Christmas break.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY",
+    "index STI: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY",
+    "index S&P 500: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch KO: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "watch MSFT: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "watch JNJ: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch PG: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch V: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch BRK-B: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY",
+    "feed apple_official https://www.apple.com/newsroom/rss-feed.rss: reachable but nothing in the last 72h",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h",
+    "feed ai_singapore https://www.businesstimes.com.sg/rss/technology: reachable but nothing in the last 48h",
+    "feed ai_worldwide https://www.theverge.com/rss/ai-artificial-intelligence/index.xml: reachable but nothing in the last 48h",
+    "feed ai_worldwide https://www.technologyreview.com/feed/: reachable but nothing in the last 48h"
+  ],
+  "issue": 65,
+  "signoff": "Singapore starts its ASEAN year on Friday; the last week of 2026 is a good one to change the password you have been meaning to change.",
+  "call": {
+    "claim": "The chip export bill becomes US law by Sunday 3 January without a Trump veto",
+    "probability": 65,
+    "why": "Both chambers passed it without a vote against, so a veto would likely be overridden, but the holiday message shows Trump is now openly hostile to it.",
+    "resolves": "by Sunday",
+    "thread": "nvidia-huang"
+  },
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's Newsroom has posted nothing since before Christmas. Apple Japan's New Year sale, reported by 9to5Mac, runs from 2 to 5 January: the first 115,000 eligible iPhone buyers get an AirTag engraved with a Daruma, and stores sell six Native Union AirTag cases at ¥3,800 in blind boxes until 15 January. Five free Daruma wallpapers are already downloadable.",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "Viaduct brings Chrome extensions to Safari on Mac, iPhone and iPad for US$19",
+              "summary": "Indie app Viaduct swaps the Chrome Web Store's install button for an Add to Safari button and converts extensions at a lower level than Apple's own converter, patching over 60 APIs. The free tier converts two extensions on the Mac; a one-time US$19 licence adds unlimited conversions, updates and iPhone and iPad support.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/"
+            },
+            {
+              "headline": "Belkin's semi-solid-state power bank packs 10,000mAh into 220 grams",
+              "summary": "Belkin's new semi-solid-state batteries are noticeably light: the 10,000mAh USB-C model weighs 220g against 240 to 300g for older packs, charges at up to 60W and costs US$89.95. A thinner 5,000mAh MagSafe version with 15W Qi2 charging costs US$69.99, though it sticks out slightly below an iPhone Duo.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "Gmail stops importing mail from other accounts in January, and Gmailify goes too",
+              "summary": "Google will switch off Check mail from other accounts, which pulls Yahoo, Outlook and other mail into Gmail on the web, and Gmailify, which applied Gmail's spam filter to those accounts. Mail already imported stays. Apple Mail is unaffected, the Gmail app keeps third-party accounts, and Send mail as survives after user complaints.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/"
+            },
+            {
+              "headline": "Wider iPhone 20 Pro models with bigger batteries are coming, a leaker claims",
+              "summary": "Weibo leaker Fixed Focus Digital says both iPhone 20 Pro models will be slightly wider than the 71.9mm and 78mm iPhone 18 Pro pair and carry larger batteries than their 4,288mAh and 5,567mAh. The extra width fits earlier talk of 6.4-inch and 7-inch screens. Apple is expected to show them in September 2027.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
+              "confidence": "single-source"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "NUS nanoparticles strip tumours of the chemical cloak that hides them from immune cells",
+          "summary": "A team led by NUS engineer Andy Tay packed CRISPR gene editing and chemotherapy into calcium phosphate nanoparticles that dissolve in acidic tumours. The editing switches off CD73, the enzyme that lets cold tumours of the pancreas, breast and colon hide behind adenosine, so immune cells can find them. Results so far come from laboratory tests.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/health/nus-finds-way-to-strip-cancer-of-its-invisibility-cloak-letting-the-immune-system-attack-tumours",
+          "lead": true
+        },
+        {
+          "headline": "Web banking breach drains S$227,000 from 138 Maybank Singapore accounts",
+          "summary": "About 1,160 Maybank customers were affected after unusual transactions were spotted on 24 December; 138 saw unauthorised transfers totalling S$227,000, which the bank will reimburse. Maybank2u web banking has been shut since Christmas Day and transfer limits are cut. MAS has warned every financial institution to guard against similar attacks.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+          "thread": "sg-data-breaches"
+        },
+        {
+          "headline": "Nearly 19,000 HDB flats reach their minimum occupation period in 2027, up 40 per cent",
+          "summary": "Next year 18,939 flats in 28 projects across 11 towns can be sold on the open market, against 13,480 in 2026. Yishun leads with 3,638, then Tampines North and Punggol Northshore. Analysts expect that supply, plus about 20,000 BTO flats, to cool resale prices, though some owners say selling high means buying high.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/housing/nearly-19000-hdb-flats-to-hit-mop-in-2027-many-in-yishun-tampines-punggol"
+        },
+        {
+          "headline": "Singapore chairs ASEAN's defence ministers in 2027 with a harder brief than in 2018",
+          "summary": "When Singapore last chaired the ASEAN Defence Ministers' Meeting it secured several regional firsts. Analysts told CNA that with sharper US-China rivalry, more South China Sea confrontations and splits inside ASEAN, success this time may simply mean keeping all 11 members and eight partners, including the US, China and Russia, talking and cooperating.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/chairmanship-2027-asean-admm-defence-success-united-states-china-6717271"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Three stories from the day",
+      "items": [
+        {
+          "headline": "High Court bars jailed MP Amritpal Singh from Parliament's last three days",
+          "summary": "Justice Anoop Chitkara of the Punjab and Haryana High Court on Sunday night quashed an Amritsar order granting the Khadoor Sahib MP custody parole for 28 to 30 December, calling it legally untenable because the same judge had refused a similar plea in August. Amritpal has been held in Dibrugarh since April 2023.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece"
+        },
+        {
+          "headline": "Sabarimala board chief K Jayakumar, a former chief secretary, dies at 74",
+          "summary": "The Travancore Devaswom Board president collapsed while walking down from Sabarimala after a review meeting on Sunday, the last day of the pilgrimage's first leg, and died of cardiac arrest. A 1978-batch IAS officer and Kerala's chief secretary until 2012, he was also a poet and lyricist who took over the board after a gold theft scandal.",
+          "source": "Indian Express",
+          "url": "https://indianexpress.com/article/india/kerala-tdb-board-chief-k-jayakumar-dead-sabarimala-temple-11023248/"
+        },
+        {
+          "headline": "Record snow buries parts of Kashmir under nine feet and kills 12",
+          "summary": "Avalanches and landslides have killed at least 12 people across the western Himalayas in 48 hours. Sonamarg has had nearly nine feet of snow, and the India Meteorological Department says this winter's snowfall already beats any in a decade. Some experts blame the record El Niño strengthening Mediterranean storms; others want a dedicated study first.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Three stories from the day",
+      "items": [
+        {
+          "headline": "Chemistry professor Radomir Saičić wins Serbia's presidency with over 80 per cent",
+          "summary": "Backed by the student movement that routed Aleksandar Vučić's party in October, the 65-year-old took 83.7 per cent by pollster Crta's count, enough to avoid a run-off. Vučić's party boycotted the vote and turnout was about a third. A government led by former central bank governor Dejan Šoškić is due in January.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+        },
+        {
+          "headline": "Crush at a Yaoundé stadium kills 21 before a Tiakola concert",
+          "summary": "Fans pushed through narrow entrances at the Ngoa-Ekelle stadium in Cameroon's capital on Saturday night, killing at least 21 people, mostly young women, and injuring 31. About 15,000 were expected but more came. The French rapper's label cancelled the rest of his eight-city Africa tour, days after a crowd surge at his Ivory Coast show.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro"
+        },
+        {
+          "headline": "Caribbean leaders offer to mediate as Trump says the US has a chance to free Cuba",
+          "summary": "Caricom says it stands ready to help Washington and Havana avoid a military confrontation after the US moved forces to south Florida and Guantánamo Bay for exercises. Trump told a Fox correspondent on Sunday that Cuba is building more drones and missiles and that he is unhappy about it, while some US lawmakers warn against force.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "What an agentic offensive framework is, and why it makes old mistakes expensive",
+        "summary": "Penetration testers are paid to break into systems before criminals do. For years that meant a person running a toolkit step by step: scan for open doors, try leaked passwords, poke at an exposed API, write up what worked. An agentic offensive framework hands those steps to AI agents. A model plans the sequence, runs the tools, reads the results and picks the next move, with little human input. Artex, which Singapore's police and Cyber Security Agency now say drove the recent breaches, began as an open-source tool for exactly that legitimate testing.\nWhat changes is not the kind of weakness. The agencies list the usual suspects: passwords and API keys left in public places, misconfigured servers, unguarded web apps. What changes is the cost of finding them. A human attacker picks a few targets; an agent can work through hundreds of organisations at once and learn from each attempt. A lapse that sat unnoticed for years now gets found in days.\nThe lesson for AI governance: the risk of a dual-use model often lives less in the model than in the wrapper that lets it act. The defence is dull on purpose, which is rather the point: multi-factor logins, fast patching, and revoking any key that ever touched the open internet.",
+        "sources": [
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "Police and the Cyber Security Agency say the breach wave used agentic offensive frameworks, chiefly the open-source Artex, run by attackers overseas, and that some suspects have been identified. Separately, the Straits Times argues AI politics will shift next year from shielding workers to placing them in new jobs, with retrenchments at 4,890 in the third quarter, the highest since Covid.",
+        "sources": [
+          {
+            "name": "Straits Times",
+            "url": "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa"
+          },
+          {
+            "name": "Straits Times",
+            "url": "https://www.straitstimes.com/singapore/politics/as-more-firms-adopt-ai-more-will-look-to-the-government-to-ensure-workers-land-jobs"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI startups in Singapore and Southeast Asia",
+      "subtitle": "Up to three stories from the past week",
+      "groups": [
+        {
+          "label": "Funding",
+          "items": [
+            {
+              "headline": "Aleph raises US$2 million to sell physics-based AI agents to plants and airports",
+              "summary": "The Singapore startup, founded in 2023 by Suwira Teo and Sushant Garud, pairs digital twins built on engineering principles with AI agents that flag bottlenecks and suggest fixes while operators keep the final say. The pre-Series A round, backed by The Radical Fund and ADB Ventures, pays for expansion into the Middle East and Europe.",
+              "source": "DealStreetAsia",
+              "url": "https://www.dealstreetasia.com/stories/aleph-technologies-secures-2m-504684",
+              "why": "Aleph already sells to Pfizer and Evonik with a small team; a sharp note on keeping operators in control would land with its founders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "Gemini will now refuse requests that could break widely used encryption",
+              "summary": "After talks with defenders and the US government, Google is updating Gemini models, starting with Carbon and Neon, to refuse help that would break or weaken widely used cryptography, and has made its usage policy explicit. It says porting code to post-quantum schemes still works, and admits some unnecessary refusals will slip through.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+            },
+            {
+              "headline": "Ant Group's AI team locks Anthropic out of its new model with a No Claude licence",
+              "summary": "InclusionAI, Ant Group's research team, released its RefineICL-2 tabular-data model under an MIT plus No Claude licence that bars Anthropic and its affiliates from the code, weights and research, including for training and evaluation. Other Chinese developers are doing the same, in a backlash against Anthropic's limits on AI research with Claude.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3379446/some-chinese-developers-adopt-no-claude-licence-lock-anthropic-out-ai-models"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "SK hynix starts mass-producing HBM4E early as AI chipmakers queue for memory",
+              "summary": "The South Korean chipmaker is bringing forward volume output of 32GB, eight-layer HBM4E, the seventh generation of high-bandwidth memory, which it says is over 20 per cent more power-efficient than HBM4. Eight-layer stacks stretch scarce DRAM further. Rival Samsung plans its own HBM4E mass production in the first half of 2027.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/sk-hynix-massproduce-hbm4e-memory-schedule"
+            },
+            {
+              "headline": "Nvidia's share of AI memory demand will fall from 57 to 43 per cent, Omdia says",
+              "summary": "Research firm Omdia expects AMD chips and custom accelerators to take a bigger slice of high-bandwidth memory next year, cutting Nvidia's share of demand to 43 per cent in 2027. Long-term contracts should cushion suppliers, and 2027 HBM prices were set 50 to 90 per cent above this year's. Meta reportedly plans custom AMD MI400 chips.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/nvidias-hbm-demand-share-fall-43-2027-omdia"
+            },
+            {
+              "headline": "EQT-backed Straive files for a US$323 million IPO in India",
+              "summary": "The data and AI services firm, which helps finance, manufacturing and healthcare clients build AI into their workflows, filed draft papers for an offer of up to 30 billion rupees. It is entirely a sale by existing shareholders, so Straive raises nothing itself. Revenue rose to 34.8 billion rupees in the year to March 2026.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/eqtbacked-ai-firm-straive-files-323m-india-ipo"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "Message for Trump warns the chip export bill could start World War III",
+              "summary": "A holiday message sent to congressional Republicans on Trump's behalf, reported by Axios, says the unanimous chip export bill turned US-China ties warlike within minutes and makes a Chinese attack on Taiwan inevitable. On Thursday Trump had said he would sign it. The bill becomes law unless he vetoes it before year's end.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+              "thread": "nvidia-huang",
+              "confidence": "single-source",
+              "counter": "Both chambers passed the bill without a single vote against, so a veto would face a likely override."
+            },
+            {
+              "headline": "AI-assisted hackers hit links between Chinese firms and their banks, costing one millions of yuan",
+              "summary": "Caixin reports that attackers using AI tools targeted settlement accounts tied to direct bank-enterprise payment services at more than 50 third-party payment providers, in a wave on Christmas Eve. At least one company lost millions of yuan. It is the first mainland case since AI-assisted attacks on financial firms began in late September.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report"
+            },
+            {
+              "headline": "Japan's Mynaportal breach may have exposed 300,000 people's ID and bank numbers",
+              "summary": "Japan's Digital Agency disclosed on Christmas Day that a breach of its public services portal could have exposed national ID and bank account numbers, and Japan Post Bank took its remittance site offline after a separate breach. TechCrunch counts it among a run of incidents across South Korea, Singapore, Australia and China.",
+              "source": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

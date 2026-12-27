@@ -109,7 +109,104 @@
         "eodhd": "GSPC.INDX"
       }
     ],
-    "_fallbacks": "fetch.py tries Yahoo query1, then query2 (one retry after a 429), then whichever keyed provider has a key in the task's environment: Twelve Data (TWELVEDATA_API_KEY), Alpha Vantage (ALPHAVANTAGE_API_KEY; US stocks sure, D05.SI unverified, no indices), EODHD (EODHD_API_KEY; all five, symbols unverified, 20 calls a day on the free plan), then Stooq. From cloud addresses Yahoo answers 429 and Stooq resets the connection, so without a key the quotes fall back to WebFetch and web search in the prompt. Any symbol a provider cannot serve is listed under FAILURES and falls back the same way."
+    "_fallbacks": "fetch.py tries Yahoo query1, then query2 (one retry after a 429), then whichever keyed provider has a key in the task's environment: Twelve Data (TWELVEDATA_API_KEY), Alpha Vantage (ALPHAVANTAGE_API_KEY; US stocks sure, D05.SI unverified, no indices), EODHD (EODHD_API_KEY; all five, symbols unverified, 20 calls a day on the free plan), then Stooq. From cloud addresses Yahoo answers 429 and Stooq resets the connection, so without a key the quotes fall back to WebFetch and web search in the prompt. Any symbol a provider cannot serve is listed under FAILURES and falls back the same way.",
+    "watch": [
+      {
+        "display": "AAPL",
+        "yahoo": "AAPL",
+        "name": "Apple",
+        "currency": "US$",
+        "stooq": "aapl.us",
+        "twelvedata": "AAPL",
+        "alphavantage": "AAPL",
+        "eodhd": "AAPL.US"
+      },
+      {
+        "display": "GOOGL",
+        "yahoo": "GOOGL",
+        "name": "Alphabet",
+        "currency": "US$",
+        "stooq": "googl.us",
+        "twelvedata": "GOOGL",
+        "alphavantage": "GOOGL",
+        "eodhd": "GOOGL.US"
+      },
+      {
+        "display": "KO",
+        "yahoo": "KO",
+        "name": "Coca-Cola",
+        "currency": "US$",
+        "stooq": "ko.us",
+        "twelvedata": "KO",
+        "alphavantage": "KO",
+        "eodhd": "KO.US"
+      },
+      {
+        "display": "MSFT",
+        "yahoo": "MSFT",
+        "name": "Microsoft",
+        "currency": "US$",
+        "stooq": "msft.us",
+        "twelvedata": "MSFT",
+        "alphavantage": "MSFT",
+        "eodhd": "MSFT.US"
+      },
+      {
+        "display": "JNJ",
+        "yahoo": "JNJ",
+        "name": "Johnson & Johnson",
+        "currency": "US$",
+        "stooq": "jnj.us",
+        "twelvedata": "JNJ",
+        "alphavantage": "JNJ",
+        "eodhd": "JNJ.US"
+      },
+      {
+        "display": "PG",
+        "yahoo": "PG",
+        "name": "Procter & Gamble",
+        "currency": "US$",
+        "stooq": "pg.us",
+        "twelvedata": "PG",
+        "alphavantage": "PG",
+        "eodhd": "PG.US"
+      },
+      {
+        "display": "V",
+        "yahoo": "V",
+        "name": "Visa",
+        "currency": "US$",
+        "stooq": "v.us",
+        "twelvedata": "V",
+        "alphavantage": "V",
+        "eodhd": "V.US"
+      },
+      {
+        "display": "BRK-B",
+        "yahoo": "BRK-B",
+        "name": "Berkshire Hathaway",
+        "currency": "US$",
+        "stooq": "brk-b.us",
+        "twelvedata": "BRK.B",
+        "alphavantage": "BRK-B",
+        "eodhd": "BRK-B.US"
+      },
+      {
+        "display": "DBS",
+        "yahoo": "D05.SI",
+        "name": "DBS Group",
+        "currency": "S$",
+        "twelvedata": "D05",
+        "exchange": "SGX",
+        "eodhd": "D05.SG"
+      }
+    ],
+    "watch_rules": {
+      "near_low_pct": 3,
+      "day_drop_pct": 5,
+      "refresh_days": 7,
+      "_note": "fetch.py alerts when a watchlist close sets a new 52-week low, sits within near_low_pct of it, or falls day_drop_pct or more in a day. 52-week lows and highs are cached in briefs/watch.json and refreshed from a year of history every refresh_days. Edit the watch list freely; the first eight are the brief's blue chips, DBS is the Singapore holding."
+    }
   },
   "apple_official": [
     "https://www.apple.com/newsroom/rss-feed.rss"

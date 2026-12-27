@@ -1,9 +1,9 @@
 {
-  "issues": 64,
+  "issues": 65,
   "first": "2026-10-22",
-  "stories": 935,
-  "explainers": 32,
-  "threads_closed": 5,
+  "stories": 958,
+  "explainers": 33,
+  "threads_closed": 6,
   "_note": "stories and explainers counted from the issues still in the archive when stats began (older ones were pruned)",
   "quiz_scores": [],
   "calls_record": {
