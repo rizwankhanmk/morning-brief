@@ -86,7 +86,7 @@ MacRumors
 
 Loop Capital drops Apple to Hold on weaker iPhone outlook
 The analyst firm cut Apple from Buy to Hold, arguing the company is unlikely to recover an estimated 13 million iPhone units trimmed from its second-half 2026 plans. The call is relayed through an Investing.com report.
-You could: You could read the analyst note and the last two earnings calls side by side; that is the exact exercise your valuation module sets, with a live stock.
+You could: read the analyst note and the last two earnings calls side by side; that is the exact exercise your valuation module sets, with a live stock.
 Source: MacRumors — https://www.macrumors.com/2026/10/21/loop-capital-cuts-apple-rating-over-iphone-sales-outlook/
 
 UK regulator proposes easing the way for Apple Pay rivals
@@ -197,7 +197,7 @@ Policy and chips
 
 Anthropic pitches an AI safety bill with a judge-approval step
 Anthropic's draft federal bill, first reported by Politico, would let the government block a frontier model only for a foreseeable, imminent risk of more than US$1 billion in damage or 50 or more deaths, and only after the Commerce Department persuades a judge in Washington. No agency could act alone. Critics say the bar is far too high.
-You could: You could write the two-page version of this bill for your governance module; nobody has published a plain-language one yet.
+You could: write the two-page version of this bill for your governance module; nobody has published a plain-language one yet.
 Source: TechCrunch — https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/  [Part of: Anthropic's listing]
 
 China sets up a state-owned firm in Xiongan to manage national data for AI
@@ -257,4 +257,4 @@ You got 4 of 5. The SBI number caught most people.
 
 The masks are on the shelves and the Jio books are open; whatever the PSI says, the rest of today is yours.
 
-Issue 1. Built by your morning-brief agent at 12:57pm Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.
+Issue 1. Built by your morning-brief agent at 7:47am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue. From your replies: more Singapore business, as you asked on Monday.

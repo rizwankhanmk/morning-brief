@@ -252,6 +252,17 @@ def all_items(section):
     return items
 
 
+def why_text(s: str) -> str:
+    """The 'You could' label is printed by the builder, so strip it if the writer repeated it."""
+    s = (s or "").strip()
+    low = s.lower()
+    for prefix in ("you could:", "you could,", "you could"):
+        if low.startswith(prefix):
+            rest = s[len(prefix):].strip()
+            return rest[0].lower() + rest[1:] if rest and rest[0].isupper() and not rest[:2].isupper() else rest
+    return s
+
+
 def thread_titles(data) -> dict:
     return {t["id"]: t["title"] for t in data.get("threads", []) if t.get("id")}
 
@@ -635,7 +646,7 @@ def render_item(item, threads: dict) -> str:
     extra = ""
     if item.get("why"):
         extra += f"""
-                  <p style="margin:0 0 7px 0;font-family:{FONT};font-size:14px;line-height:1.5;color:{INK};"><span style="font-weight:600;">{YOU_COULD_LABEL}</span>&nbsp; {esc(item['why'])}</p>"""
+                  <p style="margin:0 0 7px 0;font-family:{FONT};font-size:14px;line-height:1.5;color:{INK};"><span style="font-weight:600;">{YOU_COULD_LABEL}</span>&nbsp; {esc(why_text(item['why']))}</p>"""
     if item.get("counter"):
         extra += f"""
                   <p style="margin:0 0 7px 0;font-family:{FONT};font-size:14px;line-height:1.5;color:{SOFT};"><span style="font-weight:600;">Counter-view</span>&nbsp; {esc(item['counter'])}</p>"""
@@ -770,7 +781,7 @@ def render_text(data, footer) -> str:
             for i in g["items"]:
                 lines += [i["headline"], i["summary"]]
                 if i.get("why"):
-                    lines.append(f"{YOU_COULD_LABEL}: " + i["why"])
+                    lines.append(f"{YOU_COULD_LABEL}: " + why_text(i["why"]))
                 if i.get("counter"):
                     lines.append("Counter-view: " + i["counter"])
                 tag = []
