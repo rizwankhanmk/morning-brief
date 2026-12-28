@@ -1,0 +1,153 @@
+MORNING BRIEF, Tuesday, 29 December 2026
+
+🌧️ Singapore: 30° / 24°
+☀️ Navi Mumbai: 31° / 20°
+
+US jets have bombed a naval shipyard in Havana and Cuba has cut ties, Trump now says he will let the chip export bill become law without signing it, and Megaspeed faces charges over US$161.8 million of Nvidia servers.
+Today: Victoria and South Australia face catastrophic fire danger with Melbourne heading for 41C, China's top legislature keeps reviewing its first national AI law until Thursday, and SIA's power bank limit starts on Friday.
+US$161.8 million servers in Megaspeed's two charges  ▇▁▁▁▁▁▁  576 Nvidia servers, about a fifteenth of the US$2.5 billion in the US smuggling case; bar out of US$2.5 billion
+“If they don't come up with the right answers, we're not finished.”  Donald Trump, US president, BBC News
+Behind the story: Jakub Pachocki, chief scientist at OpenAI. A Polish competitive programmer who studied at the University of Warsaw and earned a PhD at Carnegie Mellon, he joined OpenAI in 2017, led GPT-4's pretraining, became chief scientist in 2024, and now wants perplexity caps to pace the whole industry.
+
+STILL DEVELOPING
+Nvidia after Huang's return (day 36): Trump now says he will neither sign nor veto the unanimous chip export act, calling it misguided, so it becomes law after ten days. It bans Blackwell sales to China, requires location checks on exported AI chips and presses allies to stop servicing Chinese chip tools.
+Singapore's run of data breaches (day 20): Police and the CSA blame overseas attackers using AI agentic frameworks such as Artex. Mount Alvernia now confirms about 12,300 patient records exposed, Maybank says 1,160 web banking users were hit and S$227,000 taken, and cyber firms report 18-hour days.
+Singapore's Megaspeed probe (day 11): Megaspeed faces two charges of conspiring to transfer 576 Nvidia servers worth US$161.8 million that were benefits of crime, and returns to court on 22 February. Seven companies and five people are now charged, and an inspector is examining Megaspeed and three related firms.
+
+AAPL  US$343.76  -1.91 (-0.55%)  52w low US$246.63
+GOOGL  US$290.16  -2.75 (-0.94%)  52w low US$262.57
+KO  US$94.86  +0.79 (+0.84%)  52w low US$67.54
+ONON  US$28.68  +0.03 (+0.10%)  52w low US$26.37
+DBS  S$61.31  +0.18 (+0.29%)  52w low S$54.31
+Monday 28 December's closes in New York and on SGX, the first full sessions after the Christmas break.
+
+APPLE
+
+From Apple
+Apple's Newsroom has been quiet since before Christmas. Its own New Year's Eve plan, carried by 9to5Mac: Apple Music Club, its free live radio station, airs 12 exclusive DJ mixes on 31 December, including sets by Alesso, SOFI TUKKER, Daphni and Richie Hawtin, plus three hours of Soulection. Anyone with a free Apple Account can listen.
+Sources: 9to5Mac https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/
+
+9to5Mac
+
+Judge orders OpenAI and Tang Tan to hand Apple documents by 4 January
+In Apple's trade secret suit over Jony Ive's io, Judge Edward Davila ordered OpenAI and former Apple design chief Tang Tan to produce files found with 15 agreed search terms, but agreed that Apple's other 41 terms, such as 'foldable', were too broad. Apple must propose narrower ones by 4 January.
+Source: 9to5Mac — https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/
+
+Pentagon drops Chinese memory maker CXMT from its blocklist, easing a path for Apple's RAM
+The Defense Department removed CXMT from its list of Chinese military companies to comply with an August appeals ruling in Hesai's case, not because it found no military ties, and it may relist the firm. Apple has tested CXMT memory for China-bound devices as a shortage squeezes margins, though political pushback remains.
+Source: 9to5Mac — https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/
+
+MacRumors
+
+AirPods Pro 3 firmware bug fills some iPhones with 18MB copies, up to 130GB
+A malformed entry in Apple's firmware catalogue makes iPhones download and unpack the same 9B47 firmware again and again, and each rejected 18MB copy piles up faster than iOS deletes it. Some users report System Data above 130GB. Until Apple fixes it, forgetting the AirPods in Bluetooth settings stops the growth.
+Source: MacRumors — https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/
+
+Apple gift returns without a receipt run until 8 January, using the serial number
+Gifts bought on Apple's online store can be checked by serial number on its Returns page, and refunds arrive as an Apple Gift Card. The extended holiday window covers items received between 6 November and 25 December, until 8 January in the US, Canada, Britain and Australia; Italy and Spain have until 20 January.
+Source: MacRumors — https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/
+
+SINGAPORE
+
+Megaspeed charged over 576 Nvidia servers worth US$161.8 million; case returns 22 February
+Megaspeed, once run by Alice Huang, was handed two charges of conspiring with Aperia International to transfer servers that were benefits of crime: 512 Dell and 64 Asus H800 machines sold to a firm called Superphi in early 2024. It is the seventh company charged in the case; five people have been charged too.
+Source: Straits Times — https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million  [Part of: Singapore's Megaspeed probe]
+
+About 12,300 Mount Alvernia patient records exposed through its online services portal
+The private hospital says names, phone numbers, encrypted NRIC numbers and birth dates sat in the portal that was accessed without authorisation. It found the breach on 24 December and sees no sign that medical or financial records were touched. It follows NHG Health's 1.1 million and a run of clinic incidents since November.
+Source: CNA — https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411  [Part of: Singapore's run of data breaches]
+
+SIA and Scoot ban power banks above 100Wh on flights from 1 January
+Following updated IATA guidance, the airlines will no longer accept power banks between 100Wh and 160Wh, which until now needed approval. Passengers may still carry two of up to 100Wh in cabin bags, kept in seat pockets or under the seat rather than the overhead bin, and must not use or charge them in flight.
+Source: Straits Times — https://www.straitstimes.com/singapore/power-banks-above-100wh-not-allowed-on-sia-and-scoot-flights-from-jan-1
+
+Singapore-led Operation Boreal seizes 1.27 tonnes of cannabis bound for Britain and Turkiye
+It began with 509kg found in a container at Pasir Panjang on 3 January, drugs only passing through Singapore. Britain then stopped 412kg, Thailand found 350kg hidden among rubber gloves bound for Turkiye, seven people were arrested, and the Thai exporter behind the shipments has been dissolved.
+Source: CNA — https://www.channelnewsasia.com/singapore/12-tonnes-cannabis-seized-singapore-uk-thailand-6739061
+
+INDIA
+
+Ambush in Manipur's Kamjong district kills seven Naga civil society leaders and village guards
+Suspected militants fired on two vehicles near Chahong Khunou on Monday evening, killing four civil society leaders, a student activist and two Naga village guards; two survived with hand wounds. The group was checking reports of Kuki militant activity. Naga-Kuki clashes have now killed well over 50 people this year.
+Source: Indian Express — https://indianexpress.com/article/india/seven-naga-men-killed-as-suspected-militants-ambush-vehicles-in-manipur-11024696/
+
+Parliament scraps GST arrests and lifts the prosecution threshold fivefold to ₹5 crore
+The Rajya Sabha cleared three GST amendment bills on Monday, completing their passage: officers lose arrest powers, prosecution starts only above ₹5 crore, and show-cause notices need at least ₹10,000 at stake. Sitharaman called the GST Council a model of cooperative federalism. The changes take effect between January and April 2027.
+Source: Mint — https://www.livemint.com/news/india/parliament-clears-gst-bills-raises-prosecution-threshold-fivefold-gst-council-working-model-cooperative-federalism-11798470159382.html
+
+Avalanche at a Kupwara army post kills four soldiers as snow buries the Kashmir frontier
+The Army named four soldiers, including two junior commissioned officers, killed when an avalanche hit a post in the Machil sector on Sunday. Another soldier's body was found in Gurez, where three avalanches have struck forward positions in three days. There is no official count of those still missing.
+Source: The Hindu — https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece
+
+WORLD
+
+US jets drop 32 bombs on a Havana naval shipyard, and Cuba cuts ties
+Trump says F-35s destroyed a drone and missile programme at the port of Havana, a claim Cuba calls slanderous; one person was hurt. Havana severed relations and expelled US diplomats, the UN's Guterres called the strike illegal, and Trump warned that the US may go all the way.
+Counter-view: Cuba denies having any offensive weapons programme, and the BBC has not verified the images of drones the US released.
+Source: BBC News — https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo  [Contested; Part of: The US and Cuba]
+
+Putin admits a Russian cruise missile strayed into Finland before jets shot it down
+After a call with Finland's President Stubb, Putin blamed a technical malfunction for the Kh-101 missile Finnish fighters downed over a forest last Wednesday, the first Russian cruise missile shot down over a European NATO member since the war began. Kyiv warns of a 70-missile strike before the New Year pause.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland
+
+Catastrophic fire danger shuts parks and trains in Victoria and South Australia as Melbourne nears 41C
+Australia's highest fire rating covers the border between the two states today, with total fire bans, 39 firefighting aircraft deployed in South Australia, regional trains cancelled and Monarto Safari Park shut. Victoria's emergency chief says conditions are the worst since 9 January, when ten major fires broke out at once.
+Source: The Guardian — https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions
+
+EXPLAINER
+
+What perplexity measures, and why OpenAI wants it to pace AI
+A language model starts life playing a guessing game. Shown 'Jane wants an', it puts odds on every possible next word. Perplexity scores how surprised the model is, on average, by the word that actually follows, across a huge body of text. Lower means better guessing. Labs track its logarithm, called pretraining loss, and it has fallen steadily as models improved.
+In November OpenAI's chief scientist, Jakub Pachocki, proposed that labs agree on perplexity limits to pace research, and published years of internal numbers: around 0.91, GPT-4 was good enough to be trained to reason step by step; below 0.8 came big jumps in maths and cyber work. Anthropic followed with its own curve. The appeal for regulators is that it measures what training produced, where the old US rule counted computing power, a proxy most of this year's Claude models slipped under.
+The catch: each lab measures on its own text in its own units, so the numbers cannot be compared, and METR found GPT-4o and o1 began with identical scores despite very different reasoning. For governance, a single number is easier to agree on than to trust; it is the thermometer, not the fever.
+Sources: TechCrunch https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
+
+AI IN SINGAPORE
+
+The Straits Times maps Singapore's 70-plus data centres, 1.6 gigawatts in all, and finds them built for low-latency inference for banks, ports and factories rather than for training; a single Stargate campus in Texas has half that capacity. Meanwhile cyber firms report 18-hour days, and CyberSafe says demand is up sevenfold since last quarter.
+Sources: Straits Times https://www.straitstimes.com/tech/why-98-of-nvidia-chips-booked-here-never-land-in-spore-and-what-its-data-centres-do-instead; CNA https://www.channelnewsasia.com/singapore/cybersecurity-teams-data-breaches-manpower-shortage-6739321
+
+AI WORLDWIDE
+
+Models and products
+
+ChatGPT's Codex Cloud now previews iPhone apps live, with no Mac needed
+Describe an app in ChatGPT on an iPhone and Codex Cloud shows a working preview beside the chat that you can play with and revise. The preview runs in a browser on a subset of SwiftUI; shipping the real app still takes a Mac with Xcode. Plus, Pro and Business users get it.
+You could: You could prototype an app idea from your AI product management module on your phone this week and put it in front of classmates.
+Source: 9to5Mac — https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/
+
+BytePlus models power DeepZero's new multi-agent tool for TikTok ad campaigns
+China's DeepZero Intelligence told the Hong Kong exchange it is launching an AI marketing tool for TikTok built on BytePlus's ModelArk platform. Several agents draw on TikTok's Creative Center, creator marketplace and Insights data to pick accounts, write content, place ads and review results, as DeepZero pushes abroad.
+Source: Tech in Asia — https://www.techinasia.com/news/byteplus-deepzero-partner-tiktok-ai-marketing-tool
+
+Money
+
+Tencent bought US$322 million of Enflame AI chips this year, 86 per cent of Enflame's revenue
+The Shanghai-listed chipmaker says a Tencent affiliate took 2.16 billion yuan of chips and services through November, and an updated deal has it deliver more accelerators by the end of 2027, priced below domestic rivals. It shows how fully Chinese giants are swapping Nvidia for home-grown suppliers under US curbs.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3379566/tencent-buys-us322m-enflame-chips-and-services-eyes-more-through-2028-amid-us-curbs
+
+BYD buys HK$390 million more of Horizon Robotics, the chipmaker in a third of Chinese cars
+BYD will subscribe for about 113 million new Horizon shares at HK$3.439 each, locked up for a year, and the pair are widening their 2022 partnership to cockpits, car-grade chips and embodied AI. Warrants worth up to HK$780 million are part of the deal, though BYD is also building its own driving chip.
+Source: Tech in Asia — https://www.techinasia.com/news/byd-boost-stake-chinese-chipmaker-horizon-robotics
+
+Accel leads a US$5 million seed round in Bengaluru counter-drone maker Unmannd
+The Indian defence startup builds autonomous systems: its FURY counter-drone platform is at proof of concept and its TITAN heavy-lift drone already flies for enterprise customers. The round, with Speciale Invest, takes funding to about US$7 million and will double engineering and expand manufacturing for orders in India and abroad.
+Source: Tech in Asia — https://www.techinasia.com/news/accel-leads-5m-seed-indian-defense-startup-unmannd
+
+Policy and chips
+
+Trump will let the chip export bill become law without signing it
+Reversing his pledge to sign, Trump called the Export Controls Modernization Act misguided and damaging to ties with China, but said he would not veto it. The act bans Blackwell sales to China and adds location checks on exported AI chips and higher penalties; unsigned bills become law after ten days.
+Source: The Verge — https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act  [Part of: Nvidia after Huang's return]
+
+A servicing ban on installed chip tools may hurt China's foundries sooner than the lithography ban
+Beyond barring new lithography machines, the act orders a 90-day review of chokepoint chipmaking tools and gives Washington 150 days to press the Netherlands and Japan to match US rules on both new sales and the servicing of machines already installed, which Chinese fabs rely on to keep running.
+Source: South China Morning Post — https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban
+
+China sends its first national AI law to the legislature for a first reading
+The draft went to the National People's Congress Standing Committee on 28 December, which sits until Thursday. China now governs algorithms, deepfakes and generative AI through separate agency rules, including 2025's labelling rules for AI content; a national law could fold them together, though drafts usually get more readings and consultation.
+Source: Tech in Asia — https://www.techinasia.com/news/china-submits-draft-ai-law-legislative-review
+
+Three days left in 2026; if your AirPods Pro 3 live in your ears, check System Data before the year eats your storage.
+
+Issue 66. Built by your morning-brief agent at 7:24am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.

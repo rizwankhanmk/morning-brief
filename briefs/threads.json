@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "threads": [
     {
       "id": "nvidia-huang",
       "title": "Nvidia after Huang's return",
       "started": "2026-11-24",
-      "last": "2026-12-28",
-      "status": "Trump said on Thursday he would sign the unanimous chip export bills, but a holiday message to Republicans on his behalf warns they could make a Chinese attack on Taiwan inevitable. The bill becomes law unless he vetoes it by year's end, and Beijing promises countermeasures.",
+      "last": "2026-12-29",
+      "status": "Trump now says he will neither sign nor veto the unanimous chip export act, calling it misguided, so it becomes law after ten days. It bans Blackwell sales to China, requires location checks on exported AI chips and presses allies to stop servicing Chinese chip tools.",
       "history": [
         {
           "date": "2026-11-24",
@@ -103,6 +103,10 @@
         {
           "date": "2026-12-28",
           "note": "A message sent for Trump warns Republicans the chip bill could lead to World War III."
+        },
+        {
+          "date": "2026-12-29",
+          "note": "Trump says he will let the chip export bill become law without his signature."
         }
       ]
     },
@@ -175,8 +179,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-28",
-      "status": "Police and the CSA say overseas attackers used AI agentic offensive frameworks, chiefly Artex, and some suspects have been identified. Maybank Singapore is the first bank hit, with S$227,000 taken from 138 accounts, and MAS has told every financial institution to stay on guard.",
+      "last": "2026-12-29",
+      "status": "Police and the CSA blame overseas attackers using AI agentic frameworks such as Artex. Mount Alvernia now confirms about 12,300 patient records exposed, Maybank says 1,160 web banking users were hit and S$227,000 taken, and cyber firms report 18-hour days.",
       "history": [
         {
           "date": "2026-12-10",
@@ -237,6 +241,10 @@
         {
           "date": "2026-12-28",
           "note": "Police and CSA blame AI attack frameworks such as Artex; Maybank loses S$227,000 to unauthorised transfers."
+        },
+        {
+          "date": "2026-12-29",
+          "note": "Mount Alvernia confirms about 12,300 patient records exposed; cyber firms report 18-hour days."
         }
       ]
     },
@@ -285,8 +293,8 @@
       "id": "megaspeed-probe",
       "title": "Singapore's Megaspeed probe",
       "started": "2026-12-19",
-      "last": "2026-12-25",
-      "status": "Megaspeed is expected to face two charges involving benefits of crime on 28 December, after the AGC found a legal basis. An inspector is examining it and three related firms, and several of the 13 Singapore companies the US blacklisted share officers with people already charged.",
+      "last": "2026-12-29",
+      "status": "Megaspeed faces two charges of conspiring to transfer 576 Nvidia servers worth US$161.8 million that were benefits of crime, and returns to court on 22 February. Seven companies and five people are now charged, and an inspector is examining Megaspeed and three related firms.",
       "history": [
         {
           "date": "2026-12-19",
@@ -303,6 +311,10 @@
         {
           "date": "2026-12-25",
           "note": "Megaspeed expected to be charged on 28 December with two crime-proceeds offences."
+        },
+        {
+          "date": "2026-12-29",
+          "note": "Megaspeed charged over 576 servers worth US$161.8 million; case adjourned to 22 February."
         }
       ]
     },
@@ -324,6 +336,23 @@
         {
           "date": "2026-12-26",
           "note": "Police say the bus was found 16 minutes after the call and no one else was at risk when officers fired."
+        }
+      ]
+    },
+    {
+      "id": "us-cuba",
+      "title": "The US and Cuba",
+      "started": "2026-12-28",
+      "last": "2026-12-29",
+      "status": "US jets struck a naval shipyard in Havana on Monday over what Trump calls a drone and missile programme, which Cuba denies. Cuba has cut diplomatic ties, the UN secretary-general calls the strike illegal, and Trump says the US may go all the way.",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "note": "Caribbean leaders offer to mediate as Trump says the US has a chance to free Cuba."
+        },
+        {
+          "date": "2026-12-29",
+          "note": "US strikes a Havana naval shipyard; Cuba severs diplomatic ties."
         }
       ]
     }

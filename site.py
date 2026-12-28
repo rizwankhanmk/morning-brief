@@ -84,7 +84,7 @@ def build(out: pathlib.Path):
     # price series
     series = {}
     for d in sorted(issues, key=lambda x: x["date"]):
-        for s in d.get("stocks", []) + d.get("indices", []):
+        for s in d.get("stocks", []) + d.get("watch_row", []) + d.get("indices", []):
             series.setdefault(s["ticker"], []).append((d["date"][5:], float(s["price"])))
 
     parts = []

@@ -1,0 +1,35 @@
+Good morning. This is your brief for Tuesday, 29 December 2026.
+
+Weather: Singapore 30 and 24 degrees with rain; Navi Mumbai 31 and 20 degrees with sun.
+
+US jets have bombed a naval shipyard in Havana and Cuba has cut ties, Trump now says he will let the chip export bill become law without signing it, and Megaspeed faces charges over US$161.8 million of Nvidia servers.
+
+Today, Victoria and South Australia face catastrophic fire danger with Melbourne heading for 41C, China's top legislature keeps reviewing its first national AI law until Thursday, and SIA's power bank limit starts on Friday.
+
+On Nvidia after Huang's return: Trump now says he will neither sign nor veto the unanimous chip export act, calling it misguided, so it becomes law after ten days. It bans Blackwell sales to China, requires location checks on exported AI chips and presses allies to stop servicing Chinese chip tools.
+
+On Singapore's run of data breaches: Police and the CSA blame overseas attackers using AI agentic frameworks such as Artex. Mount Alvernia now confirms about 12,300 patient records exposed, Maybank says 1,160 web banking users were hit and S$227,000 taken, and cyber firms report 18-hour days.
+
+On Singapore's Megaspeed probe: Megaspeed faces two charges of conspiring to transfer 576 Nvidia servers worth US$161.8 million that were benefits of crime, and returns to court on 22 February. Seven companies and five people are now charged, and an inspector is examining Megaspeed and three related firms.
+
+Apple closed at 343.76, down 0.6 percent.
+
+Alphabet closed at 290.16, down 0.9 percent.
+
+DBS Group closed at 61.31, up 0.3 percent.
+
+In Apple: Judge orders OpenAI and Tang Tan to hand Apple documents by 4 January. Pentagon drops Chinese memory maker CXMT from its blocklist, easing a path for Apple's RAM. AirPods Pro 3 firmware bug fills some iPhones with 18MB copies, up to 130GB.
+
+In Singapore: Megaspeed charged over 576 Nvidia servers worth US$161.8 million; case returns 22 February. About 12,300 Mount Alvernia patient records exposed through its online services portal. SIA and Scoot ban power banks above 100Wh on flights from 1 January.
+
+In India: Ambush in Manipur's Kamjong district kills seven Naga civil society leaders and village guards. Parliament scraps GST arrests and lifts the prosecution threshold fivefold to ₹5 crore. Avalanche at a Kupwara army post kills four soldiers as snow buries the Kashmir frontier.
+
+In World: US jets drop 32 bombs on a Havana naval shipyard, and Cuba cuts ties. Putin admits a Russian cruise missile strayed into Finland before jets shot it down. Catastrophic fire danger shuts parks and trains in Victoria and South Australia as Melbourne nears 41C.
+
+Today's explainer, What perplexity measures, and why OpenAI wants it to pace AI. A language model starts life playing a guessing game. Shown 'Jane wants an', it puts odds on every possible next word. Perplexity scores how surprised the model is, on average, by the word that actually follows, across a huge body of text. Lower means better guessing. Labs track its logarithm, called pretraining loss, and it has fallen steadily as models improved. In November OpenAI's chief scientist, Jakub Pachocki, proposed that labs agree on perplexity limits to pace research, and published years of internal numbers: around 0.91, GPT-4 was good enough to be trained to reason step by step; below 0.8 came big jumps in maths and cyber work. Anthropic followed with its own curve. The appeal for regulators is that it measures what training produced, where the old US rule counted computing power, a proxy most of this year's Claude models slipped under. The catch: each lab measures on its own text in its own units, so the numbers cannot be compared, and METR found GPT-4o and o1 began with identical scores despite very different reasoning. For governance, a single number is easier to agree on than to trust; it is the thermometer, not the fever.
+
+In AI worldwide: ChatGPT's Codex Cloud now previews iPhone apps live, with no Mac needed. BytePlus models power DeepZero's new multi-agent tool for TikTok ad campaigns. Tencent bought US$322 million of Enflame AI chips this year, 86 per cent of Enflame's revenue.
+
+Three days left in 2026; if your AirPods Pro 3 live in your ears, check System Data before the year eats your storage.
+
+That's the brief. Links are in the email.
