@@ -584,16 +584,23 @@ def render_since(data) -> str:
             <p style="margin:0 0 8px 0;font-family:{FONT};font-size:12px;line-height:1.6;color:{SOFT};">Since {esc(since)}, issue {esc(ARCHIVE[0].get('issue') or '1')}: {sep.join(parts)}</p>"""
 
 
+def sorted_stocks(stocks, second=None) -> list:
+    """US tickers first, alphabetical, then the rest (Singapore) alphabetical."""
+    rows = list(stocks) + list(second or [])
+    return sorted(rows, key=lambda s: (0 if s.get("currency", "") == "US$" else 1, s["ticker"]))
+
+
 def render_stocks(stocks, note, indices=None, data=None) -> str:
     """One row per stock, a header row naming the columns, no visible table: ticker,
-    close, change, percent. The second-row tickers follow the holdings."""
-    rows = list(stocks) + list(indices or [])
+    close, day change, 52-week low. US tickers first, then Singapore."""
+    rows = sorted_stocks(stocks, indices)
+    hd = f"padding:0 0 6px 0;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};"
     head = f"""
               <tr>
-                <td style="padding:0 0 6px 0;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};">Stock</td>
-                <td align="right" style="padding:0 0 6px 0;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};">Close</td>
-                <td align="right" style="padding:0 0 6px 0;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};">Change</td>
-                <td align="right" style="padding:0 0 6px 0;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};">%</td>
+                <td style="{hd}">Stock</td>
+                <td align="right" style="{hd}">Close</td>
+                <td align="right" style="{hd}">Change</td>
+                <td align="right" style="{hd}">52w low</td>
               </tr>"""
     body = []
     for s in rows:
@@ -601,12 +608,13 @@ def render_stocks(stocks, note, indices=None, data=None) -> str:
         colour = UP if pct >= 0 else DOWN
         arrow = "&#9650;" if pct >= 0 else "&#9660;"
         cur = esc(s.get("currency", ""))
+        low = f"""<span style="font-size:11px;font-weight:500;color:{SOFT};">{cur}</span>{float(s['low52']):,.2f}""" if s.get("low52") else "&ndash;"
         body.append(f"""
               <tr>
                 <td style="padding:5px 0;font-family:{FONT};font-size:15px;line-height:1.4;font-weight:600;color:{INK};">{esc(s['ticker'])}</td>
                 <td align="right" style="padding:5px 0;font-family:{FONT};font-size:15px;line-height:1.4;font-weight:600;color:{INK};white-space:nowrap;"><span style="font-size:11px;font-weight:500;color:{SOFT};">{cur}</span>{float(s['price']):,.2f}</td>
-                <td align="right" style="padding:5px 0;font-family:{FONT};font-size:14px;line-height:1.4;font-weight:500;color:{colour};white-space:nowrap;">{float(s['change']):+.2f}</td>
                 <td align="right" style="padding:5px 0;font-family:{FONT};font-size:14px;line-height:1.4;font-weight:500;color:{colour};white-space:nowrap;">{arrow} {pct:+.2f}%</td>
+                <td align="right" style="padding:5px 0;font-family:{FONT};font-size:14px;line-height:1.4;font-weight:500;color:{SOFT};white-space:nowrap;">{low}</td>
               </tr>""")
     return f"""
             <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:0 0 8px 0;">{head}{''.join(body)}
@@ -741,10 +749,9 @@ def render_text(data, footer) -> str:
     if ans.get("text"):
         lines += ["", "YOU ASKED: " + ans.get("question", ""), ans["text"]]
     lines.append("")
-    for s in data["stocks"]:
-        lines.append(f"{s['ticker']}  {s.get('currency','')}{float(s['price']):,.2f}  {float(s['change']):+.2f} ({float(s['change_pct']):+.2f}%)")
-    for s in second_row(data):
-        lines.append(f"{s['ticker']}  {s.get('currency','')}{float(s['price']):,.2f}  {float(s['change']):+.2f} ({float(s['change_pct']):+.2f}%)")
+    for s in sorted_stocks(data["stocks"], second_row(data)):
+        low = f"  52w low {s.get('currency','')}{float(s['low52']):,.2f}" if s.get("low52") else ""
+        lines.append(f"{s['ticker']}  {s.get('currency','')}{float(s['price']):,.2f}  {float(s['change']):+.2f} ({float(s['change_pct']):+.2f}%){low}")
     lines += [data.get("stocks_note", ""), ""]
     for section in data["sections"]:
         lines += [section["title"].upper(), ""]
@@ -806,7 +813,7 @@ def render_text(data, footer) -> str:
 def render_short(data) -> str:
     """Six-ish lines for a chat app."""
     w = " · ".join(f"{WEATHER_EMOJI.get(x.get('icon',''),'')} {x['city']} {int(round(float(x['high'])))}/{int(round(float(x['low'])))}" for x in data.get("weather", []))
-    q = " · ".join(f"{s['ticker']} {float(s['price']):,.2f} ({float(s['change_pct']):+.1f}%)" for s in data["stocks"] + second_row(data))
+    q = " · ".join(f"{s['ticker']} {float(s['price']):,.2f} ({float(s['change_pct']):+.1f}%)" for s in sorted_stocks(data["stocks"], second_row(data)))
     tops = []
     for section in data["sections"]:
         items = all_items(section)
@@ -831,7 +838,7 @@ def render_spoken(data) -> str:
     live = live_threads(data)
     for t in live:
         out.append(f"On {t['title']}: {t['status']}")
-    for s in data["stocks"]:
+    for s in sorted_stocks(data["stocks"]):
         direction = "up" if float(s["change_pct"]) >= 0 else "down"
         out.append(f"{s['name']} closed at {float(s['price']):,.2f}, {direction} {abs(float(s['change_pct'])):.1f} percent.")
     for section in data["sections"]:
@@ -999,6 +1006,9 @@ def check_writing(data):
     fu = data.get("build_followup")
     if fu and fu.get("title") and fu.get("status") not in ("done", "skipped", "no reply", "no_reply"):
         warn("build_followup status must be done, skipped or no reply")
+    for s in data.get("stocks", []) + second_row(data):
+        if not s.get("low52"):
+            warn(f"stock {s['ticker']} has no 'low52' (copy the 52-week low from the digest's STOCKS or WATCHLIST lines; leave it out only if the digest had none)")
     note_words = len((data.get("stocks_note") or "").split())
     if note_words > 30:
         warn(f"stocks_note is {note_words} words, want one sentence of at most 30 (which day's close, and why if not yesterday)")

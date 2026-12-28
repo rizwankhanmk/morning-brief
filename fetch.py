@@ -640,7 +640,8 @@ def digest(data: dict) -> str:
         out.append(f"  {w['city']}: {w['icon']} {w['high']}/{w['low']} ({w['source']})")
     out += ["", "STOCKS (most recent completed close, previous close; first three are the big row, then the second row)"]
     for s in data["stocks"] + data.get("watch_row", []) + data["indices"]:
-        out.append(f"  {s['ticker']:8} {s['currency']}{s['price']:,.2f}  {s['change']:+.2f} ({s['change_pct']:+.2f}%)  close {s['close_date']}, previous {s['prev_date']}")
+        low = f"  52w low {s['currency']}{s['low52']:,.2f} ({s.get('low52_date','')})" if s.get("low52") else "  52w low unknown"
+        out.append(f"  {s['ticker']:8} {s['currency']}{s['price']:,.2f}  {s['change']:+.2f} ({s['change_pct']:+.2f}%)  close {s['close_date']}, previous {s['prev_date']}{low}")
     w = data.get("watch") or {}
     if w.get("rows") or w.get("alerts"):
         out += ["", "WATCHLIST (close, day change, 52-week low and how far above it)"]
@@ -683,6 +684,10 @@ def main(argv):
         data["watch_row"] = fetch_quotes(SOURCES["stocks"].get("watch_row", []), failures, "stock")
     if only in (None, "watch", "stocks"):
         data["watch"] = fetch_watch(failures, watch_cache)
+        lows = {r["ticker"]: (r.get("low52"), r.get("low52_date")) for r in data["watch"].get("rows", []) if r.get("low52")}
+        for s in data["stocks"] + data.get("watch_row", []):
+            if s["ticker"] in lows:
+                s["low52"], s["low52_date"] = lows[s["ticker"]]
     if only in (None, "feeds"):
         data["feeds"] = fetch_feeds(failures)
     text = digest(data)
