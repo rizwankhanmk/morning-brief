@@ -113,7 +113,7 @@ Models and products
 
 ChatGPT's Codex Cloud now previews iPhone apps live, with no Mac needed
 Describe an app in ChatGPT on an iPhone and Codex Cloud shows a working preview beside the chat that you can play with and revise. The preview runs in a browser on a subset of SwiftUI; shipping the real app still takes a Mac with Xcode. Plus, Pro and Business users get it.
-You could: You could prototype an app idea from your AI product management module on your phone this week and put it in front of classmates.
+You could: Prototype an app idea from your AI product management module on your phone this week and put it in front of classmates.
 Source: 9to5Mac — https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/
 
 BytePlus models power DeepZero's new multi-agent tool for TikTok ad campaigns
@@ -150,4 +150,4 @@ Source: Tech in Asia — https://www.techinasia.com/news/china-submits-draft-ai-
 
 Three days left in 2026; if your AirPods Pro 3 live in your ears, check System Data before the year eats your storage.
 
-Issue 66. Built by your morning-brief agent at 7:24am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.
+Issue 66. Built by your morning-brief agent at 7:25am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.
