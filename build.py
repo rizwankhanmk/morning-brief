@@ -585,28 +585,33 @@ def render_since(data) -> str:
 
 
 def render_stocks(stocks, note, indices=None, data=None) -> str:
-    cells = []
-    width = f"{100 // max(len(stocks), 1)}%"
-    for s in stocks:
-        cur = s.get("currency", "")
+    """One row per stock, a header row naming the columns, no visible table: ticker,
+    close, change, percent. The second-row tickers follow the holdings."""
+    rows = list(stocks) + list(indices or [])
+    head = f"""
+              <tr>
+                <td style="padding:0 0 6px 0;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};">Stock</td>
+                <td align="right" style="padding:0 0 6px 0;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};">Close</td>
+                <td align="right" style="padding:0 0 6px 0;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};">Change</td>
+                <td align="right" style="padding:0 0 6px 0;font-family:{FONT};font-size:11px;line-height:1.4;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:{SOFT};">%</td>
+              </tr>"""
+    body = []
+    for s in rows:
         pct = float(s["change_pct"])
         colour = UP if pct >= 0 else DOWN
-        arrow = "&#9650;" if pct >= 0 else "&#9660;"  # ▲ ▼
-        change = f"{float(s['change']):+.2f}"
-        cells.append(
-            f"""
-            <td width="{width}" valign="top" style="padding:0 6px 0 0;">
-              <p style="margin:0 0 3px 0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{SOFT};">{esc(s['ticker'])}</p>
-              <p style="margin:0 0 3px 0;font-family:{FONT};font-size:20px;line-height:1.15;font-weight:600;letter-spacing:-0.01em;color:{INK};"><span style="font-size:11px;font-weight:500;color:{SOFT};">{esc(cur)}</span>{float(s['price']):,.2f}</p>
-              <p style="margin:0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{colour};">{arrow} {change} ({pct:+.2f}%)</p>
-            </td>"""
-        )
+        arrow = "&#9650;" if pct >= 0 else "&#9660;"
+        cur = esc(s.get("currency", ""))
+        body.append(f"""
+              <tr>
+                <td style="padding:5px 0;font-family:{FONT};font-size:15px;line-height:1.4;font-weight:600;color:{INK};">{esc(s['ticker'])}</td>
+                <td align="right" style="padding:5px 0;font-family:{FONT};font-size:15px;line-height:1.4;font-weight:600;color:{INK};white-space:nowrap;"><span style="font-size:11px;font-weight:500;color:{SOFT};">{cur}</span>{float(s['price']):,.2f}</td>
+                <td align="right" style="padding:5px 0;font-family:{FONT};font-size:14px;line-height:1.4;font-weight:500;color:{colour};white-space:nowrap;">{float(s['change']):+.2f}</td>
+                <td align="right" style="padding:5px 0;font-family:{FONT};font-size:14px;line-height:1.4;font-weight:500;color:{colour};white-space:nowrap;">{arrow} {pct:+.2f}%</td>
+              </tr>""")
     return f"""
-            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:0 0 8px 0;">
-              <tr>{''.join(cells)}
-              </tr>{render_indices(indices)}
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin:0 0 8px 0;">{head}{''.join(body)}
             </table>
-            <p style="margin:0 0 26px 0;font-family:{FONT};font-size:12px;line-height:1.5;color:#8E8E93;">{esc(note)}</p>"""
+            <p style="margin:4px 0 26px 0;font-family:{FONT};font-size:12px;line-height:1.5;color:#8E8E93;">{esc(note)}</p>"""
 
 
 def render_item(item, threads: dict) -> str:
