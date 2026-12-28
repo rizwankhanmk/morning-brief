@@ -213,7 +213,7 @@ def price_series(ticker: str, data) -> list:
     """Closes for a ticker across the archive plus today, oldest first."""
     pts = []
     for j in ARCHIVE + [data]:
-        for s in j.get("stocks", []) + j.get("indices", []):
+        for s in j.get("stocks", []) + j.get("watch_row", []) + j.get("indices", []):
             if s["ticker"] == ticker:
                 pts.append((j["date"], float(s["price"])))
     # one point per close date: consecutive equal prices are weekend repeats
@@ -236,7 +236,7 @@ def sparkline(values: list) -> str:
 def then_and_now(data) -> list:
     """[(ticker, since_date, pct)] from the oldest archived issue that has the ticker."""
     out = []
-    for s in data.get("stocks", []) + data.get("indices", []):
+    for s in data.get("stocks", []) + second_row(data):
         series = price_series(s["ticker"], data)
         if len(series) < 5:
             continue
@@ -544,20 +544,26 @@ def render_threads(live) -> str:
             </table>"""
 
 
-def render_indices(indices) -> str:
-    """A second, quieter row of the stocks table: one cell per index, nothing to wrap."""
-    if not indices:
+def second_row(data) -> list:
+    """The quieter second row of prices: watch_row (KO, ONON), or indices in older issues."""
+    return data.get("watch_row") or data.get("indices") or []
+
+
+def render_indices(row) -> str:
+    """A second, quieter row of the stocks table: one cell per ticker, free to wrap."""
+    if not row:
         return ""
-    width = f"{100 // max(len(indices), 1)}%"
+    width = f"{100 // max(len(row), 1)}%"
     cells = []
-    for s in indices:
+    for s in row:
         pct = float(s["change_pct"])
         colour = UP if pct >= 0 else DOWN
         arrow = "&#9650;" if pct >= 0 else "&#9660;"
+        cur = esc(s.get("currency", ""))
         cells.append(f"""
             <td width="{width}" valign="top" style="padding:12px 6px 0 0;">
               <p style="margin:0 0 2px 0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{SOFT};">{esc(s['ticker'])}</p>
-              <p style="margin:0;font-family:{FONT};font-size:15px;line-height:1.3;font-weight:600;color:{INK};">{float(s['price']):,.2f} <span style="font-size:12px;font-weight:500;color:{colour};white-space:nowrap;">{arrow} {pct:+.2f}%</span></p>
+              <p style="margin:0;font-family:{FONT};font-size:15px;line-height:1.3;font-weight:600;color:{INK};"><span style="font-size:11px;font-weight:500;color:{SOFT};">{cur}</span>{float(s['price']):,.2f} <span style="font-size:12px;font-weight:500;color:{colour};white-space:nowrap;">{arrow} {pct:+.2f}%</span></p>
             </td>""")
     return f"""
               <tr>{''.join(cells)}
@@ -732,8 +738,8 @@ def render_text(data, footer) -> str:
     lines.append("")
     for s in data["stocks"]:
         lines.append(f"{s['ticker']}  {s.get('currency','')}{float(s['price']):,.2f}  {float(s['change']):+.2f} ({float(s['change_pct']):+.2f}%)")
-    for s in data.get("indices", []):
-        lines.append(f"{s['ticker']}  {float(s['price']):,.2f}  {float(s['change']):+.2f} ({float(s['change_pct']):+.2f}%)")
+    for s in second_row(data):
+        lines.append(f"{s['ticker']}  {s.get('currency','')}{float(s['price']):,.2f}  {float(s['change']):+.2f} ({float(s['change_pct']):+.2f}%)")
     lines += [data.get("stocks_note", ""), ""]
     for section in data["sections"]:
         lines += [section["title"].upper(), ""]
@@ -795,7 +801,7 @@ def render_text(data, footer) -> str:
 def render_short(data) -> str:
     """Six-ish lines for a chat app."""
     w = " · ".join(f"{WEATHER_EMOJI.get(x.get('icon',''),'')} {x['city']} {int(round(float(x['high'])))}/{int(round(float(x['low'])))}" for x in data.get("weather", []))
-    q = " · ".join(f"{s['ticker']} {float(s['price']):,.2f} ({float(s['change_pct']):+.1f}%)" for s in data["stocks"] + data.get("indices", []))
+    q = " · ".join(f"{s['ticker']} {float(s['price']):,.2f} ({float(s['change_pct']):+.1f}%)" for s in data["stocks"] + second_row(data))
     tops = []
     for section in data["sections"]:
         items = all_items(section)
@@ -1184,7 +1190,7 @@ def main(path: str, previous, archive=None):
                  + render_threads(live_threads(data)).lstrip("\n")
                  + render_closed(data.get("closed", [])).lstrip("\n")
                  + render_answer(data.get("answer")).lstrip("\n") + "<p style=\"display:none;\">")
-        .replace("{{STOCKS}}", render_stocks(data["stocks"], data.get("stocks_note", ""), data.get("indices", []), data))
+        .replace("{{STOCKS}}", render_stocks(data["stocks"], data.get("stocks_note", ""), second_row(data), data))
         .replace("{{SECTIONS}}", "".join(render_section(s, threads) for s in data["sections"])
                  + render_odd(data.get("odd")) + render_try(data.get("try")) + render_call(data.get("call"))
                  + render_quiz(data.get("quiz", [])) + render_call_result(data.get("call_result"))

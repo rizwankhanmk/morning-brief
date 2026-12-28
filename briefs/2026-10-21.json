@@ -98,20 +98,14 @@
       "change_pct": -0.03
     }
   ],
-  "indices": [
+  "watch_row": [
     {
-      "ticker": "STI",
-      "name": "Straits Times Index",
-      "price": 5404.02,
-      "change": -7.98,
-      "change_pct": -0.15
-    },
-    {
-      "ticker": "S&P 500",
-      "name": "S&P 500",
-      "price": 7712.57,
-      "change": 21.84,
-      "change_pct": 0.28
+      "ticker": "KO",
+      "name": "Coca-Cola",
+      "currency": "US$",
+      "price": 93.49,
+      "change": 0.07,
+      "change_pct": 0.07
     }
   ],
   "stocks_note": "Tuesday 20 October closes in New York and on SGX; Alphabet reports on 28 October.",
