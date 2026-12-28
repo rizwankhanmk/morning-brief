@@ -293,9 +293,9 @@ def render_weather(weather) -> str:
         emoji = WEATHER_EMOJI.get(w.get("icon", "cloudy"), WEATHER_EMOJI["cloudy"])
         hi = int(round(float(w["high"])))
         lo = int(round(float(w["low"])))
-        margin = "0" if i == 0 else "22px"
+        margin = "0" if i == 0 else "18px"
         blocks.append(
-            f"""<span style="display:inline-block;vertical-align:middle;white-space:nowrap;margin-left:{margin};text-align:left;">"""
+            f"""<span style="display:inline-block;vertical-align:middle;white-space:nowrap;margin:0 0 4px {margin};text-align:left;">"""
             f"""<span style="display:inline-block;vertical-align:middle;font-size:26px;line-height:1;margin-right:7px;">{emoji}</span>"""
             f"""<span style="display:inline-block;vertical-align:middle;line-height:1.25;">"""
             f"""<span style="font-family:{FONT};font-size:11px;font-weight:500;color:{SOFT};">{esc(w['city'])}</span><br>"""
@@ -556,8 +556,8 @@ def render_indices(indices) -> str:
         arrow = "&#9650;" if pct >= 0 else "&#9660;"
         cells.append(f"""
             <td width="{width}" valign="top" style="padding:12px 6px 0 0;">
-              <p style="margin:0 0 2px 0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{SOFT};white-space:nowrap;">{esc(s['ticker'])}</p>
-              <p style="margin:0;font-family:{FONT};font-size:15px;line-height:1.3;font-weight:600;color:{INK};white-space:nowrap;">{float(s['price']):,.2f} <span style="font-size:12px;font-weight:500;color:{colour};">{arrow} {pct:+.2f}%</span></p>
+              <p style="margin:0 0 2px 0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{SOFT};">{esc(s['ticker'])}</p>
+              <p style="margin:0;font-family:{FONT};font-size:15px;line-height:1.3;font-weight:600;color:{INK};">{float(s['price']):,.2f} <span style="font-size:12px;font-weight:500;color:{colour};white-space:nowrap;">{arrow} {pct:+.2f}%</span></p>
             </td>""")
     return f"""
               <tr>{''.join(cells)}
@@ -590,9 +590,9 @@ def render_stocks(stocks, note, indices=None, data=None) -> str:
         cells.append(
             f"""
             <td width="{width}" valign="top" style="padding:0 6px 0 0;">
-              <p style="margin:0 0 3px 0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{SOFT};white-space:nowrap;">{esc(s['ticker'])}</p>
-              <p style="margin:0 0 3px 0;font-family:{FONT};font-size:23px;line-height:1.15;font-weight:600;letter-spacing:-0.01em;color:{INK};white-space:nowrap;"><span style="font-size:12px;font-weight:500;color:{SOFT};">{esc(cur)}</span>{float(s['price']):,.2f}</p>
-              <p style="margin:0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;white-space:nowrap;color:{colour};">{arrow} {change} ({pct:+.2f}%)</p>
+              <p style="margin:0 0 3px 0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{SOFT};">{esc(s['ticker'])}</p>
+              <p style="margin:0 0 3px 0;font-family:{FONT};font-size:20px;line-height:1.15;font-weight:600;letter-spacing:-0.01em;color:{INK};"><span style="font-size:11px;font-weight:500;color:{SOFT};">{esc(cur)}</span>{float(s['price']):,.2f}</p>
+              <p style="margin:0;font-family:{FONT};font-size:12px;line-height:1.4;font-weight:500;color:{colour};">{arrow} {change} ({pct:+.2f}%)</p>
             </td>"""
         )
     return f"""
