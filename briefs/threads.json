@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "threads": [
     {
       "id": "nvidia-huang",
@@ -179,8 +179,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-29",
-      "status": "Police and the CSA blame overseas attackers using AI agentic frameworks such as Artex. Mount Alvernia now confirms about 12,300 patient records exposed, Maybank says 1,160 web banking users were hit and S$227,000 taken, and cyber firms report 18-hour days.",
+      "last": "2026-12-30",
+      "status": "Police and the CSA blame overseas attackers using agentic AI frameworks. Singapore Pools is now the third-largest case, with about 494,000 users' identity data taken, and Action for AIDS faces a ransom demand over HIV test records offered for sale online.",
       "history": [
         {
           "date": "2026-12-10",
@@ -245,6 +245,10 @@
         {
           "date": "2026-12-29",
           "note": "Mount Alvernia confirms about 12,300 patient records exposed; cyber firms report 18-hour days."
+        },
+        {
+          "date": "2026-12-30",
+          "note": "Singapore Pools says about 494,000 users' data was taken; Action for AIDS gets a ransom demand; Endowus and IHH report incidents."
         }
       ]
     },
@@ -343,8 +347,8 @@
       "id": "us-cuba",
       "title": "The US and Cuba",
       "started": "2026-12-28",
-      "last": "2026-12-29",
-      "status": "US jets struck a naval shipyard in Havana on Monday over what Trump calls a drone and missile programme, which Cuba denies. Cuba has cut diplomatic ties, the UN secretary-general calls the strike illegal, and Trump says the US may go all the way.",
+      "last": "2026-12-30",
+      "status": "After US jets struck a Havana shipyard over what Trump calls a drone programme, Russia and China condemned it at an emergency Security Council meeting and Guterres called it illegal. Washington insists Cuba is a growing threat; Cuba has cut ties, and Singapore urges restraint.",
       "history": [
         {
           "date": "2026-12-28",
@@ -353,6 +357,10 @@
         {
           "date": "2026-12-29",
           "note": "US strikes a Havana naval shipyard; Cuba severs diplomatic ties."
+        },
+        {
+          "date": "2026-12-30",
+          "note": "Russia and China condemn the strike at the UN; Waltz defends it; Singapore says it opposes the use of force."
         }
       ]
     }
@@ -455,64 +463,6 @@
         }
       ],
       "retired": "2026-12-28"
-    },
-    {
-      "id": "sea-chip-curbs",
-      "title": "Chip curbs reach Southeast Asia",
-      "started": "2026-11-24",
-      "last": "2026-12-11",
-      "status": "New US curbs on remote chip access have stalled data centre builds in Malaysia and Thailand. Three men face charges over US$2.5 billion of servers for Singapore's Megaspeed, and Nvidia now plans to keep ownership of systems it supplies to overseas cloud providers.",
-      "history": [
-        {
-          "date": "2026-11-24",
-          "note": "US moves to blacklist Singapore's Megaspeed over Nvidia chip flows."
-        },
-        {
-          "date": "2026-11-25",
-          "note": "PM Wong says Singapore is working with Washington on chip export enforcement."
-        },
-        {
-          "date": "2026-11-27",
-          "note": "Nvidia pauses server shipments to Singapore, Malaysia, Thailand and Indonesia."
-        },
-        {
-          "date": "2026-11-28",
-          "note": "Singapore says reports of an Nvidia shipment halt are unconfirmed."
-        },
-        {
-          "date": "2026-12-01",
-          "note": "Gigabyte traces Blackwell servers found in Shanghai to a Malaysian buyer."
-        },
-        {
-          "date": "2026-12-02",
-          "note": "US official Helberg praises Singapore's cooperation and wants it to set the trusted AI data centre standard."
-        },
-        {
-          "date": "2026-12-03",
-          "note": "Chinese giants shift Nvidia budgets home; B300 servers hit US$3 million on China's grey market."
-        },
-        {
-          "date": "2026-12-04",
-          "note": "Nomura sees up to US$20 billion a year of Chinese chip spending moving home; RSIS says chip rules matter more than tariffs."
-        },
-        {
-          "date": "2026-12-06",
-          "note": "Wong and Anwar say curbs and tariffs make the Johor-Singapore zone more compelling; Anwar floats a joint strategy."
-        },
-        {
-          "date": "2026-12-09",
-          "note": "US charges three men with diverting US$2.5 billion of Nvidia servers to Megaspeed."
-        },
-        {
-          "date": "2026-12-10",
-          "note": "CNA finds charged man Shao Shuwei once ran Lettall Holding in Singapore; NDAA would tighten chip rules."
-        },
-        {
-          "date": "2026-12-11",
-          "note": "Data centre projects in Malaysia and Thailand pause; Huang proposes Nvidia keep ownership of overseas cloud systems."
-        }
-      ],
-      "retired": "2026-12-16"
     },
     {
       "id": "serbia-blast",

@@ -1,8 +1,8 @@
 {
-  "issues": 66,
+  "issues": 67,
   "first": "2026-10-22",
-  "stories": 980,
-  "explainers": 34,
+  "stories": 1005,
+  "explainers": 35,
   "threads_closed": 6,
   "_note": "stories and explainers counted from the issues still in the archive when stats began (older ones were pruned)",
   "quiz_scores": [],
@@ -19,5 +19,5 @@
       "status": null
     }
   ],
-  "last": "2026-12-29"
+  "last": "2026-12-30"
 }

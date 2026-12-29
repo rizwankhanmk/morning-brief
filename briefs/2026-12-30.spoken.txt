@@ -1,0 +1,35 @@
+Good morning. This is your brief for Wednesday, 30 December 2026.
+
+Weather: Singapore 28 and 24 degrees with rain; Navi Mumbai 33 and 22 degrees with sun.
+
+A hacker has walked off with code for two of Google's Gemini models, Singapore Pools becomes the third-largest case in the breach run at about 494,000 users, and the Havana strike drew a chorus of condemnation at the UN.
+
+Today, Apple and Epic owe a judge 50 disputed App Store documents, the US chip export bill is expected to become law on Saturday, and Malaysia's digital arrival card is required from Friday.
+
+On Singapore's run of data breaches: Police and the CSA blame overseas attackers using agentic AI frameworks. Singapore Pools is now the third-largest case, with about 494,000 users' identity data taken, and Action for AIDS faces a ransom demand over HIV test records offered for sale online.
+
+On The US and Cuba: After US jets struck a Havana shipyard over what Trump calls a drone programme, Russia and China condemned it at an emergency Security Council meeting and Guterres called it illegal. Washington insists Cuba is a growing threat; Cuba has cut ties, and Singapore urges restraint.
+
+On Nvidia after Huang's return: Trump now says he will neither sign nor veto the unanimous chip export act, calling it misguided, so it becomes law after ten days. It bans Blackwell sales to China, requires location checks on exported AI chips and presses allies to stop servicing Chinese chip tools.
+
+Apple closed at 343.40, down 0.1 percent.
+
+Alphabet closed at 285.55, down 1.6 percent.
+
+DBS Group closed at 62.17, up 1.4 percent.
+
+In Apple: Reports point to three iPhones in early 2027, including a two-camera Air 2. Nous Research puts its open-source Hermes Agent on the iPhone with a free app. Apple and Epic must give a judge 50 disputed App Store documents by 30 December.
+
+In Singapore: About 494,000 Singapore Pools users' ID details taken from its sign-up system. A hacker offers 16,853 Action for AIDS test bookings for US$2,000 and demands ransom. Jeffrey Siow will deliver Budget 2027 on 12 February, the first second minister since 2007.
+
+In India: CBI charges 23 over Gain Bitcoin, which took 1.59 lakh Bitcoins through a Singapore firm. Police research bureau drafts a protest manual from 388 agitations, money trail included. India says Hasina wants to go home as clashes over her return kill 17.
+
+In World: A Brisbane writer with eight prizes in his debut year is accused of using AI. Guterres calls the Havana strike illegal as Russia and China condemn it at the UN. 5,735 people died trying to reach Spain this year, most on the Atlantic route.
+
+Today's explainer, Why export controls struggle to reach open-weight AI models. An open-weight model is one whose trained parameters, the billions of numbers that make it work, are published for anyone to download. Meta's Llama and most of DeepSeek's and Alibaba's Qwen models are released this way. Once the file is online, anyone with enough hardware can run it, fine-tune it or build a product on it, and nobody checks a licence at the door. Export controls were designed for things that cross borders in boxes: a customs officer can stop a chip. That is why Washington's rules have aimed at GPUs and the machines that make them. The chip bill expected to become law on Saturday reaches further, and the South China Morning Post reports it takes aim at China's open-weight models, with analysts estimating it could widen the US lead by up to nine months. The catch is that weights already published cannot be recalled, and new Chinese releases are posted by Chinese labs, outside American law. What a law can touch is everything around them: the chips used to train the next version, the clouds that serve it, and the companies allowed to build on it. What to take from it: in AI governance the lever is rarely the model itself. It is the compute, the hosting and the buyers.
+
+In AI worldwide: A hacker steals code for two Gemini 4 models using an employee credential. Anthropic pulls a hidden Claude Desktop test that ran 153 queries on users' PCs. Samsung gives staff its own AI agent, SPICA, three years after ChatGPT leaks.
+
+If Johor is on your New Year plan, file the arrival card the night before; the checkpoint queue is a bad place to meet a new app.
+
+That's the brief. Links are in the email.

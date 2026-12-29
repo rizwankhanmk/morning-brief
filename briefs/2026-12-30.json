@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-30",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 28,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "sun",
+      "high": 33,
+      "low": 22
+    }
+  ],
+  "lede": "A hacker has walked off with code for two of Google's Gemini models, Singapore Pools becomes the third-largest case in the breach run at about 494,000 users, and the Havana strike drew a chorus of condemnation at the UN.",
+  "subject_tail": "494,000 Singapore Pools users exposed, and Gemini's code is stolen",
+  "today": "Apple and Epic owe a judge 50 disputed App Store documents, the US chip export bill is expected to become law on Saturday, and Malaysia's digital arrival card is required from Friday.",
+  "number": {
+    "value": "494,000",
+    "label": "Singapore Pools users exposed",
+    "bar": 2,
+    "text": "third-largest in this month's breach run, after Changi's 1.7 million and NHG's 1.1 million; bar out of 1.7 million"
+  },
+  "quote": {
+    "text": "We will not tolerate an offensive military capability right off our shores.",
+    "who": "Mike Waltz, US ambassador to the UN",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+  },
+  "person": {
+    "name": "Zhang Jianzhong",
+    "role": "founder and chief executive of Moore Threads",
+    "line": "A former Nvidia global vice-president who ran its China business, he left in 2020 to found Moore Threads in Beijing. This week he unveiled the S6000 chip and a 256-chip supernode, and put China's computing gap with the US at seven to one.",
+    "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system",
+    "source": "South China Morning Post"
+  },
+  "odd": {
+    "headline": "An 11-year-old born in the US is enthroned as Mongolia's top Buddhist leader",
+    "text": "The boy, identified only as A. Altannar, became the 10th Bogd at Ulaanbaatar's Gandan monastery, a choice the Dalai Lama made in 2016 and revealed in 2023. His parents first refused it out of fear. He promised to devote himself to his studies; Beijing told Mongolia to resist interference.",
+    "source": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"
+  },
+  "threads": [
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "started": "2026-11-24",
+      "last": "2026-12-29",
+      "status": "Trump now says he will neither sign nor veto the unanimous chip export act, calling it misguided, so it becomes law after ten days. It bans Blackwell sales to China, requires location checks on exported AI chips and presses allies to stop servicing Chinese chip tools."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2026-12-27",
+      "status": "Eisenkot's government has made its biggest move on Hezbollah yet, striking its military chief Bilal Abu Issa south of Beirut, the first strike near the capital since June's ceasefire. He has met Trump, and his minority government still leans on Arab-led parties."
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2026-12-30",
+      "status": "Police and the CSA blame overseas attackers using agentic AI frameworks. Singapore Pools is now the third-largest case, with about 494,000 users' identity data taken, and Action for AIDS faces a ransom demand over HIV test records offered for sale online."
+    },
+    {
+      "id": "asansol-mine",
+      "title": "Bengal's Chinakuri mine blast",
+      "started": "2026-12-16",
+      "last": "2026-12-26",
+      "status": "All 10 accused in the 13 December Chinakuri blast are in custody, and the toll stands at 42 by the state's count. A parliamentary panel now says vacancies at the mine safety regulator have cut inspections, which fell about 16 per cent in 2025."
+    },
+    {
+      "id": "megaspeed-probe",
+      "title": "Singapore's Megaspeed probe",
+      "started": "2026-12-19",
+      "last": "2026-12-29",
+      "status": "Megaspeed faces two charges of conspiring to transfer 576 Nvidia servers worth US$161.8 million that were benefits of crime, and returns to court on 22 February. Seven companies and five people are now charged, and an inspector is examining Megaspeed and three related firms."
+    },
+    {
+      "id": "cte-bus-rampage",
+      "title": "Singapore's bus rampage",
+      "started": "2026-12-24",
+      "last": "2026-12-26",
+      "status": "Police say officers judged no one else was at risk before shooting the driver, who had a history of mental illness, after a chase that damaged 45 vehicles and injured 21. The shooting is under investigation, and experts want the two-hour response reviewed."
+    },
+    {
+      "id": "us-cuba",
+      "title": "The US and Cuba",
+      "started": "2026-12-28",
+      "last": "2026-12-30",
+      "status": "After US jets struck a Havana shipyard over what Trump calls a drone programme, Russia and China condemned it at an emergency Security Council meeting and Guterres called it illegal. Washington insists Cuba is a growing threat; Cuba has cut ties, and Singapore urges restraint."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 343.4,
+      "change": -0.36,
+      "change_pct": -0.1,
+      "low52": 246.63
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 285.55,
+      "change": -4.61,
+      "change_pct": -1.59,
+      "low52": 262.57
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 62.17,
+      "change": 0.86,
+      "change_pct": 1.4,
+      "low52": 54.31
+    }
+  ],
+  "watch_row": [
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola",
+      "currency": "US$",
+      "price": 94.7,
+      "change": -0.16,
+      "change_pct": -0.17,
+      "low52": 67.54
+    },
+    {
+      "ticker": "ONON",
+      "name": "On Holding",
+      "currency": "US$",
+      "price": 28.49,
+      "change": -0.19,
+      "change_pct": -0.66,
+      "low52": 26.37
+    }
+  ],
+  "stocks_note": "Tuesday 29 December's closes in New York and on SGX; Alphabet slipped 1.6 per cent after Google disclosed the theft of Gemini code.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY",
+    "stock KO: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock ONON: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch KO: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch ONON history: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch ONON: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch MSFT: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch JNJ: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch PG: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch V: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch BRK-B: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY",
+    "feed apple_official https://www.apple.com/newsroom/rss-feed.rss: reachable but nothing in the last 72h",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h",
+    "feed ai_singapore https://www.businesstimes.com.sg/rss/technology: reachable but nothing in the last 48h"
+  ],
+  "issue": 67,
+  "signoff": "If Johor is on your New Year plan, file the arrival card the night before; the checkpoint queue is a bad place to meet a new app.",
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's Newsroom has posted nothing in three days. An offer Apple set out in September still covers Christmas gifts: a new iPhone, iPad or Mac bought from Apple or an authorised reseller comes with three free months of Apple One, claimable within three months of setup by new or qualifying returning subscribers. It renews automatically, from US$21.95 a month.",
+        "source": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "Reports point to three iPhones in early 2027, including a two-camera Air 2",
+              "summary": "9to5Mac's roundup of reports says the base iPhone 18, missing from September's event, should arrive around February or March with an A20 chip and longer battery life, beside a cheaper 18e that keeps a 60Hz screen. The iPhone Air 2 is said to add a second rear camera and more battery. Pro and Duo models follow in autumn.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/29/three-new-iphones-will-launch-early-next-year-heres-whats-coming/"
+            },
+            {
+              "headline": "Nous Research puts its open-source Hermes Agent on the iPhone with a free app",
+              "summary": "Hermes Mobile, in TestFlight since late October, lets people steer a self-hosted Hermes Agent from an iPhone or iPad: watch running tasks, approve tool calls and pick up desktop sessions. The agent turns finished tasks into reusable skills it refines over time. The app is free, but US in-app credits cost up to 60 per cent more than buying direct.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+              "why": "You could run Hermes on a spare laptop this weekend and steer it from your phone; it is a cheap way to learn agent product design."
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "Apple and Epic must give a judge 50 disputed App Store documents by 30 December",
+              "summary": "A magistrate judge will read them privately to decide whether Apple wrongly withheld evidence in the fight over its proposed 15 per cent fee on web purchases linked from apps. Epic says at least 390 of the 3,808 documents it examined, just over 10 per cent, should have been shared; Apple's expert puts the figure at 2.74 per cent.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/"
+            },
+            {
+              "headline": "HomeView's one-cable Ethernet wall mount goes on sale in the US on 15 January",
+              "summary": "Schneider Electric, which built the mount with Apple, now lists the launch date. One Power over Ethernet cable carries 20W and a wired network link, so a wall-mounted HomeView needs neither a nearby socket nor Wi-Fi. Apple already lists it online at US$129.95 with no ship date; the wall version of the display comes without a mount.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "About 494,000 Singapore Pools users' ID details taken from its sign-up system",
+          "summary": "The betting operator says names, identification numbers, addresses, birth dates and nationalities, plus about 500 supporting documents, were accessed in the module that checks identities at branches or by video call; Singpass users are unaffected. It found the intrusion on 26 December and contained it that night, and says betting accounts and balances were untouched.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356",
+          "thread": "sg-data-breaches"
+        },
+        {
+          "headline": "A hacker offers 16,853 Action for AIDS test bookings for US$2,000 and demands ransom",
+          "summary": "The HIV charity got an anonymous ransom e-mail on 28 December about its anonymous testing booking system. A dark web post claims e-mails, phone numbers, test results and sexual history from July 2024 onward, including 132 positive results. AfA has told the police, MOH and the Communicable Diseases Agency and is checking whether the claim is real.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online",
+          "thread": "sg-data-breaches",
+          "confidence": "unverified"
+        },
+        {
+          "headline": "Jeffrey Siow will deliver Budget 2027 on 12 February, the first second minister since 2007",
+          "summary": "PM Lawrence Wong, who is also finance minister, hands the speech to his 48-year-old second finance minister, who entered politics in May 2025 and also runs transport. Tharman Shanmugaratnam last did it in 2007, and Tony Tan in 1983. Analysts read the choice as Wong testing younger ministers in bigger roles.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/second-finance-minister-jeffrey-siow-to-deliver-budget-2027-speech-on-feb-12"
+        },
+        {
+          "headline": "Singapore says it opposes the use of force after the US strikes Havana",
+          "summary": "The foreign ministry said it was deeply concerned by Monday's strikes and opposes the threat or use of force against any state outside international law and the UN Charter, urging restraint and dialogue. No Singaporeans are e-registered in Cuba. Washington calls the attack a one-off, while Trump says the US may go all the way.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/cuba-mfa-us-strike-travel-advisory-6741176",
+          "thread": "us-cuba"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Three stories from the day",
+      "items": [
+        {
+          "headline": "CBI charges 23 over Gain Bitcoin, which took 1.59 lakh Bitcoins through a Singapore firm",
+          "summary": "Investors paid about 159,660 Bitcoins into the wallets examined while only about 36,334 were mined; some 80,103 were never returned, worth over ₹36,000 crore at Monday's prices. The scheme, run by the Bhardwaj brothers through Singapore-registered Variabletech and promising 10 per cent a month, stopped paying in 2017 and collapsed by early 2018.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/cbi-files-chargesheets-against-23-accused-in-gain-bitcoin-cases-involving-over-159-lakh-bitcoins/article71869184.ece"
+        },
+        {
+          "headline": "Police research bureau drafts a protest manual from 388 agitations, money trail included",
+          "summary": "The Bureau of Police Research and Development wrote the procedure a year after Amit Shah asked for a study of protests since 1974, their causes and their backers. Financial agencies helped trace funding, which a source calls a first for such a review. The draft went back for rework after a Cockroach Janta Party sit-in at Jantar Mantar.",
+          "source": "Indian Express",
+          "url": "https://indianexpress.com/article/india/money-trail-in-focus-police-research-body-readies-sop-to-tackle-orchestrated-protests-11026261/",
+          "confidence": "single-source"
+        },
+        {
+          "headline": "India says Hasina wants to go home as clashes over her return kill 17",
+          "summary": "A day after Dhaka blocked the ousted prime minister at the Benapole border, which New Delhi helped her reach, India's foreign ministry said she wants to return of her own free will. Hasina faces a death sentence passed in absentia. Violence has hit all 64 districts of Bangladesh, with at least 17 dead and over 200 arrested.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Three stories from the day",
+      "items": [
+        {
+          "headline": "A Brisbane writer with eight prizes in his debut year is accused of using AI",
+          "summary": "Kailum Graves had published nothing before 2026, then won at least eight awards, including the A$15,000 Furphy prize for The Magpies Have Unionised. Anonymous evidence sent to prizes in November ran his work through detectors such as Pangram, which scored that story 100 per cent likely AI. He denies it; the Furphy committee is reviewing.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+          "lead": true,
+          "confidence": "contested",
+          "counter": "Graves denies using generative AI, and detector scores alone are not proof of how a text was written."
+        },
+        {
+          "headline": "Guterres calls the Havana strike illegal as Russia and China condemn it at the UN",
+          "summary": "At an emergency Security Council meeting Russia called the strike on a Havana shipyard unprovoked and unlawful, and China backed Cuba's right to defend itself. US envoy Mike Waltz said Cuba was building one-way attack drones off Florida but offered no new evidence; Cuba's envoy called the charge slanderous and false.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "thread": "us-cuba",
+          "confidence": "contested",
+          "counter": "Washington says the strike was a limited act of defence against a growing military threat near its coast."
+        },
+        {
+          "headline": "5,735 people died trying to reach Spain this year, most on the Atlantic route",
+          "summary": "The group Caminando Fronteras counted deaths up to 15 December. Nearly 3,900 died on the crossing to the Canary Islands, 2,700 of them after leaving The Gambia, against 160 such deaths in 2025. Atlantic arrivals in the Canaries reached 29,081 by November, up from 16,807, and tiny El Hierro declared an emergency.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "Why export controls struggle to reach open-weight AI models",
+        "summary": "An open-weight model is one whose trained parameters, the billions of numbers that make it work, are published for anyone to download. Meta's Llama and most of DeepSeek's and Alibaba's Qwen models are released this way. Once the file is online, anyone with enough hardware can run it, fine-tune it or build a product on it, and nobody checks a licence at the door.\nExport controls were designed for things that cross borders in boxes: a customs officer can stop a chip. That is why Washington's rules have aimed at GPUs and the machines that make them. The chip bill expected to become law on Saturday reaches further, and the South China Morning Post reports it takes aim at China's open-weight models, with analysts estimating it could widen the US lead by up to nine months.\nThe catch is that weights already published cannot be recalled, and new Chinese releases are posted by Chinese labs, outside American law. What a law can touch is everything around them: the chips used to train the next version, the clouds that serve it, and the companies allowed to build on it.\nWhat to take from it: in AI governance the lever is rarely the model itself. It is the compute, the hosting and the buyers.",
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "CNA's experts say the agentic attack kits Singapore named, ARTEX, CyberStrikeAI and Cairn, mostly automate old tricks such as default passwords and unpatched systems, and never tire of failed attempts. Separately, they call Maybank's S$227,000 loss very unusual: it may point at the bank's web platform rather than tricked customers, though stolen credentials are not ruled out.",
+        "sources": [
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/agentic-offensive-frameworks-ai-hack-cyberattack-6740691"
+          },
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-risks-beyond-typical-scams-experts-6741351"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "A hacker steals code for two Gemini 4 models using an employee credential",
+              "summary": "Google says an intruder exploited a flaw involving a staff credential to enter a cloud testing environment and take code for Gemini 4 Hydrogen and Gemini 4 Carbon last Thursday and Friday. Experts call it the first disclosed theft of AI technology from a major Silicon Valley firm. Google has not said how much was taken.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
+              "lead": true
+            },
+            {
+              "headline": "Anthropic pulls a hidden Claude Desktop test that ran 153 queries on users' PCs",
+              "summary": "The undisclosed Umber Finch module, found by Chinese developer WildVariable, ran from 15 to 27 December on under 10 per cent of accounts as a test against resold fake accounts. Anthropic says it never read chats or documents, admits the code was broader than the test needed, and is deleting what it collected.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+              "why": "You could make this your AI governance case study: a reasonable goal, a rollout with no notice, and a public climbdown in two weeks."
+            },
+            {
+              "headline": "Samsung gives staff its own AI agent, SPICA, three years after ChatGPT leaks",
+              "summary": "Samsung's Device Experience division began rolling out SPICA on 1 December to book meeting rooms and file expenses, after staff pasted chip code and test data into ChatGPT in 2023. It is weighing an expansion to the chip division. Outside AI tools returned in June, but only for staff who passed security training.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/samsung-rolls-inhouse-ai-agent-chatgpt-leaks",
+              "confidence": "single-source"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "Ant Group's robot spin-off Robbyant raises 6 billion yuan in its first round",
+              "summary": "The Shanghai embodied AI firm closed US$896.2 million from more than 20 investors, reportedly including China Telecom's AI fund, Apple supplier Lens Technology and the Beijing Robotics Fund, with Ant still taking part. The money goes to its embodied foundation models and to getting them into commercial use as China's robot boom draws capital.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3379636/ant-groups-embodied-ai-spin-robbyant-raises-us8962-million-maiden-funding-round"
+            },
+            {
+              "headline": "Tipsy Chat doubles to a US$1 billion valuation months after Apple pulled it",
+              "summary": "The Chinese AI companion app, where users pay to unlock stories and characters, raised about US$30 million led by 5Y Capital with Makers Fund, according to Bloomberg. Apple removed it from the US App Store in October over sexual content; it lives on Android and the web, and third-quarter spending averaged over US$12.4 million a month.",
+              "source": "Tech in Asia",
+              "url": "https://www.techinasia.com/news/chinese-ai-companion-tipsy-chat-doubled-valuation-1b",
+              "confidence": "single-source"
+            },
+            {
+              "headline": "Shares in chip designer Alkaidsemi close 94 per cent up on their Hong Kong debut",
+              "summary": "The fabless mainland designer opened at exactly double its HK$26.40 offer price and closed at HK$51.30 on Tuesday, as retail investors chased semiconductor names. Battery electrolyte maker Kunlun New Energy, listing the same day, went the other way and ended 15.8 per cent below its HK$9.03 offer price.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/business/markets/article/3379611/chip-designer-alkaidsemi-doubles-hong-kong-debut-kunlun-new-energy-reverses-gains"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "China trails US computing power seven to one, says Moore Threads as it unveils S6000",
+              "summary": "At its Beijing developer conference Moore Threads showed the domestically made MTT S6000, with triple its predecessor's AI computing power, and a 256-chip supernode meant to train 10-trillion-parameter models. Two S6000s share a module in its new server, which it says trains large models five times faster than the last generation.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-war/article/3379696/moore-threads-targets-us-china-computing-gap-new-256-chip-ai-system"
+            },
+            {
+              "headline": "Sony quietly let itself train AI on PlayStation users' data from September",
+              "summary": "A privacy update effective 29 September lets Sony use personal information from PlayStation accounts to develop and train AI models, but users were only e-mailed about it around 26 December. The data includes names, e-mail and home addresses, birth dates and billing details, and Sony offers no clear way to opt out.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
