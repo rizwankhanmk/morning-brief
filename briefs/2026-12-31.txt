@@ -1,0 +1,158 @@
+MORNING BRIEF, Thursday, 31 December 2026
+
+🌧️ Singapore: 29° / 24°
+☀️ Navi Mumbai: 34° / 23°
+
+A free app now plays a MacBook like an accordion and Xpeng's founder says robots will soon out-earn his cars, while regulators explain how an attacker walked past Maybank's second factor on the last day of 2026.
+Today: SGX trades a half day for New Year's Eve and Wall Street has its last session of 2026, while the Russia-Ukraine truce holds until Friday evening and Maybank's web banking stays offline.
+246,000 people whose Healthier SG screening data was taken  ▇▇▁▁▁▁▁  out of the 1.1 million in NHG Health's breached system; the bar's scale is that 1.1 million
+“All he actually wants is to inflict pain on Ukraine and Ukrainians.”  Volodymyr Zelensky, Ukraine's president, BBC News
+Behind the story: He Xiaopeng, founder and chief executive of Xpeng. A computer science graduate of South China University of Technology, he co-founded the mobile browser maker UCWeb, sold it to Alibaba in 2014 and went on to lead Xpeng. This week he said its IRON humanoid robots will out-earn its cars within four years.
+
+STILL DEVELOPING
+Israel's next government (day 26): Eisenkot's government is widening strikes on Hezbollah: after killing its military chief south of Beirut, an Israeli drone hit a bus in Tripoli, the first attack in northern Lebanon since June's ceasefire. Lebanon's army says the bus carried no weapons.
+Singapore's run of data breaches (day 22): MAS and CSA say two flaws in Maybank's own web banking let an attacker start transfers and skip the second factor. NHG Health now says 246,000 people's Healthier SG screening data was taken, and the police, Thomson Medical and NTUC Health have reported breaches too.
+Singapore's Megaspeed probe (day 13): Megaspeed faces two charges over 576 Nvidia servers worth US$161.8 million and returns to court on 22 February. Indonesia, where the US blacklisted Megaspeed's unit, now insists Nvidia chips in its data centres stay there and is drafting rules for such hardware.
+
+WHATEVER HAPPENED TO
+Bengal's Chinakuri mine blast: Five quiet days since the last report. The state's toll stands at 42 and Al Jazeera's at 50; all 10 accused, including the operator's director and general manager, are in custody, and a parliamentary panel blames unfilled inspector posts at the mine safety regulator for falling inspections.
+
+AAPL  US$339.98  -3.42 (-1.00%)  52w low US$246.63
+GOOGL  US$282.05  -3.50 (-1.23%)  52w low US$262.57
+KO  US$94.11  -0.59 (-0.62%)  52w low US$67.54
+ONON  US$28.42  -0.07 (-0.25%)  52w low US$26.37
+DBS  S$61.72  -0.45 (-0.72%)  52w low S$54.31
+Wednesday 30 December closes in New York and on SGX, read from Yahoo after the price feeds failed; all five slipped, Alphabet most.
+
+APPLE
+
+From Apple
+Apple's Newsroom has been quiet for three days. In a support document published on Tuesday, Apple said new Apple Accounts created in California from 29 December must confirm the holder is 18 or older to get 18+ apps, children under 13 need a parent-managed Child Account, and age ranges go to developers who ask under local law, with no opt-out.
+Sources: 9to5Mac https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/
+
+9to5Mac
+
+US agencies want P-256 phased out, and iMessage signs every message with it
+The NSA and four other agencies named algorithms to retire faster after recent AI advances, including the P-256 and Ed25519 curves. iMessage's PQ3 mixes P-256 with post-quantum keys for encryption, but signs each message with ECDSA on P-256 alone. NIST stops approving that for new signatures after 2027; nothing suggests iMessage is broken.
+Source: 9to5Mac — https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/
+
+Brazil's new law makes Apple TV carry 2 per cent local shows from 2027
+Lula signed a law requiring streaming services to reserve part of their Brazilian catalogue for local productions, starting at 2 per cent in December 2027 and rising to 10 per cent by 2032, half of it independent. Platforms must also promote local titles and pay a revenue levy of up to 3 per cent. Brazil is Apple TV's second-largest market.
+Source: 9to5Mac — https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/
+
+MacRumors
+
+A free app turns a MacBook's hidden lid sensor into accordion bellows
+Lidcordion, by developer Nithin Aruswamy, reads the lid angle sensor Apple added in 2019 about 120 times a second, so opening and closing the lid works the bellows while one hand plays the keys. Faster movement means louder notes. It is open source, needs macOS Sonoma, and has a duet mode for a second person on the lid.
+Source: MacRumors — https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/
+
+A leaker says the titanium iPhone 20 Pro may be slightly smaller than the 18
+Weibo leaker Fixed Focus Digital says a titanium special edition of next year's 20th-anniversary Pro feels unbeatable in the hand and is slightly smaller than the aluminium iPhone 18. Korean outlets report four Pro models for 2027, two with glass curving round every edge. Apple is expected to unveil them in September 2027.
+Source: MacRumors — https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/  [Single source]
+
+SINGAPORE
+
+Two flaws let an attacker skip Maybank's second factor and move S$227,000, regulators say
+MAS and CSA say a weakness in Maybank's own web banking app let an attacker start transactions, and a second let them bypass the second-factor check. About 1,160 customers saw unauthorised activity and 138 lost S$227,000, since reimbursed. Other major banks found no similar holes; Maybank stays offline while its systems are retested.
+Source: Straits Times — https://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa  [Part of: Singapore's run of data breaches]
+
+A vendor's misconfiguration exposes over 200 people's data in two police e-services
+Police say the driver records service EDDIES and the suspicious transaction platform SONAR were accessed on several days between October and 26 December, exposing names, NRIC numbers, birth dates and licence suspensions. A vendor's misconfiguration let it happen. Separately, NHG Health says 246,000 people's Healthier SG screening results were among its stolen records.
+Source: CNA — https://www.channelnewsasia.com/singapore/spf-e-services-cybersecurity-incident-personal-information-6743491  [Part of: Singapore's run of data breaches]
+
+The bus rampage driver held a valid licence that rests on declared medical history
+LTA says Nalangkilli Nagarajan, 40, who injured 21 people on 23 December before police shot him, held a valid bus driver's vocational licence. Applicants must declare past mental illness and be certified fit by a doctor, and the licence lasts three years. LTA would not say when his was last renewed.
+Source: Straits Times — https://www.straitstimes.com/singapore/courts-crime/bus-rampage-in-singapore-driver-had-valid-vocational-licence-says-lta  [Part of: Singapore's bus rampage]
+
+Household electricity bills rise 7.3 per cent from January as gas prices bite
+SP Group says the household tariff rises 2.09 cents per kWh before GST for January to March, about S$7.86 more a month for a four-room flat. The quarter's price follows gas costs from 1 October to 15 December, pushed up by Middle East tensions. Household gas tariffs rise 4.1 per cent over the same period.
+Source: CNA — https://www.channelnewsasia.com/singapore/electricity-gas-tariff-q1-2027-jan-march-6742426
+
+INDIA
+
+Delimitation Commission formed under ex-judge Satish Chandra Sharma to add 50 per cent more seats
+The law ministry set up the commission on Wednesday with a two-year term to redraw Lok Sabha and Assembly seats, a step towards one-third reservation for women. The first round raises every state's seats by 50 per cent, under a Lok Sabha cap lifted to 850, while each state's share stays frozen until 2051.
+Source: The Hindu — https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece
+
+Snow and avalanches kill at least 23 across Kashmir, Ladakh and Himachal in a week
+Over 120cm of snow fell on Sonamarg in a weekend, setting off 13 avalanches; five people died there and three in Gurez. At Minamarg in Drass, rescuers still pulled survivors out more than 48 hours after repeated slides, and a helicopter reached cut-off areas. Five forest labourers are missing after an avalanche in Chamba.
+Source: Indian Express — https://indianexpress.com/article/india/jammu-kashmir-himachal-pradesh-snowfall-deaths-sonamarg-avalanche-roads-blocked-11025719/
+
+Punjab's year-long drive against gangsters ends 2026 with nearly 90,000 arrests
+Punjab Police say the campaign, launched in January, carried out more than 1.67 lakh raids and recovered 1,584 weapons, 4,836 cartridges, 500 magazines and 21 hand grenades. Officials had counted 80,458 people held by late October. The drive comes as the state heads towards its 2027 Assembly election.
+Source: NDTV — https://www.ndtv.com/india-news/in-punjab-police-drive-against-gangsters-nearly-90-000-arrests-in-2026-12532401  [Unverified]
+
+WORLD
+
+Russia and Ukraine begin a second 48-hour truce as 1,400 prisoners are swapped
+The ceasefire began at 23:00 Kyiv time on Wednesday and runs until the evening of 1 January, after a Ukrainian drone strike killed 18 in Russia's Kursk region and a Russian attack cut power in Kyiv. Putin and Trump discussed talks in Abu Dhabi in January; Zelensky says Putin only wants to inflict pain.
+Source: BBC News — https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo
+
+An Israeli drone hits a bus in Tripoli, its first strike in northern Lebanon since June
+Israel says it targeted a Hezbollah weapons shipment from Syria; its three missiles missed the Syrian-registered bus itself and nobody was hurt. Lebanon's army says it found no weapons on board and detained two Syrians who fled just before the strike. It follows last week's killing of Hezbollah's military chief south of Beirut.
+Counter-view: Lebanon's army says an initial on-site search found no weapons or ammunition on the bus.
+Source: Al Jazeera — https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june  [Contested; Part of: Israel's next government]
+
+Cuba's president vows never to surrender as ten UN experts call the strike aggression
+Miguel Díaz-Canel called the bombing of a Havana shipyard ridiculous and said the drones Washington cites are mostly commercial models that threaten no one. Germany and UN officials added criticism, ten independent UN experts called it a flagrant breach of the UN charter, and Putin phoned both Díaz-Canel and Trump.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike  [Part of: The US and Cuba]
+
+EXPLAINER
+
+Why a second factor can be skipped without being cracked
+Two-factor authentication asks for something you know, such as a password, and something you have, such as a phone that receives a code or approves a prompt. The idea is that a thief needs both. But the second factor only protects the requests the software actually checks it against.
+In Maybank's case, MAS and CSA say an attacker first exploited a weakness in how the bank's web app handled authentication, then a second weakness let transfer requests through without the second-factor step at all. Nobody had to steal a phone or guess a code. The lock was fine; the door next to it was open.
+This is a design and testing problem more than a customer one. A banking flow has many steps, and each request the server receives must prove the step before it really happened. If one endpoint takes the app's word for it, an attacker who talks to the server directly can skip ahead. Automated attack kits are good at finding these gaps because they try every route and never get bored.
+What to take from it: a security feature is only as strong as the places it is enforced. The useful question for a product team is not whether it has two-factor authentication, but which requests refuse to run without it.
+Sources: Straits Times https://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa; Business Times https://www.businesstimes.com.sg/startups-tech/technology/maybank-singapore-pools-what-you-need-know-about-cyberattacks-hitting-city-state
+
+AI IN SINGAPORE
+
+Business Times' running list of the month's attacks, which officials link to AI-driven tools, now runs from Singapore Pools and Action for AIDS to Thomson Medical and NTUC Health, with regulators promising AI-assisted security testing at banks. On jobs, Vulcan Post's reading of MOM data counts almost 2,000 IT positions lost between January and September, after a worse 2025.
+Sources: Business Times https://www.businesstimes.com.sg/startups-tech/technology/maybank-singapore-pools-what-you-need-know-about-cyberattacks-hitting-city-state; Vulcan Post https://vulcanpost.com/914976/more-than-14000-jobs-vanished-in-singapore-in-2026/
+
+AI WORLDWIDE
+
+Models and products
+
+Xpeng's founder expects humanoid robots to out-earn its cars within four years
+He Xiaopeng told TechCrunch that robots will become Xpeng's most profitable business in three to four years, with mass production of its IRON humanoid starting in January. He says 75 per cent of its car technology, from navigation to in-house AI chips, carries over, though full autonomy without remote control is still unsolved.
+Counter-view: Humanoid robots earn little anywhere today, and rivals such as Unitree and AgiBot are already shipping.
+Source: TechCrunch — https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/
+
+Alibaba trains part of its Qwen-Audio-4 speech models on its own Zhenwu chip
+Alibaba released Qwen-Audio-4 on Wednesday in three versions: Live for real-time conversation, a text-to-speech model and a speech recogniser. Part of the post-training ran on Pingtouge's in-house Zhenwu AI chip rather than only bought hardware. It follows November's Qwen4-Max, which Alibaba says has 2.4 trillion parameters and a one-million-token context.
+Source: Tech in Asia — https://www.techinasia.com/news/alibaba-debuts-qwenaudio4-speech-ai-inhouse-chip  [Single source]
+
+Meta's AI chief apologises after a recording has him call humans stupid, with a slur
+The New York Times obtained a recording of Alexandr Wang telling founders at a Greenoaks event that AI would obviously beat people at building businesses, using a slur, and calling Llama 4 a bad model. Wang, 29, says the remarks explored provocative scenarios and were taken out of context, and apologised for the language.
+Source: The Verge — https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
+
+Money
+
+Huawei passes 1 trillion yuan in revenue and will cut non-core units to fund AI
+In his New Year letter, rotating chairman Eric Xu said Huawei hit a record of about US$150 billion in 2026 sales and will put its limited resources into AI factories and computing infrastructure in 2027, scaling back or leaving some non-core businesses. He called 2027 critical and braced for growing supply chain risks.
+Source: South China Morning Post — https://www.scmp.com/tech/article/3379754/annual-letter-huawei-vows-bet-big-ai-computing-infrastructure-next-year
+
+Oracle borrows nearly US$16 billion to buy OpenAI's own custom chips
+People familiar with the deal say Oracle has arranged close to US$16 billion in loans to buy data centre chips designed by OpenAI, the first financing of its kind for OpenAI's silicon. It fits a wider move by cloud giants towards custom chips, which one industry forecast says could outsell GPUs in 2027.
+Source: Tech in Asia — https://www.techinasia.com/news/oracle-lines-16b-financing-openai-chips-sources  [Single source]
+
+Samsung heads for its worst quarter since 2000 as AI memory doubts grow
+Samsung fell more than 2 per cent in Seoul on Wednesday, leaving it down 34 per cent for the quarter, and SK hynix lost over 3 per cent as the Kospi headed for its worst quarter since 2000. Analysts have cut 2027 and 2028 forecasts for both, citing falling chip prices, new capacity and slower AI building.
+Source: Tech in Asia — https://www.techinasia.com/news/samsung-sk-hynix-shares-fall-ai-memory-outlook-weakens
+
+Policy and chips
+
+Indonesia says its Nvidia chips stay home after the US blacklists Megaspeed's local unit
+Chief economic minister Airlangga Hartarto said Nvidia chips in Indonesian data centres serve domestic users and are not re-exported, acknowledging US worries about transshipment. Indonesia is drafting rules for high-performance computing hardware and has 800 megawatts of data centre capacity, with 1.3 gigawatts planned. US controls now also cover remote access.
+You could: Indonesia is writing its data-centre hardware rules now; a comparison with Singapore's approach would make a sharp governance course paper.
+Source: Tech in Asia — https://www.techinasia.com/news/indonesia-nvidia-chips-stay-domestic-data-centers  [Part of: Singapore's Megaspeed probe]
+
+Chinese labs use AI agents to write chip-design software but still lean on US models
+Studies from Peking University, HKUST, Huawei and MiniMax show Chinese researchers turning to AI agents to build chip-design tools as US curbs tighten. The work finds Chinese models struggle to produce such tools on their own but succeed inside frameworks built on American technology, a gap Beijing has yet to close.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress
+
+Last brief of 2026, number 68 in all; switch on your bank's transaction alerts before the countdown, then go and enjoy it.
+
+Issue 68. Built by your morning-brief agent at 7:27am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.

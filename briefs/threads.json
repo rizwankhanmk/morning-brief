@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "threads": [
     {
       "id": "nvidia-huang",
@@ -114,8 +114,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-27",
-      "status": "Eisenkot's government has made its biggest move on Hezbollah yet, striking its military chief Bilal Abu Issa south of Beirut, the first strike near the capital since June's ceasefire. He has met Trump, and his minority government still leans on Arab-led parties.",
+      "last": "2026-12-31",
+      "status": "Eisenkot's government is widening strikes on Hezbollah: after killing its military chief south of Beirut, an Israeli drone hit a bus in Tripoli, the first attack in northern Lebanon since June's ceasefire. Lebanon's army says the bus carried no weapons.",
       "history": [
         {
           "date": "2026-12-06",
@@ -172,6 +172,10 @@
         {
           "date": "2026-12-27",
           "note": "Israel strikes Hezbollah's chief of staff south of Beirut, the biggest attack under Eisenkot."
+        },
+        {
+          "date": "2026-12-31",
+          "note": "Israeli drone strikes a bus in Tripoli, the first attack on northern Lebanon since June."
         }
       ]
     },
@@ -179,8 +183,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-30",
-      "status": "Police and the CSA blame overseas attackers using agentic AI frameworks. Singapore Pools is now the third-largest case, with about 494,000 users' identity data taken, and Action for AIDS faces a ransom demand over HIV test records offered for sale online.",
+      "last": "2026-12-31",
+      "status": "MAS and CSA say two flaws in Maybank's own web banking let an attacker start transfers and skip the second factor. NHG Health now says 246,000 people's Healthier SG screening data was taken, and the police, Thomson Medical and NTUC Health have reported breaches too.",
       "history": [
         {
           "date": "2026-12-10",
@@ -249,47 +253,10 @@
         {
           "date": "2026-12-30",
           "note": "Singapore Pools says about 494,000 users' data was taken; Action for AIDS gets a ransom demand; Endowus and IHH report incidents."
-        }
-      ]
-    },
-    {
-      "id": "asansol-mine",
-      "title": "Bengal's Chinakuri mine blast",
-      "started": "2026-12-16",
-      "last": "2026-12-26",
-      "status": "All 10 accused in the 13 December Chinakuri blast are in custody, and the toll stands at 42 by the state's count. A parliamentary panel now says vacancies at the mine safety regulator have cut inspections, which fell about 16 per cent in 2025.",
-      "history": [
-        {
-          "date": "2026-12-16",
-          "note": "Four bodies found as more than 50 miners remain trapped."
         },
         {
-          "date": "2026-12-17",
-          "note": "Death toll reaches 18 as the Army joins the rescue and families confront officials."
-        },
-        {
-          "date": "2026-12-18",
-          "note": "Death toll reaches 36; lookout notices issued for the operator's directors and a national mine safety audit ordered."
-        },
-        {
-          "date": "2026-12-19",
-          "note": "Death toll reaches 42; compensation set at ₹99 lakh per family and the operator's contract questioned."
-        },
-        {
-          "date": "2026-12-20",
-          "note": "Army divers join the search; a director of the operator surrenders, taking arrests to six."
-        },
-        {
-          "date": "2026-12-21",
-          "note": "Al Jazeera puts the toll at 50 while the state says 42; arrests reach eight."
-        },
-        {
-          "date": "2026-12-24",
-          "note": "Police report all 10 accused arrested, including the operator's director and general manager."
-        },
-        {
-          "date": "2026-12-26",
-          "note": "House panel flags inspector vacancies at the DGMS; inspections fell about 16 per cent in 2025."
+          "date": "2026-12-31",
+          "note": "MAS and CSA blame Maybank's authentication flaws; police e-services, Thomson Medical and NTUC Health breached; NHG adds Healthier SG data."
         }
       ]
     },
@@ -297,8 +264,8 @@
       "id": "megaspeed-probe",
       "title": "Singapore's Megaspeed probe",
       "started": "2026-12-19",
-      "last": "2026-12-29",
-      "status": "Megaspeed faces two charges of conspiring to transfer 576 Nvidia servers worth US$161.8 million that were benefits of crime, and returns to court on 22 February. Seven companies and five people are now charged, and an inspector is examining Megaspeed and three related firms.",
+      "last": "2026-12-31",
+      "status": "Megaspeed faces two charges over 576 Nvidia servers worth US$161.8 million and returns to court on 22 February. Indonesia, where the US blacklisted Megaspeed's unit, now insists Nvidia chips in its data centres stay there and is drafting rules for such hardware.",
       "history": [
         {
           "date": "2026-12-19",
@@ -319,6 +286,10 @@
         {
           "date": "2026-12-29",
           "note": "Megaspeed charged over 576 servers worth US$161.8 million; case adjourned to 22 February."
+        },
+        {
+          "date": "2026-12-31",
+          "note": "Indonesia says Nvidia chips in its data centres are not re-exported and drafts hardware rules."
         }
       ]
     },
@@ -326,8 +297,8 @@
       "id": "cte-bus-rampage",
       "title": "Singapore's bus rampage",
       "started": "2026-12-24",
-      "last": "2026-12-26",
-      "status": "Police say officers judged no one else was at risk before shooting the driver, who had a history of mental illness, after a chase that damaged 45 vehicles and injured 21. The shooting is under investigation, and experts want the two-hour response reviewed.",
+      "last": "2026-12-31",
+      "status": "The driver, who had a history of mental illness, held a valid bus vocational licence, which depends on applicants declaring their medical history. Police say no one else was at risk when officers fired; the shooting and the two-hour chase are under investigation.",
       "history": [
         {
           "date": "2026-12-24",
@@ -340,6 +311,10 @@
         {
           "date": "2026-12-26",
           "note": "Police say the bus was found 16 minutes after the call and no one else was at risk when officers fired."
+        },
+        {
+          "date": "2026-12-31",
+          "note": "LTA says the driver held a valid bus vocational licence; renewal dates not disclosed."
         }
       ]
     },
@@ -347,8 +322,8 @@
       "id": "us-cuba",
       "title": "The US and Cuba",
       "started": "2026-12-28",
-      "last": "2026-12-30",
-      "status": "After US jets struck a Havana shipyard over what Trump calls a drone programme, Russia and China condemned it at an emergency Security Council meeting and Guterres called it illegal. Washington insists Cuba is a growing threat; Cuba has cut ties, and Singapore urges restraint.",
+      "last": "2026-12-31",
+      "status": "Cuba's president calls the strike on a Havana shipyard ridiculous and vows never to surrender, while ten UN experts call it aggression. Washington still calls Cuba's drones a threat; ties are cut and Russia, China and Germany have criticised the attack.",
       "history": [
         {
           "date": "2026-12-28",
@@ -361,6 +336,10 @@
         {
           "date": "2026-12-30",
           "note": "Russia and China condemn the strike at the UN; Waltz defends it; Singapore says it opposes the use of force."
+        },
+        {
+          "date": "2026-12-31",
+          "note": "Díaz-Canel vows never to surrender; ten UN experts call the strike a breach of the UN charter."
         }
       ]
     }
@@ -511,6 +490,48 @@
         }
       ],
       "retired": "2026-12-23"
+    },
+    {
+      "id": "asansol-mine",
+      "title": "Bengal's Chinakuri mine blast",
+      "started": "2026-12-16",
+      "last": "2026-12-26",
+      "status": "All 10 accused in the 13 December Chinakuri blast are in custody, and the toll stands at 42 by the state's count. A parliamentary panel now says vacancies at the mine safety regulator have cut inspections, which fell about 16 per cent in 2025.",
+      "history": [
+        {
+          "date": "2026-12-16",
+          "note": "Four bodies found as more than 50 miners remain trapped."
+        },
+        {
+          "date": "2026-12-17",
+          "note": "Death toll reaches 18 as the Army joins the rescue and families confront officials."
+        },
+        {
+          "date": "2026-12-18",
+          "note": "Death toll reaches 36; lookout notices issued for the operator's directors and a national mine safety audit ordered."
+        },
+        {
+          "date": "2026-12-19",
+          "note": "Death toll reaches 42; compensation set at ₹99 lakh per family and the operator's contract questioned."
+        },
+        {
+          "date": "2026-12-20",
+          "note": "Army divers join the search; a director of the operator surrenders, taking arrests to six."
+        },
+        {
+          "date": "2026-12-21",
+          "note": "Al Jazeera puts the toll at 50 while the state says 42; arrests reach eight."
+        },
+        {
+          "date": "2026-12-24",
+          "note": "Police report all 10 accused arrested, including the operator's director and general manager."
+        },
+        {
+          "date": "2026-12-26",
+          "note": "House panel flags inspector vacancies at the DGMS; inspections fell about 16 per cent in 2025."
+        }
+      ],
+      "retired": "2026-12-31"
     }
   ]
 }

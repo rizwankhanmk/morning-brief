@@ -1,0 +1,35 @@
+Good morning. This is your brief for Thursday, 31 December 2026.
+
+Weather: Singapore 29 and 24 degrees with rain; Navi Mumbai 34 and 23 degrees with sun.
+
+A free app now plays a MacBook like an accordion and Xpeng's founder says robots will soon out-earn his cars, while regulators explain how an attacker walked past Maybank's second factor on the last day of 2026.
+
+Today, SGX trades a half day for New Year's Eve and Wall Street has its last session of 2026, while the Russia-Ukraine truce holds until Friday evening and Maybank's web banking stays offline.
+
+On Israel's next government: Eisenkot's government is widening strikes on Hezbollah: after killing its military chief south of Beirut, an Israeli drone hit a bus in Tripoli, the first attack in northern Lebanon since June's ceasefire. Lebanon's army says the bus carried no weapons.
+
+On Singapore's run of data breaches: MAS and CSA say two flaws in Maybank's own web banking let an attacker start transfers and skip the second factor. NHG Health now says 246,000 people's Healthier SG screening data was taken, and the police, Thomson Medical and NTUC Health have reported breaches too.
+
+On Singapore's Megaspeed probe: Megaspeed faces two charges over 576 Nvidia servers worth US$161.8 million and returns to court on 22 February. Indonesia, where the US blacklisted Megaspeed's unit, now insists Nvidia chips in its data centres stay there and is drafting rules for such hardware.
+
+Apple closed at 339.98, down 1.0 percent.
+
+Alphabet closed at 282.05, down 1.2 percent.
+
+DBS Group closed at 61.72, down 0.7 percent.
+
+In Apple: US agencies want P-256 phased out, and iMessage signs every message with it. Brazil's new law makes Apple TV carry 2 per cent local shows from 2027. A free app turns a MacBook's hidden lid sensor into accordion bellows.
+
+In Singapore: Two flaws let an attacker skip Maybank's second factor and move S$227,000, regulators say. A vendor's misconfiguration exposes over 200 people's data in two police e-services. The bus rampage driver held a valid licence that rests on declared medical history.
+
+In India: Delimitation Commission formed under ex-judge Satish Chandra Sharma to add 50 per cent more seats. Snow and avalanches kill at least 23 across Kashmir, Ladakh and Himachal in a week. Punjab's year-long drive against gangsters ends 2026 with nearly 90,000 arrests.
+
+In World: Russia and Ukraine begin a second 48-hour truce as 1,400 prisoners are swapped. An Israeli drone hits a bus in Tripoli, its first strike in northern Lebanon since June. Cuba's president vows never to surrender as ten UN experts call the strike aggression.
+
+Today's explainer, Why a second factor can be skipped without being cracked. Two-factor authentication asks for something you know, such as a password, and something you have, such as a phone that receives a code or approves a prompt. The idea is that a thief needs both. But the second factor only protects the requests the software actually checks it against. In Maybank's case, MAS and CSA say an attacker first exploited a weakness in how the bank's web app handled authentication, then a second weakness let transfer requests through without the second-factor step at all. Nobody had to steal a phone or guess a code. The lock was fine; the door next to it was open. This is a design and testing problem more than a customer one. A banking flow has many steps, and each request the server receives must prove the step before it really happened. If one endpoint takes the app's word for it, an attacker who talks to the server directly can skip ahead. Automated attack kits are good at finding these gaps because they try every route and never get bored. What to take from it: a security feature is only as strong as the places it is enforced. The useful question for a product team is not whether it has two-factor authentication, but which requests refuse to run without it.
+
+In AI worldwide: Xpeng's founder expects humanoid robots to out-earn its cars within four years. Alibaba trains part of its Qwen-Audio-4 speech models on its own Zhenwu chip. Meta's AI chief apologises after a recording has him call humans stupid, with a slur.
+
+Last brief of 2026, number 68 in all; switch on your bank's transaction alerts before the countdown, then go and enjoy it.
+
+That's the brief. Links are in the email.
