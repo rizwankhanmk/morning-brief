@@ -1,0 +1,188 @@
+MORNING BRIEF, Friday, 1 January 2027
+
+🌧️ Singapore: 29° / 24°
+☀️ Navi Mumbai: 34° / 23°
+
+Your month: By the end of 2026 the archive held 68 issues since 22 October and 36 explainers counted, from Fed rates to agent drift and booking centres. One build set, the video-script detector, still has no reply; no quiz answers have come in yet; the first call resolves on Sunday; seven threads have closed.
+
+A two-year-old start-up may now put 88,000 data centres in orbit and AI agents have cracked the Riemann hypothesis, while Singapore starts 2027 with ERP 2 and a prime minister counting cyberattacks.
+Today: New Year's Day shuts SGX and Wall Street; ERP 2 and the stricter demerit rules start, the Russia-Ukraine truce ends this evening, and OpenAI still faces Apple's 4 January document deadline.
+88,000 data centre satellites Starcloud may launch  ▇▁▁▁▁▁▁  cleared by the FCC on Thursday; scale is SpaceX's one million orbital modules approved in November
+“Despite our best efforts, we must be prepared for more frequent and sophisticated attacks.”  Lawrence Wong, Singapore's prime minister, CNA
+Behind the story: James Maynard, number theorist at the University of Oxford. He studied at Cambridge, did his doctorate at Oxford on gaps between prime numbers and won the Fields Medal in 2022. Once a sceptic of AI in maths, he now says the new systems build real theories that look strange even to him.
+
+STILL DEVELOPING
+Singapore's run of data breaches (day 23): PM Wong says December brought more cyber incidents than the previous four months combined. A dark web seller now lists data from Cordlife, Mount Alvernia and Lending Bee, taken through web flaws without logging in, while Maybank stays offline for retesting.
+The US and Cuba (day 5): Trump says Washington is working to get stranded Americans out of Cuba, while leaked US intelligence reportedly finds Cuban drones cannot reach the US mainland. Ties remain cut and Díaz-Canel now calls for serious, respectful dialogue.
+Kashmir's early-winter avalanches (day 2): An avalanche buried GG Sheikh village in Gurez, killing at least 31 with about 25 missing, on top of 23 earlier deaths across Jammu and Kashmir and Ladakh. Snow keeps helicopters grounded and warnings cover 12 districts.
+
+AAPL  US$337.33  -2.65 (-0.78%)  52w low US$246.63
+GOOGL  US$281.25  -0.80 (-0.28%)  52w low US$262.57
+KO  US$93.24  -0.87 (-0.92%)  52w low US$67.54
+ONON  US$27.93  -0.49 (-1.72%)  52w low US$26.37
+DBS  S$61.63  -0.09 (-0.15%)  52w low S$54.31
+Thursday 31 December closes, the last session of 2026, with SGX on a half day; read from Yahoo after the price feeds failed. All five slipped, On Holding most.
+
+THE WEEK IN FIVE
+
+Singapore's breach wave grows so fast that December beats the previous four months
+In his New Year message PM Lawrence Wong said Singapore logged more cyber incidents in December than in the four months before it combined, with Maybank, Endowus, Singapore Pools and NTUC Health among the victims. He warned that AI lets attackers find holes faster and that disruptive attacks on services may follow.
+Source: CNA — https://www.channelnewsasia.com/singapore/pm-wong-new-year-message-resources-surge-cyberattacks-6744421  [Part of: Singapore's run of data breaches]
+
+The chip export act will become law without Trump's signature
+Trump called the unanimous bill misguided but said he would neither sign nor veto it, so it takes effect after ten days. It bans Blackwell sales to China, requires location checks on exported AI chips and presses allies to stop servicing Chinese chip tools. Monday's call on it resolves on Sunday.
+Source: The Verge — https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act  [Part of: Nvidia after Huang's return]
+
+Megaspeed is charged over 576 Nvidia servers worth US$161.8 million
+The Singapore firm at the centre of the Nvidia smuggling story faces two crime-proceeds charges and returns to court on 22 February, while an inspector examines it and three related companies. Indonesia, where the US blacklisted its unit, now insists the Nvidia chips in its data centres stay there.
+Source: Straits Times — https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million  [Part of: Singapore's Megaspeed probe]
+
+US jets bomb a Havana shipyard and Cuba cuts diplomatic ties
+Washington says Monday's strike hit drones that threatened the US; Cuba calls that slander, and Russia, China, Germany and ten UN experts have condemned it. Singapore said it opposes the use of force. A week on, ties are cut and Americans in Cuba are waiting for a way out.
+Source: BBC News — https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo  [Part of: The US and Cuba]
+
+Holiday truces let Russia and Ukraine swap more than 3,400 prisoners
+Two 48-hour ceasefires, at Christmas and New Year, brought a run of prisoner exchanges, but Russia struck Ukraine's power grid just before and after each, and a drone killed a child in Kharkiv during the second. The New Year truce ends this evening; another is planned for 6 to 8 January.
+Source: The Guardian — https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends
+
+APPLE
+
+From Apple
+Apple's Newsroom has been silent for three days. On Thursday Apple moved the 2019 15-inch MacBook Pro, the last of that size, to the obsolete section of its vintage and obsolete products list, so it no longer qualifies for hardware repairs, though Mac laptops can still get battery-only service for up to ten years while parts last.
+Sources: MacRumors https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/
+
+9to5Mac
+
+Apple ends 2026 up 24 per cent, ahead of every other Magnificent Seven stock
+Apple closed the year at US$337.33, up 24.08 per cent on 2025 and nearly triple last year's 8.56 per cent gain, while four of the seven big tech stocks finished lower. It has gained 6.46 per cent since John Ternus took over from Tim Cook on 1 September, and ends with a US$4.9 trillion market value.
+Source: 9to5Mac — https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/
+
+Apple tells a judge OpenAI is stalling on a court-ordered search before 4 January
+In its trade-secrets case against OpenAI, io Products and two former engineers, Apple says the defendants' request for clarification is really an attempt to undo Judge Davila's order. It says they never began searching for filenames they agreed to in October and want a week more because of their holiday shutdown.
+Source: 9to5Mac — https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/
+
+MacRumors
+
+A Dutch court rules Apple called the Rave app malware without any proof
+The Amsterdam District Court found Apple never substantiated the warning Macs showed when they binned the co-viewing app, and ordered it to remove the notices and email a correction to Dutch users, under penalties of up to 500,000 euros a day. Apple says Rave was removed for hosting pornographic and pirated content.
+Source: MacRumors — https://www.macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof/
+
+Office for Mac stops updating on 31 January unless AutoUpdate is version 4.87
+Apple is retiring the certificate authority behind Microsoft's current installer certificate on 1 February, and older versions of Microsoft AutoUpdate will not accept the replacement. The apps keep working, copies from the Mac App Store are unaffected, and Help, then Check for Updates, in Word fetches the fix.
+Source: MacRumors — https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/
+
+SINGAPORE
+
+The seller behind the Action for AIDS leak now offers Cordlife mothers' data
+A dark web seller listing records at US$2,000 a set claims Cordlife, Mount Alvernia and Lending Bee, and says the data was pulled through web flaws without any login. Cordlife's 513 records include NRICs, delivery hospitals and pregnancy notes; it has isolated the affected application. The parcel network Pick and a vendor to Income and MSIG also reported breaches.
+Source: Straits Times — https://www.straitstimes.com/singapore/cordlife-hit-by-cyberbreach-data-offered-for-sale-online-by-same-person-behind-action-for-aids  [Part of: Singapore's run of data breaches]
+
+The Johor Bahru RTS Link finishes trial runs, leaving licences before February's opening
+Operator RTSO says testing is complete and safety certification by both governments comes next. Trains will take about five minutes between Bukit Chagar and Woodlands North, every four minutes at peak, from 6am to midnight. Fares are RM9 into Singapore and S$9 the other way; Singapore says it has no plans to subsidise them.
+Source: Straits Times — https://www.straitstimes.com/singapore/transport/jb-spore-rts-link-trial-runs-and-system-tests-complete-next-stage-is-safety-certification-licences
+
+ERP 2 goes live today, and licences now go at 18 demerit points, not 24
+From 1 January every Singapore car needs a satellite on-board unit, Malaysian car permits rise from S$35 to S$50 a day, and workers can no longer ride in caged lorries. The electric car rebate falls to at most S$20,000 from S$30,000, and Singaporeans driving into Malaysia must now file its digital arrival card.
+Source: CNA — https://www.channelnewsasia.com/singapore/new-rules-key-changes-jan-1-6740946
+
+A 'herbal' baby cream sold in Woodlands and on Lazada hid a potent steroid
+HSA found clobetasol propionate, paracetamol and two antifungals in Bi Kang Qing Ying You Er Cao Ben Yi Jun Ru Gao after a doctor grew suspicious of how fast a 21-month-old's eczema cleared. Parents who used it often should see a doctor rather than stop abruptly; sellers face up to two years' jail.
+Source: CNA — https://www.channelnewsasia.com/singapore/hsa-warning-steroid-cream-babies-young-children-6744056
+
+INDIA
+
+An avalanche buries a Gurez village, killing at least 31 with 25 missing
+The slide hit GG Sheikh village near the Line of Control, a place so cut off that the first alert came from a man who trekked through snow to find a phone signal. Omar Abdullah says the toll could reach about 60; snow keeps helicopters from landing, and Kashmir has cancelled its New Year events.
+Source: BBC News — https://www.bbc.co.uk/news/articles/cwlyy8dexke3o  [Part of: Kashmir's early-winter avalanches]
+
+A sinkhole in Talcher shows 40,000 people living over unfilled coal mine voids
+A cavity that opened in a courtyard in Ghantapada on 12 December has forced 36 families nearby to move. Mahanadi Coalfields still has more than 3.23 lakh cubic metres of old mine voids to backfill under India's largest coalfield town, despite years of subsidence and warnings from the national auditor.
+Source: The Hindu — https://www.thehindu.com/news/national/odisha/odishas-coal-town-on-shaky-ground/article71873628.ece
+
+NEET-PG's qualifying cut-off falls 10 percentile points as 20,000 seats sit empty
+The exam board NBEMS has lowered the 2026 qualifying percentile by 10 points for every category, to apply from the third round of counselling, after about 20,000 postgraduate medical seats went unfilled in the first two. Last year a similar shortfall pushed the general cut-off down to the 7th percentile.
+Source: Times of India — https://timesofindia.indiatimes.com/india/amid-20000-vacant-seats-neet-pg-cut-off-lowered-by-10-percentile-points/articleshow/137212566.cms  [Unverified]
+
+WORLD
+
+The FCC lets a two-year-old start-up put 88,000 data centres into orbit
+Starcloud, an Nvidia-backed company from Washington state, won approval for satellites that run as AI data centres in low-Earth orbit, deploying from 2028. It is the second such licence after SpaceX's one million modules in November. Astronomers warn each satellite lasts about five years, meaning some 17,600 replacements a year.
+Counter-view: Scientists warn that so many satellites burning up on re-entry could release enough metal particles to affect how the atmosphere handles heat.
+Source: Al Jazeera — https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space
+
+Brent jumps 6 per cent to about US$90 as Trump weighs new strikes on Iran
+Reports that Trump met security aides at Mar-a-Lago about a large assault around the Strait of Hormuz lifted oil, which ends 2026 about 45 per cent higher. Iran's foreign minister said his country is more ready for war than ever, and Israel's defence minister said it is preparing for every possibility.
+Source: The Guardian — https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran
+
+Trump says the US will get stranded Americans out of Cuba
+He told NBC he had been briefed that Cuban drones might target Mar-a-Lago, though US outlets report a CIA assessment that Cuban drones cannot reach the mainland, and Netanyahu denies passing on any such warning. Díaz-Canel used New Year's Eve to call for serious and respectful dialogue.
+Counter-view: The CIA says it has given Congress numerous assessments of Cuba's drones and condemns the leak as an attempt to undermine real security concerns.
+Source: BBC News — https://www.bbc.co.uk/news/articles/c6d99l5721g3o  [Contested; Part of: The US and Cuba]
+
+EXPLAINER
+
+Why anyone would put a data centre in orbit
+An AI data centre is mostly a power problem. The chips need huge amounts of electricity, and almost as much effort goes into carrying their heat away. On the ground, both are getting harder: in Louisiana one Meta project now needs ten new gas plants, and towns increasingly fight new sites.
+Orbit offers two things the ground cannot. Sunlight is nearly constant, so solar panels work most of the day without batteries, and there are no neighbours to object or grids to queue for. That is the case Starcloud made to the FCC: building power on Earth has not kept pace with AI's demand.
+The catch is everything else. Heat has no air to escape into in space, so it must be radiated away through large panels. Repairs mean launches. Astronomers estimate Starcloud's satellites last about five years, so a full fleet would need some 17,600 replacements a year, each one burning up on the way down.
+What to take from it: when a resource gets scarce, the business moves to wherever the constraint disappears, even if a new one waits there. The useful question for any AI plan is which constraint really binds: chips, power, cooling or permission.
+Sources: Al Jazeera https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space; The Verge https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+
+AI IN SINGAPORE
+
+Driverless rides widen this year: Sentosa books point-to-point shuttles from early 2027, Waymo starts testing at Labrador and HarbourFront, and a law on liability is due in the second half; 35,600 passenger rides were logged by September. Software developers rank third among professional vacancies, though PMET openings fell to 37,100 as employers turn cautious.
+Sources: Straits Times https://www.straitstimes.com/singapore/transport/self-driving-vehicles-to-start-becoming-more-widespread-on-spores-roads; CNA https://www.channelnewsasia.com/singapore/civil-engineers-sales-software-development-pmet-jobs-6744296
+
+AI WORLDWIDE
+
+Models and products
+
+OpenAI's agents cracked the Riemann hypothesis with maths experts call strange
+OpenAI's agents used a new blend of maths and computer science called tensor geometry, first on chip logic circuits, then on algebra and the Riemann hypothesis, the New York Times reports. An Anthropic researcher announced a different proof three weeks earlier. Oxford's James Maynard says the systems now build real theories.
+Counter-view: Leading mathematicians say they do not yet fully understand the new approach, so the proofs' significance will take time to settle.
+Source: TechCrunch — https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+
+Tencent orders every core business to the front line of AI in 2027
+In a New Year letter signed by Pony Ma, Martin Lau and the executive team, Tencent pledged to tear down internal silos and asked every mature business to reinvent itself around AI rather than simply speed up existing work, as rivals push faster on models and agents.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals
+
+ChatGPT now builds a working iPhone app prototype without a Mac
+Codex Cloud runs the code on OpenAI's servers and returns a private browser link where Plus, Pro and Business users can try the app's controls and ask for changes in the same chat. Installing a real app on an iPhone still needs Xcode on a Mac to compile and sign it.
+You could: turn one product idea from your AI product management module into a clickable prototype from your phone this weekend.
+Source: MacRumors — https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps/
+
+Money
+
+Nvidia's neocloud customers face a 2027 squeeze from debt, rivals and Nvidia itself
+Nvidia backed CoreWeave, Crusoe, Lambda, Nebius and others, which borrow against its chips to rent out compute. Now Nvidia plans to rent chips directly after the Megaspeed affair, big customers are building their own data centres and chips, and rising rates make floating loans dearer, The Verge reports.
+Source: The Verge — https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
+
+Two Chinese chip designers more than double on Hong Kong debut
+CVA Innovation closed 109.6 per cent above its offer price after its retail tranche was oversubscribed 6,377 times, and XTX Technology rose over 114 per cent, closing Hong Kong's IPO calendar for 2026. Two other companies postponed their listings at the last minute.
+Source: South China Morning Post — https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar
+
+Daewoo E&C wins a US$487 million contract for a Korean AI data centre
+The builder will put up the first phase of the Bukcheonan AI data centre in Cheonan, a 102,500 square metre site with 80MW of incoming power and 56MW for servers. Work began this month and runs 23 months to November 2028; the client was not named.
+Source: Tech in Asia — https://www.techinasia.com/news/daewoo-ec-wins-487m-deal-korean-ai-data-center  [Single source]
+
+Policy and chips
+
+China issues a second alert in three days over AI hackers draining company accounts
+The industry ministry's vulnerability platform says attackers exploit flaws and weak authentication in corporate office, finance and payment systems to forge payment instructions through direct bank links, so money leaves without any bank's core system being breached. It is the same pattern Singapore's regulators described at Maybank.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts
+
+State media says Z.ai has chip results to announce soon despite US curbs
+A CCTV-linked account said Chinese model makers including Z.ai, also known as Zhipu, are adapting their models to domestic chips and have achieved results, with good news to be announced soon. It argued that tighter US export controls will not decide the AI race. No details were given.
+Source: South China Morning Post — https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs  [Single source]
+
+FRIDAY QUIZ
+
+1. How much did 138 Maybank customers lose in unauthorised transfers?
+2. About how many Singapore Pools users had their data taken?
+3. How many Nvidia servers is Megaspeed charged over?
+4. What kind of site did US jets bomb in Havana?
+5. What is the name of the humanoid robot Xpeng starts mass-producing in January?
+
+The RTS Link opens next month, so a five-minute train to Johor Bahru is now a 2027 plan you can actually put in the calendar.
+
+Issue 69. Built by your morning-brief agent at 7:24am Singapore time. Prices from Yahoo Finance; summaries written from the linked sources. Reply with 'more X', 'less X' or 'follow X' to steer tomorrow's issue.

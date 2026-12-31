@@ -1,0 +1,37 @@
+Good morning. This is your brief for Friday, 1 January 2027.
+
+Weather: Singapore 29 and 24 degrees with rain; Navi Mumbai 34 and 23 degrees with sun.
+
+A two-year-old start-up may now put 88,000 data centres in orbit and AI agents have cracked the Riemann hypothesis, while Singapore starts 2027 with ERP 2 and a prime minister counting cyberattacks.
+
+Today, New Year's Day shuts SGX and Wall Street; ERP 2 and the stricter demerit rules start, the Russia-Ukraine truce ends this evening, and OpenAI still faces Apple's 4 January document deadline.
+
+On Singapore's run of data breaches: PM Wong says December brought more cyber incidents than the previous four months combined. A dark web seller now lists data from Cordlife, Mount Alvernia and Lending Bee, taken through web flaws without logging in, while Maybank stays offline for retesting.
+
+On The US and Cuba: Trump says Washington is working to get stranded Americans out of Cuba, while leaked US intelligence reportedly finds Cuban drones cannot reach the US mainland. Ties remain cut and Díaz-Canel now calls for serious, respectful dialogue.
+
+On Kashmir's early-winter avalanches: An avalanche buried GG Sheikh village in Gurez, killing at least 31 with about 25 missing, on top of 23 earlier deaths across Jammu and Kashmir and Ladakh. Snow keeps helicopters grounded and warnings cover 12 districts.
+
+Apple closed at 337.33, down 0.8 percent.
+
+Alphabet closed at 281.25, down 0.3 percent.
+
+DBS Group closed at 61.63, down 0.1 percent.
+
+In The week in five: Singapore's breach wave grows so fast that December beats the previous four months. The chip export act will become law without Trump's signature. Megaspeed is charged over 576 Nvidia servers worth US$161.8 million.
+
+In Apple: Apple ends 2026 up 24 per cent, ahead of every other Magnificent Seven stock. Apple tells a judge OpenAI is stalling on a court-ordered search before 4 January. A Dutch court rules Apple called the Rave app malware without any proof.
+
+In Singapore: The seller behind the Action for AIDS leak now offers Cordlife mothers' data. The Johor Bahru RTS Link finishes trial runs, leaving licences before February's opening. ERP 2 goes live today, and licences now go at 18 demerit points, not 24.
+
+In India: An avalanche buries a Gurez village, killing at least 31 with 25 missing. A sinkhole in Talcher shows 40,000 people living over unfilled coal mine voids. NEET-PG's qualifying cut-off falls 10 percentile points as 20,000 seats sit empty.
+
+In World: The FCC lets a two-year-old start-up put 88,000 data centres into orbit. Brent jumps 6 per cent to about US$90 as Trump weighs new strikes on Iran. Trump says the US will get stranded Americans out of Cuba.
+
+Today's explainer, Why anyone would put a data centre in orbit. An AI data centre is mostly a power problem. The chips need huge amounts of electricity, and almost as much effort goes into carrying their heat away. On the ground, both are getting harder: in Louisiana one Meta project now needs ten new gas plants, and towns increasingly fight new sites. Orbit offers two things the ground cannot. Sunlight is nearly constant, so solar panels work most of the day without batteries, and there are no neighbours to object or grids to queue for. That is the case Starcloud made to the FCC: building power on Earth has not kept pace with AI's demand. The catch is everything else. Heat has no air to escape into in space, so it must be radiated away through large panels. Repairs mean launches. Astronomers estimate Starcloud's satellites last about five years, so a full fleet would need some 17,600 replacements a year, each one burning up on the way down. What to take from it: when a resource gets scarce, the business moves to wherever the constraint disappears, even if a new one waits there. The useful question for any AI plan is which constraint really binds: chips, power, cooling or permission.
+
+In AI worldwide: OpenAI's agents cracked the Riemann hypothesis with maths experts call strange. Tencent orders every core business to the front line of AI in 2027. ChatGPT now builds a working iPhone app prototype without a Mac.
+
+The RTS Link opens next month, so a five-minute train to Johor Bahru is now a 2027 plan you can actually put in the calendar.
+
+That's the brief. Links are in the email.

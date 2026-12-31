@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "threads": [
     {
       "id": "nvidia-huang",
@@ -183,8 +183,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2026-12-31",
-      "status": "MAS and CSA say two flaws in Maybank's own web banking let an attacker start transfers and skip the second factor. NHG Health now says 246,000 people's Healthier SG screening data was taken, and the police, Thomson Medical and NTUC Health have reported breaches too.",
+      "last": "2027-01-01",
+      "status": "PM Wong says December brought more cyber incidents than the previous four months combined. A dark web seller now lists data from Cordlife, Mount Alvernia and Lending Bee, taken through web flaws without logging in, while Maybank stays offline for retesting.",
       "history": [
         {
           "date": "2026-12-10",
@@ -257,6 +257,10 @@
         {
           "date": "2026-12-31",
           "note": "MAS and CSA blame Maybank's authentication flaws; police e-services, Thomson Medical and NTUC Health breached; NHG adds Healthier SG data."
+        },
+        {
+          "date": "2027-01-01",
+          "note": "PM Wong says December had more incidents than the four months before; Cordlife data offered for sale by the Action for AIDS seller."
         }
       ]
     },
@@ -322,8 +326,8 @@
       "id": "us-cuba",
       "title": "The US and Cuba",
       "started": "2026-12-28",
-      "last": "2026-12-31",
-      "status": "Cuba's president calls the strike on a Havana shipyard ridiculous and vows never to surrender, while ten UN experts call it aggression. Washington still calls Cuba's drones a threat; ties are cut and Russia, China and Germany have criticised the attack.",
+      "last": "2027-01-01",
+      "status": "Trump says Washington is working to get stranded Americans out of Cuba, while leaked US intelligence reportedly finds Cuban drones cannot reach the US mainland. Ties remain cut and Díaz-Canel now calls for serious, respectful dialogue.",
       "history": [
         {
           "date": "2026-12-28",
@@ -340,6 +344,27 @@
         {
           "date": "2026-12-31",
           "note": "Díaz-Canel vows never to surrender; ten UN experts call the strike a breach of the UN charter."
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Trump says the US is working to evacuate stranded Americans; a CIA assessment reportedly finds Cuban drones cannot reach Florida."
+        }
+      ]
+    },
+    {
+      "id": "kashmir-avalanches",
+      "title": "Kashmir's early-winter avalanches",
+      "started": "2026-12-31",
+      "last": "2027-01-01",
+      "status": "An avalanche buried GG Sheikh village in Gurez, killing at least 31 with about 25 missing, on top of 23 earlier deaths across Jammu and Kashmir and Ladakh. Snow keeps helicopters grounded and warnings cover 12 districts.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "note": "Snow and avalanches kill at least 23 across Kashmir, Ladakh and Himachal in a week."
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Gurez avalanche kills at least 31 and leaves about 25 missing; New Year events across Kashmir cancelled."
         }
       ]
     }
