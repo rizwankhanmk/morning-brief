@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "threads": [
     {
       "id": "nvidia-huang",
@@ -114,8 +114,8 @@
       "id": "israel-eisenkot",
       "title": "Israel's next government",
       "started": "2026-12-06",
-      "last": "2026-12-31",
-      "status": "Eisenkot's government is widening strikes on Hezbollah: after killing its military chief south of Beirut, an Israeli drone hit a bus in Tripoli, the first attack in northern Lebanon since June's ceasefire. Lebanon's army says the bus carried no weapons.",
+      "last": "2027-01-02",
+      "status": "Eisenkot's government keeps up near-daily strikes in Gaza and southern Lebanon as UNIFIL, whose mandate ended on 31 December, begins a withdrawal due to finish by the end of 2027. Israeli officials say they would follow, not lead, any new US strike on Iran.",
       "history": [
         {
           "date": "2026-12-06",
@@ -176,6 +176,10 @@
         {
           "date": "2026-12-31",
           "note": "Israeli drone strikes a bus in Tripoli, the first attack on northern Lebanon since June."
+        },
+        {
+          "date": "2027-01-02",
+          "note": "UNIFIL begins a year-long withdrawal from Lebanon as Israeli strikes continue."
         }
       ]
     },
@@ -183,8 +187,8 @@
       "id": "sg-data-breaches",
       "title": "Singapore's run of data breaches",
       "started": "2026-12-10",
-      "last": "2027-01-01",
-      "status": "PM Wong says December brought more cyber incidents than the previous four months combined. A dark web seller now lists data from Cordlife, Mount Alvernia and Lending Bee, taken through web flaws without logging in, while Maybank stays offline for retesting.",
+      "last": "2027-01-02",
+      "status": "The same dark web seller behind the Action for AIDS leak now lists Singapore Counselling Centre clients, some with session records, after a US$50,000 ransom demand went unpaid. Plaud reports files taken from its cloud storage, and PM Wong says December outpaced the four months before it.",
       "history": [
         {
           "date": "2026-12-10",
@@ -261,6 +265,10 @@
         {
           "date": "2027-01-01",
           "note": "PM Wong says December had more incidents than the four months before; Cordlife data offered for sale by the Action for AIDS seller."
+        },
+        {
+          "date": "2027-01-02",
+          "note": "Singapore Counselling Centre's Mindlistic platform breached with a US$50,000 ransom demand; Plaud says users' files were accessed."
         }
       ]
     },
@@ -326,8 +334,8 @@
       "id": "us-cuba",
       "title": "The US and Cuba",
       "started": "2026-12-28",
-      "last": "2027-01-01",
-      "status": "Trump says Washington is working to get stranded Americans out of Cuba, while leaked US intelligence reportedly finds Cuban drones cannot reach the US mainland. Ties remain cut and Díaz-Canel now calls for serious, respectful dialogue.",
+      "last": "2027-01-02",
+      "status": "Cuba says the bombed Granma complex held 30 aerial and 50 naval drones, all defensive. A declassified US letter says Havana leans heavily on China for drone technology, while France and Britain say they have seen no legal case for the strike.",
       "history": [
         {
           "date": "2026-12-28",
@@ -348,6 +356,10 @@
         {
           "date": "2027-01-01",
           "note": "Trump says the US is working to evacuate stranded Americans; a CIA assessment reportedly finds Cuban drones cannot reach Florida."
+        },
+        {
+          "date": "2027-01-02",
+          "note": "Cuba calls the drones defensive; a US letter says it relies on China for drone technology."
         }
       ]
     },
@@ -355,8 +367,8 @@
       "id": "kashmir-avalanches",
       "title": "Kashmir's early-winter avalanches",
       "started": "2026-12-31",
-      "last": "2027-01-01",
-      "status": "An avalanche buried GG Sheikh village in Gurez, killing at least 31 with about 25 missing, on top of 23 earlier deaths across Jammu and Kashmir and Ladakh. Snow keeps helicopters grounded and warnings cover 12 districts.",
+      "last": "2027-01-02",
+      "status": "Two avalanches in Gurez have killed 72 people, 59 in Gund Gul Sheikh and 13 in Abdulahan, with 10 still missing and 120 evacuated. An inquiry is looking at delayed protection works, and more snow is forecast for next week.",
       "history": [
         {
           "date": "2026-12-31",
@@ -365,6 +377,27 @@
         {
           "date": "2027-01-01",
           "note": "Gurez avalanche kills at least 31 and leaves about 25 missing; New Year events across Kashmir cancelled."
+        },
+        {
+          "date": "2027-01-02",
+          "note": "Toll reaches 72 across two villages; a 2024 district plan had warned rescue would be hard to reach in time."
+        }
+      ]
+    },
+    {
+      "id": "iran-strikes",
+      "title": "Trump and Iran",
+      "started": "2026-12-31",
+      "last": "2027-01-02",
+      "status": "Trump says new strikes on Iran look likely at some point and met security advisers on New Year's Day. Iranian state media then reported explosions in Tehran and Mashhad, cause unclear, and Britain pulled its embassy staff out of the country.",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "note": "Brent jumps 6 per cent as Trump weighs fresh strikes on Iran."
+        },
+        {
+          "date": "2027-01-02",
+          "note": "Explosions reported in Tehran and Mashhad after Trump meets advisers; Britain withdraws embassy staff."
         }
       ]
     }

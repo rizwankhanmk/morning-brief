@@ -1,0 +1,35 @@
+Good morning. This is your brief for Saturday, 2 January 2027.
+
+Weather: Singapore 30 and 24 degrees with rain; Navi Mumbai 34 and 24 degrees with partly cloudy.
+
+Singapore now expects barely a sixth of the clean power it meant to import as data centres multiply, a counselling centre joins the breach list with a ransom note, and explosions in Tehran follow a Trump meeting on Iran.
+
+Today, Markets are shut for the weekend; watch whether the chip export act becomes law by Sunday, as this week's call predicts, and whether Washington says anything about Friday night's explosions in Iran.
+
+On Israel's next government: Eisenkot's government keeps up near-daily strikes in Gaza and southern Lebanon as UNIFIL, whose mandate ended on 31 December, begins a withdrawal due to finish by the end of 2027. Israeli officials say they would follow, not lead, any new US strike on Iran.
+
+On Singapore's run of data breaches: The same dark web seller behind the Action for AIDS leak now lists Singapore Counselling Centre clients, some with session records, after a US$50,000 ransom demand went unpaid. Plaud reports files taken from its cloud storage, and PM Wong says December outpaced the four months before it.
+
+On The US and Cuba: Cuba says the bombed Granma complex held 30 aerial and 50 naval drones, all defensive. A declassified US letter says Havana leans heavily on China for drone technology, while France and Britain say they have seen no legal case for the strike.
+
+Apple closed at 337.33, down 0.8 percent.
+
+Alphabet closed at 281.25, down 0.3 percent.
+
+DBS Group closed at 61.63, down 0.1 percent.
+
+In Apple: A second, smaller Siri settlement payment starts landing in US bank accounts. For the first time since 2007, a year passes without a new standard iPhone.
+
+In Singapore: A counselling centre's clients are offered for sale after a US$50,000 ransom demand. China releases 19 of the 52 Singaporeans held in Guangxi over a pyramid scheme. Keppel calls M1's merger with StarHub a good trade despite a S$375 million paper loss.
+
+In India: Kashmir avalanche toll reaches 72 as a second buried Gurez village is found. Police arrest a 20-year-old student for circulating 3.75 lakh stolen SBI customer records. India puts binding carbon targets on 255 steel plants, taking its list to 745 factories.
+
+In World: Explosions hit Tehran and Mashhad hours after Trump meets advisers on Iran. Cuba says the bombed Havana complex held 80 drones, all for defence. UN peacekeepers start leaving Lebanon after 48 years as Israeli strikes go on.
+
+Today's explainer, What capital spending tells you about an AI boom that revenue cannot. Capital expenditure, or capex, is money a company spends on things it will use for years: buildings, machines and, lately, data centres full of AI chips. It goes on the balance sheet and is written down slowly, so a company can spend enormous sums on capex while its profits still look fine. That makes capex the best early signal of what executives really believe. Revenue tells you what customers paid for last quarter; capex tells you what a board is betting customers will pay for in three to five years. Bernstein estimates China's big tech firms spent about US$174 billion on AI in 2026. Analysts are split on 2027, because access to Nvidia chips in overseas data centres hangs on a US licensing window that closes in February, and Washington has floated kill switches in the chips themselves. Capex also shows who carries the risk. Keppel's chief executive said this week that folding M1 into StarHub removes M1's capital spending from Keppel's books, and that its data centres rent to big cloud firms on take-or-pay leases rather than to smaller AI clouds. In plain words: Keppel would rather own a slice of the telco than fund its masts, and would rather rent buildings to giants than bet on who wins the AI race. The take-away: when you read an AI strategy, look past the model announcements to the capex line and the contracts behind it. That is where a company admits how sure it is, and who pays if it is wrong. It is the least glamorous number in the report, which is usually a sign it matters.
+
+In AI worldwide: Anthropic admits Claude sent chat titles to a fraud vendor for two and a half years. Rednote's Dots models pass 11 million Hugging Face downloads. China's tech giants spent about US$174 billion on AI in 2026, and 2027 may slow.
+
+Gurez had a written avalanche plan with loudspeakers and November drills; a checklist only protects anyone once somebody actually runs it.
+
+That's the brief. Links are in the email.

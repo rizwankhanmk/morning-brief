@@ -1,8 +1,8 @@
 {
-  "issues": 69,
+  "issues": 70,
   "first": "2026-10-22",
-  "stories": 1054,
-  "explainers": 37,
+  "stories": 1076,
+  "explainers": 38,
   "threads_closed": 7,
   "_note": "stories and explainers counted from the issues still in the archive when stats began (older ones were pruned)",
   "quiz_scores": [],
@@ -16,8 +16,8 @@
     {
       "date": "2026-12-26",
       "title": "Build a detector for recycled video scripts",
-      "status": null
+      "status": "no reply"
     }
   ],
-  "last": "2027-01-01"
+  "last": "2027-01-02"
 }

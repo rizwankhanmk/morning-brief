@@ -1,0 +1,379 @@
+{
+  "date": "2027-01-02",
+  "weather": [
+    {
+      "city": "Singapore",
+      "icon": "rain",
+      "high": 30,
+      "low": 24
+    },
+    {
+      "city": "Navi Mumbai",
+      "icon": "partly-cloudy",
+      "high": 34,
+      "low": 24
+    }
+  ],
+  "lede": "Singapore now expects barely a sixth of the clean power it meant to import as data centres multiply, a counselling centre joins the breach list with a ransom note, and explosions in Tehran follow a Trump meeting on Iran.",
+  "subject_tail": "1GW of a 6GW clean-power plan, and explosions in Tehran",
+  "today": "Markets are shut for the weekend; watch whether the chip export act becomes law by Sunday, as this week's call predicts, and whether Washington says anything about Friday night's explosions in Iran.",
+  "number": {
+    "value": "1GW",
+    "label": "clean power imports Singapore now expects by 2035",
+    "bar": 1,
+    "text": "against the 6GW target set in 2024, which is the full scale here"
+  },
+  "quote": {
+    "text": "This is perhaps the heaviest snowfall since 1990, and we couldn't have imagined such a high number of casualties.",
+    "who": "Omar Abdullah, chief minister of Jammu and Kashmir",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir"
+  },
+  "person": {
+    "name": "Abdul Rahim Lone",
+    "role": "former sarpanch of Gund Gul Sheikh in Gurez",
+    "line": "On 26 November he joined a video appeal from the village asking officials to hurry up with avalanche protection, after a Rs 2.95 lakh tender issued in August had gone nowhere. Weeks later an avalanche buried the village.",
+    "url": "https://indianexpress.com/article/india/avalanches-turn-two-year-old-official-disaster-warnings-into-grim-reality-11030036/",
+    "source": "Indian Express"
+  },
+  "threads": [
+    {
+      "id": "nvidia-huang",
+      "title": "Nvidia after Huang's return",
+      "started": "2026-11-24",
+      "last": "2026-12-29",
+      "status": "Trump now says he will neither sign nor veto the unanimous chip export act, calling it misguided, so it becomes law after ten days. It bans Blackwell sales to China, requires location checks on exported AI chips and presses allies to stop servicing Chinese chip tools."
+    },
+    {
+      "id": "israel-eisenkot",
+      "title": "Israel's next government",
+      "started": "2026-12-06",
+      "last": "2027-01-02",
+      "status": "Eisenkot's government keeps up near-daily strikes in Gaza and southern Lebanon as UNIFIL, whose mandate ended on 31 December, begins a withdrawal due to finish by the end of 2027. Israeli officials say they would follow, not lead, any new US strike on Iran."
+    },
+    {
+      "id": "sg-data-breaches",
+      "title": "Singapore's run of data breaches",
+      "started": "2026-12-10",
+      "last": "2027-01-02",
+      "status": "The same dark web seller behind the Action for AIDS leak now lists Singapore Counselling Centre clients, some with session records, after a US$50,000 ransom demand went unpaid. Plaud reports files taken from its cloud storage, and PM Wong says December outpaced the four months before it."
+    },
+    {
+      "id": "megaspeed-probe",
+      "title": "Singapore's Megaspeed probe",
+      "started": "2026-12-19",
+      "last": "2026-12-31",
+      "status": "Megaspeed faces two charges over 576 Nvidia servers worth US$161.8 million and returns to court on 22 February. Indonesia, where the US blacklisted Megaspeed's unit, now insists Nvidia chips in its data centres stay there and is drafting rules for such hardware."
+    },
+    {
+      "id": "cte-bus-rampage",
+      "title": "Singapore's bus rampage",
+      "started": "2026-12-24",
+      "last": "2026-12-31",
+      "status": "The driver, who had a history of mental illness, held a valid bus vocational licence, which depends on applicants declaring their medical history. Police say no one else was at risk when officers fired; the shooting and the two-hour chase are under investigation."
+    },
+    {
+      "id": "us-cuba",
+      "title": "The US and Cuba",
+      "started": "2026-12-28",
+      "last": "2027-01-02",
+      "status": "Cuba says the bombed Granma complex held 30 aerial and 50 naval drones, all defensive. A declassified US letter says Havana leans heavily on China for drone technology, while France and Britain say they have seen no legal case for the strike."
+    },
+    {
+      "id": "kashmir-avalanches",
+      "title": "Kashmir's early-winter avalanches",
+      "started": "2026-12-31",
+      "last": "2027-01-02",
+      "status": "Two avalanches in Gurez have killed 72 people, 59 in Gund Gul Sheikh and 13 in Abdulahan, with 10 still missing and 120 evacuated. An inquiry is looking at delayed protection works, and more snow is forecast for next week."
+    },
+    {
+      "id": "iran-strikes",
+      "title": "Trump and Iran",
+      "started": "2026-12-31",
+      "last": "2027-01-02",
+      "status": "Trump says new strikes on Iran look likely at some point and met security advisers on New Year's Day. Iranian state media then reported explosions in Tehran and Mashhad, cause unclear, and Britain pulled its embassy staff out of the country."
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "currency": "US$",
+      "price": 337.33,
+      "change": -2.65,
+      "change_pct": -0.78,
+      "low52": 246.63
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "currency": "US$",
+      "price": 281.25,
+      "change": -0.8,
+      "change_pct": -0.28,
+      "low52": 262.57
+    },
+    {
+      "ticker": "DBS",
+      "name": "DBS Group",
+      "currency": "S$",
+      "price": 61.63,
+      "change": -0.09,
+      "change_pct": -0.15,
+      "low52": 54.31
+    }
+  ],
+  "watch_row": [
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola",
+      "currency": "US$",
+      "price": 93.24,
+      "change": -0.87,
+      "change_pct": -0.92,
+      "low52": 67.54
+    },
+    {
+      "ticker": "ONON",
+      "name": "On Holding",
+      "currency": "US$",
+      "price": 27.93,
+      "change": -0.49,
+      "change_pct": -1.72,
+      "low52": 26.37
+    }
+  ],
+  "stocks_note": "Still Thursday 31 December closes: SGX and Wall Street were shut for New Year's Day, so nothing has moved since yesterday's issue.",
+  "applied": [],
+  "failures": [
+    "stock AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY",
+    "stock KO: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "stock ONON: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "watch AAPL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch GOOGL: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "watch KO: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch ONON history: yahoo query1: HTTP 429; yahoo query2: HTTP 429; stooq: ValueError: could not convert string to float: 'e.encode(c+n))",
+    "watch ONON: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch MSFT: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch JNJ: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch PG: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: ValueError: fewer than two closes",
+    "watch BRK-B: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no ALPHAVANTAGE_API_KEY; eodhd: no EODHD_API_KEY; stooq: URLError: <urlopen error [Errno 104] Connection reset by peer>",
+    "watch DBS: yahoo query1: HTTP 429; yahoo query2: HTTP 429; twelvedata: HTTP 401 (set TWELVEDATA_API_KEY); alphavantage: no alphavantage symbol; eodhd: no EODHD_API_KEY",
+    "feed apple_official https://www.apple.com/newsroom/rss-feed.rss: reachable but nothing in the last 72h",
+    "feed singapore https://mothership.sg/feed/: reachable but nothing in the last 48h"
+  ],
+  "issue": 70,
+  "signoff": "Gurez had a written avalanche plan with loudspeakers and November drills; a checklist only protects anyone once somebody actually runs it.",
+  "try": {
+    "title": "Sort TechCrunch's AI graveyard by cause of death",
+    "text": "TechCrunch keeps a running list of AI products and startups that shut down or pivoted in 2026, from Character.ai to Rocket and Anything. Go through it with a notepad and tag each one: no demand, no money, no moat or no compute. It is a product management post-mortem you can finish over coffee.",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source": "TechCrunch",
+    "kind": "reading"
+  },
+  "build_followup": {
+    "title": "Build a detector for recycled video scripts",
+    "status": "no reply",
+    "line": "The door is still open: twenty short videos, Whisper on a laptop and one similarity chart would still fit into a quiet Sunday afternoon."
+  },
+  "sections": [
+    {
+      "title": "Apple",
+      "subtitle": "Official news in brief, then 9to5Mac and MacRumors",
+      "official": {
+        "label": "From Apple",
+        "summary": "Apple's Newsroom has posted nothing in the last 72 hours. Its own support list did change on 31 December: the 2019 15-inch MacBook Pro moved to obsolete, which generally ends hardware service. It was the last 15-inch MacBook Pro, replaced after six months by the 16-inch model, and laptops can still get battery repairs for up to ten years.",
+        "source": "MacRumors",
+        "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/"
+      },
+      "groups": [
+        {
+          "label": "9to5Mac",
+          "items": [
+            {
+              "headline": "A second, smaller Siri settlement payment starts landing in US bank accounts",
+              "summary": "People who cashed the first payout from Apple's US$95 million Siri privacy settlement are now getting a second deposit, labelled Lopez Voice Asst, usually under US$10. The case alleged Siri recorded private conversations after accidental activations; Apple denied wrongdoing. Anyone who missed the first payment gets nothing now.",
+              "source": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/"
+            }
+          ]
+        },
+        {
+          "label": "MacRumors",
+          "items": [
+            {
+              "headline": "For the first time since 2007, a year passes without a new standard iPhone",
+              "summary": "Apple shipped the iPhone 18 Pro, Pro Max and the foldable iPhone Duo in 2026 but no plain iPhone 18, ending a 19-year run. The standard model and an iPhone 18e are now expected around February or March, about 17 months after the iPhone 17, under a split spring and autumn schedule.",
+              "source": "MacRumors",
+              "url": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Singapore",
+      "subtitle": "Straits Times and Mothership",
+      "items": [
+        {
+          "headline": "A counselling centre's clients are offered for sale after a US$50,000 ransom demand",
+          "summary": "Someone got into Mindlistic, the booking platform used by the Singapore Counselling Centre, on 28 December and copied data on about 8,700 clients. Most lost only an email address, but 780 had registration forms or session records taken. The centre did not pay, and the data appeared on a dark web forum.",
+          "source": "Straits Times",
+          "url": "https://www.straitstimes.com/singapore/data-stolen-sold-on-dark-web-spore-counselling-centre-hit-by-cyberbreach-ransom-demand",
+          "thread": "sg-data-breaches"
+        },
+        {
+          "headline": "China releases 19 of the 52 Singaporeans held in Guangxi over a pyramid scheme",
+          "summary": "The foreign ministry says Chinese authorities freed 19 of the Singaporeans detained since July on suspicion of pyramid selling, once investigations into them ended. They can leave China after meeting legal requirements. The group is believed to be the most Singaporeans ever detained abroad at once; 33 remain in custody.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/singaporeans-detained-pyramid-scheme-china-guangxi-mfa-6744621"
+        },
+        {
+          "headline": "Keppel calls M1's merger with StarHub a good trade despite a S$375 million paper loss",
+          "summary": "In his New Year message, Keppel's chief executive Loh Chin Hua said swapping its 83.9 per cent of M1 for 23 per cent of a larger listed telco removes M1's capital spending from Keppel's books. Each 10-cent rise in StarHub's share price adds about S$55 million to the stake, shrinking the loss.",
+          "source": "Business Times",
+          "url": "https://www.businesstimes.com.sg/companies-markets/m1-starhub-merger-good-trade-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo"
+        }
+      ]
+    },
+    {
+      "title": "India",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Kashmir avalanche toll reaches 72 as a second buried Gurez village is found",
+          "summary": "Porters reached Abdulahan, a few kilometres from Gund Gul Sheikh, and found 13 dead; the village had been silent since 26 December. Across the two villages 72 people are dead and 10 missing, and 120 have been evacuated. The chief minister calls it perhaps the heaviest snowfall since 1990, with more forecast next week.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir",
+          "thread": "kashmir-avalanches"
+        },
+        {
+          "headline": "Police arrest a 20-year-old student for circulating 3.75 lakh stolen SBI customer records",
+          "summary": "Maharashtra Cyber arrested Anuj Dubey, a polytechnic student from Madhya Pradesh, who allegedly ran a Telegram channel called Scam Privately that passed SBI data among fraudsters. The records, taken in October from the bank's YONO 2.0 and RAAS systems, surfaced on a dark web forum. It is the second arrest, after a Kerala student.",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
+        },
+        {
+          "headline": "India puts binding carbon targets on 255 steel plants, taking its list to 745 factories",
+          "summary": "Rules notified on 29 December set emission limits per tonne of output for steel, sponge iron and related units, including Tata Steel, JSW and SAIL, against a 2023-24 baseline. Plants that beat their targets earn tradable carbon credits; those that miss must buy credits or pay penalties set by the pollution board.",
+          "source": "Indian Express",
+          "url": "https://indianexpress.com/article/india/india-binding-carbon-targets-255-steel-plants-ccts-11029538/"
+        }
+      ]
+    },
+    {
+      "title": "World",
+      "subtitle": "Five stories from the day",
+      "items": [
+        {
+          "headline": "Explosions hit Tehran and Mashhad hours after Trump meets advisers on Iran",
+          "summary": "Iranian state media reported explosions in Tehran and Mashhad late on Friday; their cause and scale were unclear. Trump had met security advisers about new strikes and told NBC they look likely at some point. Britain withdrew its embassy staff, and Israeli officials say they would follow any US move, not lead it.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+          "thread": "iran-strikes",
+          "confidence": "single-source"
+        },
+        {
+          "headline": "Cuba says the bombed Havana complex held 80 drones, all for defence",
+          "summary": "On a media tour of the Granma military complex, an officer said it housed up to 30 aerial and 50 naval drones, none offensive. A declassified US letter to Congress says Cuba has built underwater drones since 2024 and leans heavily on China for the technology. France and Britain say the strike lacks justification.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+          "thread": "us-cuba",
+          "counter": "The US letter says Cuba has tested systems that could be adapted for one-way attacks."
+        },
+        {
+          "headline": "UN peacekeepers start leaving Lebanon after 48 years as Israeli strikes go on",
+          "summary": "UNIFIL's mandate ended on 31 December, and its roughly 7,500 troops begin a phased withdrawal due to finish by the end of 2027, helping with mine clearance until then. The force had patrolled the line between Israel and Lebanon since 1978. Israel carried out new air and drone strikes in the south on Friday.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends",
+          "thread": "israel-eisenkot"
+        }
+      ]
+    },
+    {
+      "title": "Explainer",
+      "subtitle": "One idea from today's news, in plain words",
+      "brief": {
+        "label": "What capital spending tells you about an AI boom that revenue cannot",
+        "summary": "Capital expenditure, or capex, is money a company spends on things it will use for years: buildings, machines and, lately, data centres full of AI chips. It goes on the balance sheet and is written down slowly, so a company can spend enormous sums on capex while its profits still look fine.\nThat makes capex the best early signal of what executives really believe. Revenue tells you what customers paid for last quarter; capex tells you what a board is betting customers will pay for in three to five years. Bernstein estimates China's big tech firms spent about US$174 billion on AI in 2026. Analysts are split on 2027, because access to Nvidia chips in overseas data centres hangs on a US licensing window that closes in February, and Washington has floated kill switches in the chips themselves.\nCapex also shows who carries the risk. Keppel's chief executive said this week that folding M1 into StarHub removes M1's capital spending from Keppel's books, and that its data centres rent to big cloud firms on take-or-pay leases rather than to smaller AI clouds. In plain words: Keppel would rather own a slice of the telco than fund its masts, and would rather rent buildings to giants than bet on who wins the AI race.\nThe take-away: when you read an AI strategy, look past the model announcements to the capex line and the contracts behind it. That is where a company admits how sure it is, and who pays if it is wrong. It is the least glamorous number in the report, which is usually a sign it matters.",
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI in Singapore",
+      "brief": {
+        "summary": "Plaud, the AI note-taking start-up that opened its Asia-Pacific headquarters here in September, says an intruder reached part of its cloud storage on 15 December and took some customers' recordings, transcripts and AI summaries; it has not said how many. The Straits Times counts at least 43 reported cyber incidents involving Singapore organisations between 24 October and 30 December.",
+        "sources": [
+          {
+            "name": "Straits Times",
+            "url": "https://www.straitstimes.com/singapore/ai-start-up-plaud-which-runs-note-taking-platform-hit-by-cybersecurity-incident-in-singapore"
+          },
+          {
+            "name": "Straits Times",
+            "url": "https://www.straitstimes.com/tech/cyber-threats-chip-pressures-to-mount-in-2027-as-ai-continues-mainstream-march"
+          }
+        ]
+      }
+    },
+    {
+      "title": "AI worldwide",
+      "subtitle": "Models and products, money, policy and chips",
+      "groups": [
+        {
+          "label": "Models and products",
+          "items": [
+            {
+              "headline": "Anthropic admits Claude sent chat titles to a fraud vendor for two and a half years",
+              "summary": "Anthropic says its web and desktop apps sent chat, project and artifact titles to Sift, an anti-fraud service, from June 2024 to December 2026, and its mobile app may have shared location. Titles can quote prompts word for word. It is asking Sift to delete the data and promises published privacy principles.",
+              "source": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "why": "You could audit one AI app you use for what it sends to vendors; it is a ready-made governance case study."
+            },
+            {
+              "headline": "Rednote's Dots models pass 11 million Hugging Face downloads",
+              "summary": "The Shanghai lifestyle app, known for travel tips and shopping, has quietly built open-source models under its Dots Studio label. Its biggest hit is text-reading OCR, and a smaller model, dots3-note Preview, has been free through an official API since August. Rednote pitches them as everyday tools rather than frontier contenders.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models"
+            }
+          ]
+        },
+        {
+          "label": "Money",
+          "items": [
+            {
+              "headline": "China's tech giants spent about US$174 billion on AI in 2026, and 2027 may slow",
+              "summary": "Bernstein's estimate of Chinese big tech's 2026 AI spending comes as analysts split over 2027. A US licensing window for chips in overseas data centre leases closes in February, after which Nvidia access is reviewed case by case, and Washington has floated trackers and kill switches inside chips.",
+              "source": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027"
+            }
+          ]
+        },
+        {
+          "label": "Policy and chips",
+          "items": [
+            {
+              "headline": "Virginia becomes the fifth US state in a month to declare a cyber emergency",
+              "summary": "Governor Abigail Spanberger declared a 45-day emergency after attacks on two state departments on Christmas Eve and Christmas Day, freeing US$12 million and the National Guard. Maryland, Missouri, Kansas and Wyoming made similar declarations in December, several citing AI-driven attacks on unemployment benefit portals.",
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats"
+            },
+            {
+              "headline": "Data centres push Singapore's 2030 energy emissions forecast up to 56.77 million tonnes",
+              "summary": "A report Singapore filed with the UN raises the energy sector's 2030 forecast from 52 million tonnes, mostly because of data centres and chip plants. The Energy Market Authority now expects only about 1GW of its 6GW clean power import target by 2035, so at least five new gas plants are planned by 2031.",
+              "source": "Straits Times",
+              "url": "https://www.straitstimes.com/singapore/environment/higher-projection-of-spores-energy-emissions-due-to-data-centre-advanced-manufacturing-growth-ema",
+              "why": "You could turn this into a data strategy question for class: should Singapore price AI compute by the carbon it burns?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
